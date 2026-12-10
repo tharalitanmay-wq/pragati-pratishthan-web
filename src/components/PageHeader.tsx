@@ -1,0 +1,67 @@
+import Image from "next/image";
+import Link from "next/link";
+import { ChevronRight } from "lucide-react";
+
+interface PageHeaderProps {
+  eyebrow: string;
+  title: string;
+  description: string;
+  breadcrumbLabel: string;
+  image?: string;
+  imageAlt?: string;
+}
+
+export function PageHeader({
+  eyebrow,
+  title,
+  description,
+  breadcrumbLabel,
+  image,
+  imageAlt = "Pragati Pratishthan community initiative",
+}: PageHeaderProps) {
+  return (
+    <section className="bg-warm border-b border-line">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div className={image ? "lg:col-span-7" : "lg:col-span-9"}>
+            <nav
+              aria-label="Breadcrumb"
+              className="flex items-center gap-1.5 text-xs sm:text-sm text-muted mb-5"
+            >
+              <Link href="/" className="hover:text-forest transition-colors">
+                Home
+              </Link>
+              <ChevronRight className="w-3.5 h-3.5 opacity-60" aria-hidden="true" />
+              <span className="text-ink font-semibold">{breadcrumbLabel}</span>
+            </nav>
+
+            <p className="text-xs font-bold uppercase tracking-widest text-terracotta mb-2.5">
+              {eyebrow}
+            </p>
+            <h1 className="font-serif-display font-bold text-3xl sm:text-4xl lg:text-[44px] text-ink tracking-tight leading-[1.15]">
+              {title}
+            </h1>
+            <p className="mt-4 text-base sm:text-lg text-muted max-w-2xl leading-relaxed">
+              {description}
+            </p>
+          </div>
+
+          {image && (
+            <div className="lg:col-span-5">
+              <div className="relative aspect-[16/10] w-full rounded-md overflow-hidden border border-line bg-white shadow-xs">
+                <Image
+                  src={image}
+                  alt={imageAlt}
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
