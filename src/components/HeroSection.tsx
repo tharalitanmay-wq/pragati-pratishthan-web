@@ -12,7 +12,7 @@ export function HeroSection() {
   useEffect(() => {
     const timer = setInterval(() => {
       setActive((prev) => (prev + 1) % HERO_SLIDES.length);
-    }, 7000);
+    }, 6500);
     return () => clearInterval(timer);
   }, []);
 
@@ -23,11 +23,11 @@ export function HeroSection() {
       aria-label="Featured Initiatives"
       className="relative bg-[#131915] text-white overflow-hidden"
     >
-      {/* Background Photography */}
-      <div className="relative min-h-[500px] sm:min-h-[560px] lg:min-h-[600px] flex items-end sm:items-center">
+      {/* Bright, Sharp Full-Bleed Background Photography */}
+      <div className="relative min-h-[480px] sm:min-h-[550px] lg:min-h-[610px] flex items-end">
         {HERO_SLIDES.map((slide, idx) => (
           <div
-            key={slide.title}
+            key={slide.image}
             className={`absolute inset-0 transition-opacity duration-700 ${
               idx === active ? "opacity-100" : "opacity-0 pointer-events-none"
             }`}
@@ -38,38 +38,40 @@ export function HeroSection() {
               alt={slide.imageAlt}
               fill
               priority={idx === 0}
+              quality={90}
               sizes="100vw"
-              className="object-cover object-center"
+              className={`object-cover ${slide.objectPosition ?? "object-center"}`}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#0d130f]/88 via-[#0d130f]/62 to-[#0d130f]/25" />
+            {/* Minimal bottom-edge vignette only so photos remain bright and sharp */}
+            <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-black/45 via-black/15 to-transparent" />
           </div>
         ))}
 
-        {/* Editorial Foreground Copy */}
-        <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-          <div className="max-w-2xl">
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.16em] text-amber-300 mb-3">
+        {/* Compact Grounded Text Panel (leaves 75%+ of photo completely bright & unobstructed) */}
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-32 pb-6 sm:pb-10">
+          <div className="max-w-xl bg-[#111713]/82 border-l-4 border-amber-400 rounded-md px-5 py-5 sm:px-7 sm:py-6 shadow-md">
+            <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-amber-300 mb-2">
               {current.eyebrow}
             </p>
 
-            <h1 className="font-serif-display font-bold text-3xl sm:text-5xl lg:text-[54px] leading-[1.12] tracking-tight text-white">
+            <h1 className="font-serif-display font-bold text-2xl sm:text-4xl lg:text-[42px] leading-[1.16] tracking-tight text-white">
               {current.title}
             </h1>
 
-            <p className="mt-4 sm:mt-5 text-base sm:text-lg text-stone-100/90 leading-relaxed max-w-xl">
+            <p className="mt-3 text-sm sm:text-base text-stone-100 leading-relaxed">
               {current.subtitle}
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+            <div className="mt-5 flex flex-wrap items-center gap-3">
               <Link
                 href={current.primaryCta.href}
-                className="inline-flex items-center justify-center bg-forest hover:bg-forest-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
+                className="inline-flex items-center justify-center bg-forest hover:bg-forest-dark text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
               >
                 {current.primaryCta.label}
               </Link>
               <Link
                 href={current.secondaryCta.href}
-                className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/40 font-semibold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
+                className="inline-flex items-center gap-2 bg-white/14 hover:bg-white/24 text-white border border-white/45 font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
               >
                 <span>{current.secondaryCta.label}</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -79,14 +81,14 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Bottom Editorial Story Bar */}
-      <div className="relative z-10 border-t border-white/15 bg-[#101612]/90">
+      {/* Bottom Editorial Slide Switcher */}
+      <div className="relative z-10 border-t border-white/15 bg-[#111713]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-white/15">
           {HERO_SLIDES.map((s, idx) => {
             const isActive = idx === active;
             return (
               <button
-                key={s.title}
+                key={s.image}
                 type="button"
                 onClick={() => setActive(idx)}
                 className={`text-left py-3.5 sm:px-5 first:sm:pl-0 last:sm:pr-0 transition-colors cursor-pointer flex items-center gap-3 ${

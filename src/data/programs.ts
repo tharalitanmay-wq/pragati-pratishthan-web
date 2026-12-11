@@ -4,6 +4,7 @@ export interface HeroSlide {
   subtitle: string;
   image: string;
   imageAlt: string;
+  objectPosition?: string;
   primaryCta: { label: string; href: string };
   secondaryCta: { label: string; href: string };
 }
@@ -15,17 +16,21 @@ export const HERO_SLIDES: HeroSlide[] = [
     subtitle:
       "Empowering 72 hearing-impaired tribal students in Jawhar with quality education, speech therapy, Warli art, and life skills.",
     image: "/images/programs/hero-school.jpg",
-    imageAlt: "Students at Pragati Pratishthan Hearing Impaired School in Jawhar",
+    imageAlt:
+      "Students and teachers at Pragati Pratishthan Hearing Impaired School in Jawhar",
+    objectPosition: "object-[center_30%]",
     primaryCta: { label: "Support a Student", href: "/donate" },
     secondaryCta: { label: "Explore Our Work", href: "/our-impact" },
   },
   {
-    eyebrow: "Agricultural & Water Resilience",
-    title: "Agricultural Development",
+    eyebrow: "Education & Residential Care",
+    title: "Tribal Student Hostel & Nutrition",
     subtitle:
-      "Building check dams, farm ponds, and solar-powered irrigation to strengthen rural incomes and halt distress migration.",
+      "Supporting over 700 tribal students through our Mokhada hostel since 1986 with safe residential care, nutritious meals, and academic guidance.",
     image: "/images/programs/hero-agri.jpg",
-    imageAlt: "Tribal farmers and agricultural plot supported by Pragati Pratishthan",
+    imageAlt:
+      "Residential tribal students lined up with meal plates at Pragati Pratishthan campus",
+    objectPosition: "object-[center_25%]",
     primaryCta: { label: "Our Impact", href: "/our-impact" },
     secondaryCta: { label: "Volunteer With Us", href: "/join-us" },
   },
@@ -33,9 +38,11 @@ export const HERO_SLIDES: HeroSlide[] = [
     eyebrow: "Serving Palghar Since 1972",
     title: "Empowering One Lac Tribals",
     subtitle:
-      "Striving toward collective, integrated development in Palghar District by building community ownership and partnerships.",
+      "Strengthening tribal villages across Palghar District through watershed dams, sustainable farming, clean tap water, and community ownership.",
     image: "/images/programs/hero-community.jpg",
-    imageAlt: "Community gathering and integrated rural development in Palghar",
+    imageAlt:
+      "Aerial view of a rural tribal village and cultivated green farmlands in Palghar",
+    objectPosition: "object-center",
     primaryCta: { label: "Donate Now", href: "/donate" },
     secondaryCta: { label: "Read Our Story", href: "/our-story" },
   },
