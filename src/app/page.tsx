@@ -15,36 +15,61 @@ import { BLOG_POSTS } from "@/data/blog";
 
 export default function HomePage() {
   const [leadProgram, ...otherPrograms] = CORE_PROGRAMS;
+  const marqueeStats = [...HEADLINE_STATS, ...HEADLINE_STATS];
 
   return (
     <>
       {/* 1. Editorial Hero */}
       <HeroSection />
 
-      {/* 2. Grounded Impact Ledger */}
+      {/* 2. Continuous Horizontal Impact Marquee */}
       <section
         aria-label="Key impact highlights"
-        className="bg-warm border-b border-line"
+        className="bg-warm border-b border-line overflow-hidden py-8 sm:py-10"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-11 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 divide-y sm:divide-y-0 sm:divide-x divide-line">
-          {HEADLINE_STATS.map((stat, idx) => (
-            <div
-              key={stat.label}
-              className={`pt-6 first:pt-0 sm:pt-0 ${
-                idx > 0 ? "sm:pl-8" : ""
-              }`}
-            >
-              <p className="font-serif-display font-bold text-3xl sm:text-4xl text-espresso tabular-nums">
-                {stat.value}
-              </p>
-              <p className="mt-1.5 font-bold text-sm sm:text-base text-ink">
-                {stat.label}
-              </p>
-              <p className="mt-1 text-xs sm:text-sm text-muted leading-snug">
-                {stat.detail}
-              </p>
-            </div>
-          ))}
+        <div className="animate-stats-marquee">
+          <div className="flex shrink-0 motion-reduce:grid motion-reduce:w-full motion-reduce:max-w-7xl motion-reduce:mx-auto motion-reduce:px-4 motion-reduce:sm:px-6 motion-reduce:lg:px-8 motion-reduce:grid-cols-1 motion-reduce:sm:grid-cols-2 motion-reduce:lg:grid-cols-4 motion-reduce:gap-8">
+            {marqueeStats.map((stat, idx) => (
+              <div
+                key={`track-a-${idx}-${stat.label}`}
+                className={`w-[270px] sm:w-[310px] lg:w-[340px] shrink-0 px-7 sm:px-9 border-r border-line motion-reduce:w-auto motion-reduce:px-0 motion-reduce:border-r-0 ${
+                  idx >= HEADLINE_STATS.length ? "motion-reduce:hidden" : ""
+                }`}
+              >
+                <p className="font-serif-display font-bold text-3xl sm:text-4xl text-espresso tabular-nums whitespace-nowrap">
+                  {stat.value}
+                </p>
+                <p className="mt-1.5 font-bold text-sm sm:text-base text-ink">
+                  {stat.label}
+                </p>
+                <p className="mt-1 text-xs sm:text-sm text-muted leading-snug">
+                  {stat.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div
+            aria-hidden="true"
+            className="flex shrink-0 motion-reduce:hidden"
+          >
+            {marqueeStats.map((stat, idx) => (
+              <div
+                key={`track-b-${idx}-${stat.label}`}
+                className="w-[270px] sm:w-[310px] lg:w-[340px] shrink-0 px-7 sm:px-9 border-r border-line"
+              >
+                <p className="font-serif-display font-bold text-3xl sm:text-4xl text-espresso tabular-nums whitespace-nowrap">
+                  {stat.value}
+                </p>
+                <p className="mt-1.5 font-bold text-sm sm:text-base text-ink">
+                  {stat.label}
+                </p>
+                <p className="mt-1 text-xs sm:text-sm text-muted leading-snug">
+                  {stat.detail}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

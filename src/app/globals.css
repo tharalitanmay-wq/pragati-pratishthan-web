@@ -55,8 +55,30 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+@keyframes stats-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-stats-marquee {
+  display: flex;
+  width: max-content;
+  animation: stats-marquee 38s linear infinite;
+  will-change: transform;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .animate-stats-marquee {
+    animation: none;
+    width: 100%;
+    flex-wrap: wrap;
   }
 }
