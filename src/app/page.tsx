@@ -1,6 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
+import {
+  ArrowRight,
+  Droplets,
+  GraduationCap,
+  Sun,
+  Wrench,
+} from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
 import { ImpactTimeline } from "@/components/ImpactTimeline";
 import { VolunteerBanner } from "@/components/VolunteerBanner";
@@ -12,6 +18,13 @@ import {
 } from "@/data/programs";
 import { CSR_PARTNERS, SITE_INFO, TESTIMONIALS } from "@/data/site";
 import { BLOG_POSTS } from "@/data/blog";
+
+const PROGRAM_ICONS = {
+  education: GraduationCap,
+  skills: Wrench,
+  water: Droplets,
+  agriculture: Sun,
+} as const;
 
 export default function HomePage() {
   const [leadProgram, ...otherPrograms] = CORE_PROGRAMS;
@@ -150,11 +163,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. What We Do — Lead Feature + 3-Column Editorial Row */}
+      {/* 4. What We Do — Elevated Lead Feature + 3-Card Program Grid */}
       <section className="py-16 sm:py-22 bg-white border-y border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-line">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 mb-10 border-b border-line">
               <div className="max-w-2xl">
                 <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                   What We Do
@@ -170,7 +183,7 @@ export default function HomePage() {
               </div>
               <Link
                 href="/our-approach"
-                className="inline-flex items-center gap-2 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors shrink-0"
+                className="inline-flex items-center gap-2 border border-line bg-canvas hover:bg-warm text-espresso font-semibold text-sm px-5 py-2.5 rounded-md transition-colors shrink-0"
               >
                 <span>Explore Our Approach</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -179,79 +192,123 @@ export default function HomePage() {
           </Reveal>
 
           {/* Lead Program Feature */}
-          <div className="py-10 sm:py-12 border-b border-line">
-            <article className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-              <Reveal className="lg:col-span-6">
-                <div className="relative aspect-[16/10] w-full rounded-md overflow-hidden border border-line">
-                  <Image
-                    src={leadProgram.image}
-                    alt={leadProgram.imageAlt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover"
-                  />
+          <Reveal className="mb-10">
+            <article className="group rounded-lg bg-canvas border border-line overflow-hidden hover:border-clay hover:shadow-md transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 items-stretch">
+              <div className="lg:col-span-6 relative aspect-[16/10] lg:aspect-auto lg:min-h-[340px] w-full overflow-hidden">
+                <Image
+                  src={leadProgram.image}
+                  alt={leadProgram.imageAlt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className={`object-cover ${leadProgram.objectPosition} group-hover:scale-[1.03] transition-transform duration-500`}
+                />
+              </div>
+              <div className="lg:col-span-6 p-7 sm:p-9 lg:p-10 flex flex-col justify-between space-y-5">
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-espresso">
+                      <span className="w-7 h-7 rounded-sm bg-peach/55 text-espresso flex items-center justify-center">
+                        <GraduationCap className="w-4 h-4" aria-hidden="true" />
+                      </span>
+                      <span>{leadProgram.category}</span>
+                    </span>
+                    <span className="font-serif-display font-bold text-sm text-clay tabular-nums">
+                      01
+                    </span>
+                  </div>
+
+                  <h3 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink leading-snug group-hover:text-espresso transition-colors">
+                    {leadProgram.title}
+                  </h3>
+
+                  <p className="border-l-2 border-espresso bg-warm/80 px-3.5 py-2 text-xs sm:text-sm font-semibold text-espresso">
+                    {leadProgram.metric}
+                  </p>
+
+                  <p className="text-sm sm:text-base text-muted leading-relaxed">
+                    {leadProgram.summary}
+                  </p>
                 </div>
-              </Reveal>
-              <Reveal className="lg:col-span-6 space-y-4" delay={0.08}>
-                <p className="text-xs font-bold uppercase tracking-wider text-clay-dark">
-                  {leadProgram.category} &mdash; {leadProgram.metric}
-                </p>
-                <h3 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink leading-snug">
-                  {leadProgram.title}
-                </h3>
-                <p className="text-base text-muted leading-relaxed">
-                  {leadProgram.summary}
-                </p>
-                <div className="pt-2">
+
+                <div className="pt-4 border-t border-line flex items-center justify-between">
                   <Link
                     href="/our-impact"
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
+                    className="inline-flex items-center gap-2 bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
                   >
                     <span>View Education Outcomes</span>
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    <ArrowRight
+                      className="w-4 h-4 group-hover:translate-x-0.5 transition-transform"
+                      aria-hidden="true"
+                    />
                   </Link>
                 </div>
-              </Reveal>
+              </div>
             </article>
-          </div>
+          </Reveal>
 
           {/* Supporting 3 Programs */}
-          <div className="pt-10 grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
-            {otherPrograms.map((program, idx) => (
-              <Reveal key={program.id} delay={idx * 0.08}>
-                <article className="flex flex-col h-full justify-between">
-                  <div>
-                    <div className="relative aspect-[4/3] w-full rounded-md overflow-hidden border border-line mb-5">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-8">
+            {otherPrograms.map((program, idx) => {
+              const Icon = PROGRAM_ICONS[program.id];
+              return (
+                <Reveal key={program.id} delay={idx * 0.08} className="h-full">
+                  <article className="group h-full rounded-lg bg-canvas border border-line overflow-hidden hover:border-clay hover:-translate-y-1 hover:shadow-md transition-all duration-300 flex flex-col">
+                    <div className="relative aspect-[16/11] w-full overflow-hidden border-b border-line">
                       <Image
                         src={program.image}
                         alt={program.imageAlt}
                         fill
                         sizes="(max-width: 768px) 100vw, 33vw"
-                        className="object-cover"
+                        className={`object-cover ${program.objectPosition} group-hover:scale-[1.04] transition-transform duration-500`}
                       />
                     </div>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-clay-dark mb-1.5">
-                      {program.metric}
-                    </p>
-                    <h3 className="font-serif-display font-bold text-xl text-ink leading-snug">
-                      {program.title}
-                    </h3>
-                    <p className="mt-2.5 text-sm text-muted leading-relaxed">
-                      {program.summary}
-                    </p>
-                  </div>
-                  <div className="mt-5 pt-3 border-t border-line">
-                    <Link
-                      href="/our-impact"
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
-                    >
-                      <span>Explore Outcomes</span>
-                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                    </Link>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
+
+                    <div className="p-6 flex-1 flex flex-col justify-between space-y-5">
+                      <div className="space-y-3">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-clay-dark">
+                            <span className="w-7 h-7 rounded-sm bg-peach/55 text-espresso flex items-center justify-center shrink-0">
+                              <Icon className="w-4 h-4" aria-hidden="true" />
+                            </span>
+                            <span>{program.category}</span>
+                          </span>
+                          <span className="font-serif-display font-bold text-sm text-clay tabular-nums">
+                            0{idx + 2}
+                          </span>
+                        </div>
+
+                        <h3 className="font-serif-display font-bold text-xl text-ink leading-snug group-hover:text-espresso transition-colors">
+                          {program.title}
+                        </h3>
+
+                        <p className="border-l-2 border-clay bg-warm/75 px-3 py-1.5 text-xs font-semibold text-espresso leading-snug">
+                          {program.metric}
+                        </p>
+
+                        <p className="text-sm text-muted leading-relaxed">
+                          {program.summary}
+                        </p>
+                      </div>
+
+                      <div className="pt-4 border-t border-line">
+                        <Link
+                          href="/our-impact"
+                          className="inline-flex items-center justify-between w-full text-sm font-bold text-espresso group-hover:text-espresso-dark transition-colors"
+                        >
+                          <span>Explore Outcomes</span>
+                          <span className="w-7 h-7 rounded-sm bg-warm group-hover:bg-espresso group-hover:text-white flex items-center justify-center transition-colors">
+                            <ArrowRight
+                              className="w-4 h-4 group-hover:translate-x-0.5 transition-transform"
+                              aria-hidden="true"
+                            />
+                          </span>
+                        </Link>
+                      </div>
+                    </div>
+                  </article>
+                </Reveal>
+              );
+            })}
           </div>
         </div>
       </section>

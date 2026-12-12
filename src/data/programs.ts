@@ -126,6 +126,7 @@ export const CORE_PROGRAMS = [
       "Since 1986, our hostel in Mokhada has supported over 700 tribal students. Since 1985, our residential Hearing Impaired School & rehabilitation centre has empowered over 400 students—and currently serves 72 students with speech therapy, Craft, Warli Art, and Karate.",
     image: "/images/programs/school-campus.jpg",
     imageAlt: "Pragati Pratishthan rural school campus and students",
+    objectPosition: "object-center",
   },
   {
     id: "skills",
@@ -136,6 +137,7 @@ export const CORE_PROGRAMS = [
       "Our Skill Development Center in Jawhar provides hands-on vocational training in Stitching, Computer Literacy (including AI basics), Bakery using local millets like Raagi and Bhagar, and Fabrication for employment and self-sufficiency.",
     image: "/images/programs/tailoring.jpg",
     imageAlt: "Women learning tailoring and stitching skills at Jawhar center",
+    objectPosition: "object-[center_22%]",
   },
   {
     id: "water",
@@ -146,6 +148,7 @@ export const CORE_PROGRAMS = [
       "By installing community piped tap water systems in remote hilly villages across Palghar District, we have saved over 30,000 women from arduous daily water walks, freeing time for health, family, and education.",
     image: "/images/programs/water-woman.jpg",
     imageAlt: "Woman carrying metal water vessels in tribal Maharashtra",
+    objectPosition: "object-[center_14%]",
   },
   {
     id: "agriculture",
@@ -156,8 +159,9 @@ export const CORE_PROGRAMS = [
       "Constructing 24 cement dams, 10 wire mesh dams, and over 50 farm ponds since 2003—paired with solar pump irrigation for 250+ farmers (lifting incomes by 30–35%) and 26 Solar Gram villages with 213 street lights.",
     image: "/images/programs/smart-agri.jpg",
     imageAlt: "Smart agriculture plot and water conservation in Palghar",
+    objectPosition: "object-center",
   },
-];
+] as const;
 
 export interface TimelineMilestone {
   year: string;
