@@ -24,7 +24,7 @@ export function HeroSection() {
       className="relative bg-[#111713] text-white overflow-hidden"
     >
       {/* Bright, Sharp Full-Bleed Background Photography */}
-      <div className="relative min-h-[500px] sm:min-h-[560px] lg:min-h-[620px] flex items-end">
+      <div className="relative min-h-[520px] sm:min-h-[590px] lg:min-h-[650px] flex items-end">
         {HERO_SLIDES.map((slide, idx) => (
           <div
             key={slide.image}
@@ -45,41 +45,37 @@ export function HeroSection() {
           </div>
         ))}
 
-        {/* Seamless, edge-free natural fade along bottom-left only (upper/right photo stays 100% bright) */}
+        {/* Ultra-light bottom-only fade (upper 60%+ has 0% overlay so photos stay bright and crisp) */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-[56%] bg-gradient-to-t from-[#111713]/85 via-[#111713]/35 to-transparent"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(14,20,16,0.52)_0%,rgba(14,20,16,0.16)_45%,transparent_72%)]"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[42%] bg-gradient-to-t from-black/60 via-black/22 to-transparent"
         />
 
-        {/* Seamlessly Integrated Hero Typography (No Card / No Box / No Borders) */}
-        <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-36 pb-9 sm:pb-12">
+        {/* Seamlessly Integrated Hero Typography (No Card / No Box / No Heavy Overlay) */}
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-44 pb-8 sm:pb-10">
           <div className="max-w-xl">
-            <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-amber-300 mb-2.5 [text-shadow:0_1px_10px_rgba(0,0,0,0.5)]">
+            <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-amber-300 mb-2 [text-shadow:0_1px_10px_rgba(0,0,0,0.85)]">
               {current.eyebrow}
             </p>
 
-            <h1 className="font-serif-display font-bold text-3xl sm:text-4xl lg:text-[46px] leading-[1.14] tracking-tight text-white [text-shadow:0_2px_16px_rgba(0,0,0,0.48)]">
+            <h1 className="font-serif-display font-bold text-3xl sm:text-4xl lg:text-[46px] leading-[1.14] tracking-tight text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.75),0_1px_3px_rgba(0,0,0,0.9)]">
               {current.title}
             </h1>
 
-            <p className="mt-3.5 text-sm sm:text-base text-white/95 leading-relaxed [text-shadow:0_1px_10px_rgba(0,0,0,0.48)]">
+            <p className="mt-3 text-sm sm:text-base text-white leading-relaxed [text-shadow:0_1px_12px_rgba(0,0,0,0.85),0_1px_3px_rgba(0,0,0,0.9)]">
               {current.subtitle}
             </p>
 
-            <div className="mt-6 flex flex-wrap items-center gap-3.5">
+            <div className="mt-5 flex flex-wrap items-center gap-3.5">
               <Link
                 href={current.primaryCta.href}
-                className="inline-flex items-center justify-center bg-forest hover:bg-forest-dark text-white font-semibold text-sm px-6 py-3 rounded-md shadow-sm transition-colors"
+                className="inline-flex items-center justify-center bg-forest hover:bg-forest-dark text-white font-semibold text-sm px-6 py-3 rounded-md shadow-md transition-colors"
               >
                 {current.primaryCta.label}
               </Link>
               <Link
                 href={current.secondaryCta.href}
-                className="inline-flex items-center gap-2 bg-black/28 hover:bg-black/45 text-white border border-white/55 font-semibold text-sm px-6 py-3 rounded-md transition-colors"
+                className="inline-flex items-center gap-2 bg-black/35 hover:bg-black/55 text-white border border-white/70 font-semibold text-sm px-6 py-3 rounded-md shadow-sm transition-colors"
               >
                 <span>{current.secondaryCta.label}</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
