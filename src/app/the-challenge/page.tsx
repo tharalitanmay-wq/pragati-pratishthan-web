@@ -53,7 +53,7 @@ export default function TheChallengePage() {
                     reversed ? "lg:order-1" : ""
                   }`}
                 >
-                  <p className="text-xs font-bold uppercase tracking-widest text-terracotta tabular-nums">
+                  <p className="text-xs font-bold uppercase tracking-widest text-clay-dark tabular-nums">
                     Challenge 0{idx + 1}
                   </p>
                   <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -65,7 +65,7 @@ export default function TheChallengePage() {
                   <div className="pt-1">
                     <Link
                       href="/our-approach"
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:text-forest-dark transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
                     >
                       <span>See How We Address This</span>
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />

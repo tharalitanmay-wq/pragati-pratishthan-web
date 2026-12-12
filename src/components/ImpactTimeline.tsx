@@ -36,7 +36,7 @@ export function ImpactTimeline() {
               onClick={() => setFilter(tab.id)}
               className={`pb-3 -mb-[13px] text-xs sm:text-sm font-semibold border-b-2 transition-colors cursor-pointer ${
                 filter === tab.id
-                  ? "border-forest text-forest"
+                  ? "border-espresso text-espresso"
                   : "border-transparent text-muted hover:text-ink"
               }`}
             >
@@ -45,7 +45,7 @@ export function ImpactTimeline() {
           ))}
         </div>
         <p className="text-xs text-muted">
-          Entries marked <span className="font-bold text-forest">*</span> are
+          Entries marked <span className="font-bold text-espresso">*</span> are
           actively ongoing.
         </p>
       </div>
@@ -58,7 +58,7 @@ export function ImpactTimeline() {
             className="py-5 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-baseline"
           >
             <div className="md:col-span-2">
-              <span className="font-serif-display font-bold text-lg text-indigo tabular-nums">
+              <span className="font-serif-display font-bold text-lg text-espresso tabular-nums">
                 {item.year}
               </span>
             </div>
@@ -74,12 +74,12 @@ export function ImpactTimeline() {
             </div>
             <div className="md:col-span-2 md:text-right">
               {item.ongoing ? (
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-forest">
-                  <span className="w-1.5 h-1.5 rounded-full bg-forest" />
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-espresso">
+                  <span className="w-1.5 h-1.5 rounded-full bg-espresso" />
                   Ongoing
                 </span>
               ) : (
-                <span className="text-xs font-medium text-muted">
+                <span className="text-xs font-medium text-clay-dark">
                   Milestone
                 </span>
               )}

@@ -27,7 +27,7 @@ export default function OurApproachPage() {
       <section className="py-14 sm:py-16 bg-white border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-forest">
+            <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
               How Change Happens
             </p>
             <h2 className="mt-2 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -59,7 +59,7 @@ export default function OurApproachPage() {
                   i > 0 ? "md:pl-8" : ""
                 }`}
               >
-                <span className="font-serif-display font-bold text-2xl text-terracotta tabular-nums">
+                <span className="font-serif-display font-bold text-2xl text-espresso tabular-nums">
                   {card.step}
                 </span>
                 <h3 className="mt-2 font-serif-display font-bold text-xl text-ink">
@@ -99,7 +99,7 @@ export default function OurApproachPage() {
                 {section.highlights.map((tag) => (
                   <li
                     key={tag}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-forest"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-espresso"
                   >
                     <Check className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>{tag}</span>

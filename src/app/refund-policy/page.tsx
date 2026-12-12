@@ -37,14 +37,14 @@ export default function RefundPolicyPage() {
             assistance with a donation receipt, please contact us promptly at{" "}
             <a
               href={`mailto:${SITE_INFO.email}`}
-              className="text-forest font-semibold hover:underline"
+              className="text-espresso font-semibold hover:underline"
             >
               {SITE_INFO.email}
             </a>{" "}
             or{" "}
             <a
               href={SITE_INFO.phoneHref}
-              className="text-forest font-semibold hover:underline"
+              className="text-espresso font-semibold hover:underline"
             >
               {SITE_INFO.phoneDisplay}
             </a>

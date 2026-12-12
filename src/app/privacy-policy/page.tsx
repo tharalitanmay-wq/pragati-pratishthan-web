@@ -50,7 +50,7 @@ export default function PrivacyPolicyPage() {
               would like to be removed from our mailing updates, please email{" "}
               <a
                 href={`mailto:${SITE_INFO.email}`}
-                className="text-forest font-semibold hover:underline"
+                className="text-espresso font-semibold hover:underline"
               >
                 {SITE_INFO.email}
               </a>

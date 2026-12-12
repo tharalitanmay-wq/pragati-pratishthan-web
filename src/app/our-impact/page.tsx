@@ -82,7 +82,7 @@ export default function OurImpactPage() {
                     reversed ? "lg:order-1" : ""
                   }`}
                 >
-                  <p className="text-xs font-bold uppercase tracking-wider text-forest">
+                  <p className="text-xs font-bold uppercase tracking-wider text-clay-dark">
                     {item.headline}
                   </p>
                   <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -101,7 +101,7 @@ export default function OurImpactPage() {
       <section className="py-16 sm:py-20 bg-white border-t border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-indigo">
+            <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
               Historical Archive
             </p>
             <h2 className="mt-2 font-serif-display font-bold text-3xl text-ink">

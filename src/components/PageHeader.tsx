@@ -28,14 +28,14 @@ export function PageHeader({
               aria-label="Breadcrumb"
               className="flex items-center gap-1.5 text-xs sm:text-sm text-muted mb-5"
             >
-              <Link href="/" className="hover:text-forest transition-colors">
+              <Link href="/" className="hover:text-espresso transition-colors">
                 Home
               </Link>
               <ChevronRight className="w-3.5 h-3.5 opacity-60" aria-hidden="true" />
               <span className="text-ink font-semibold">{breadcrumbLabel}</span>
             </nav>
 
-            <p className="text-xs font-bold uppercase tracking-widest text-terracotta mb-2.5">
+            <p className="text-xs font-bold uppercase tracking-widest text-clay-dark mb-2.5">
               {eyebrow}
             </p>
             <h1 className="font-serif-display font-bold text-3xl sm:text-4xl lg:text-[44px] text-ink tracking-tight leading-[1.15]">

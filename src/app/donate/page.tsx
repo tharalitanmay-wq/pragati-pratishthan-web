@@ -48,7 +48,7 @@ export default function DonatePage() {
               </figcaption>
             </figure>
 
-            <div className="border-l-2 border-indigo pl-4 py-1 text-xs text-muted space-y-1.5 leading-relaxed">
+            <div className="border-l-2 border-espresso pl-4 py-1 text-xs text-muted space-y-1.5 leading-relaxed">
               <p className="font-bold text-ink text-sm">
                 Receipt &amp; Bank Transfer Support
               </p>
@@ -57,14 +57,14 @@ export default function DonatePage() {
                 message{" "}
                 <a
                   href="tel:+919561597250"
-                  className="font-bold text-forest hover:underline"
+                  className="font-bold text-espresso hover:underline"
                 >
                   +91 95615 97250
                 </a>{" "}
                 or email{" "}
                 <a
                   href="mailto:pragatipratishthan7@gmail.com"
-                  className="font-bold text-forest hover:underline"
+                  className="font-bold text-espresso hover:underline"
                 >
                   pragatipratishthan7@gmail.com
                 </a>{" "}

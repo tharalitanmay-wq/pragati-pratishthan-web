@@ -1,30 +1,34 @@
 @import "tailwindcss";
 
 :root {
-  --surface-canvas: #faf8f4;
-  --surface-warm: #f2ede3;
+  --surface-canvas: #fcf7f2;
+  --surface-warm: #f2eae1;
+  --surface-stone: #ccbeb1;
+  --surface-peach: #ffdbbb;
   --surface-card: #ffffff;
-  --ink-primary: #1a1d1b;
-  --ink-secondary: #4a524d;
-  --brand-green: #0e6b3a;
-  --brand-green-dark: #094f2a;
-  --brand-indigo: #1e2269;
-  --brand-terracotta: #b93829;
-  --brand-amber: #c77d16;
-  --border-subtle: #dcd5c7;
+  --ink-primary: #2c1e12;
+  --ink-secondary: #635040;
+  --brand-espresso: #664930;
+  --brand-espresso-dark: #4b3421;
+  --brand-espresso-deep: #2c1e12;
+  --brand-clay: #997e67;
+  --brand-clay-dark: #7c624c;
+  --border-subtle: #ccbeb1;
 }
 
 @theme inline {
   --color-canvas: var(--surface-canvas);
   --color-warm: var(--surface-warm);
+  --color-stone: var(--surface-stone);
+  --color-peach: var(--surface-peach);
   --color-card: var(--surface-card);
   --color-ink: var(--ink-primary);
   --color-muted: var(--ink-secondary);
-  --color-forest: var(--brand-green);
-  --color-forest-dark: var(--brand-green-dark);
-  --color-indigo: var(--brand-indigo);
-  --color-terracotta: var(--brand-terracotta);
-  --color-amber: var(--brand-amber);
+  --color-espresso: var(--brand-espresso);
+  --color-espresso-dark: var(--brand-espresso-dark);
+  --color-espresso-deep: var(--brand-espresso-deep);
+  --color-clay: var(--brand-clay);
+  --color-clay-dark: var(--brand-clay-dark);
   --color-line: var(--border-subtle);
   --font-serif: var(--font-lora), Georgia, serif;
   --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;

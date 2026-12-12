@@ -35,30 +35,30 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-canvas/95 backdrop-blur-sm border-b border-line">
-      {/* Quiet Top Contact Bar */}
-      <div className="bg-[#16291e] text-stone-200 text-xs border-b border-black/15">
+      {/* Top Contact Bar */}
+      <div className="bg-espresso-dark text-peach/90 text-xs border-b border-espresso-deep/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between gap-4">
           <div className="flex items-center gap-5 truncate">
             <a
               href={`mailto:${SITE_INFO.email}`}
               className="inline-flex items-center gap-1.5 hover:text-white transition-colors truncate"
             >
-              <Mail className="w-3.5 h-3.5 shrink-0 text-emerald-300" aria-hidden="true" />
+              <Mail className="w-3.5 h-3.5 shrink-0 text-peach" aria-hidden="true" />
               <span className="truncate">{SITE_INFO.email}</span>
             </a>
             <a
               href={SITE_INFO.phoneHref}
               className="hidden sm:inline-flex items-center gap-1.5 hover:text-white transition-colors shrink-0"
             >
-              <Phone className="w-3.5 h-3.5 shrink-0 text-emerald-300" aria-hidden="true" />
+              <Phone className="w-3.5 h-3.5 shrink-0 text-peach" aria-hidden="true" />
               <span>{SITE_INFO.phoneDisplay}</span>
             </a>
           </div>
           <div className="flex items-center gap-4 shrink-0">
-            <span className="hidden md:inline text-stone-300">
+            <span className="hidden md:inline text-stone">
               Jawhar &amp; Mokhada, Palghar District
             </span>
-            <div className="flex items-center gap-3 text-stone-300">
+            <div className="flex items-center gap-3 text-stone">
               {SITE_INFO.socials.map((s) => (
                 <a
                   key={s.name}
@@ -66,7 +66,7 @@ export function Navbar() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Pragati Pratishthan on ${s.name}`}
-                  className="hover:text-white transition-colors text-[11px] font-medium"
+                  className="hover:text-peach transition-colors text-[11px] font-medium"
                 >
                   {s.name === "X (Twitter)" ? "X" : s.name}
                 </a>
@@ -82,7 +82,7 @@ export function Navbar() {
           {/* Brand Logo */}
           <Link
             href="/"
-            className="flex items-center gap-3 group shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-forest rounded-sm"
+            className="flex items-center gap-3 group shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-espresso rounded-sm"
           >
             <div className="w-11 h-12 sm:w-12 sm:h-13 relative bg-white border border-line p-1 shrink-0 flex items-center justify-center rounded-sm">
               <Image
@@ -95,7 +95,7 @@ export function Navbar() {
               />
             </div>
             <div className="leading-tight">
-              <span className="block font-serif-display font-bold text-base sm:text-lg text-ink group-hover:text-forest transition-colors">
+              <span className="block font-serif-display font-bold text-base sm:text-lg text-ink group-hover:text-espresso transition-colors">
                 {SITE_INFO.name}
               </span>
               <span className="block text-[11px] sm:text-xs font-medium text-muted tracking-wide">
@@ -132,8 +132,8 @@ export function Navbar() {
                       }
                       className={`inline-flex items-center gap-1 px-3.5 py-2 text-sm font-semibold transition-colors border-b-2 ${
                         active
-                          ? "text-forest border-forest"
-                          : "text-ink border-transparent hover:text-forest"
+                          ? "text-espresso border-espresso"
+                          : "text-ink border-transparent hover:text-espresso"
                       }`}
                     >
                       {item.label}
@@ -157,8 +157,8 @@ export function Navbar() {
                                 onClick={closeMenus}
                                 className={`block px-4 py-2.5 transition-colors border-l-2 ${
                                   subActive
-                                    ? "bg-warm/60 text-forest border-forest"
-                                    : "border-transparent hover:bg-warm/50 text-ink"
+                                    ? "bg-warm text-espresso border-espresso"
+                                    : "border-transparent hover:bg-warm/60 text-ink"
                                 }`}
                               >
                                 <span className="block text-sm font-semibold">
@@ -185,8 +185,8 @@ export function Navbar() {
                   href={item.href}
                   className={`px-3.5 py-2 text-sm font-semibold transition-colors border-b-2 ${
                     active
-                      ? "text-forest border-forest"
-                      : "text-ink border-transparent hover:text-forest"
+                      ? "text-espresso border-espresso"
+                      : "text-ink border-transparent hover:text-espresso"
                   }`}
                 >
                   {item.label}
@@ -199,7 +199,7 @@ export function Navbar() {
           <div className="flex items-center gap-2.5">
             <Link
               href="/donate"
-              className="inline-flex items-center justify-center bg-forest hover:bg-forest-dark text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-forest"
+              className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-espresso"
             >
               Donate
             </Link>
@@ -262,7 +262,7 @@ export function Navbar() {
                             onClick={closeMenus}
                             className={`block px-3 py-2 rounded-sm text-sm font-medium ${
                               pathname === sub.href
-                                ? "bg-warm text-forest font-semibold"
+                                ? "bg-warm text-espresso font-semibold"
                                 : "text-muted hover:text-ink hover:bg-warm/50"
                             }`}
                           >
@@ -282,8 +282,8 @@ export function Navbar() {
                   onClick={closeMenus}
                   className={`block px-2 py-3 text-sm font-semibold ${
                     pathname === item.href
-                      ? "text-forest"
-                      : "text-ink hover:text-forest"
+                      ? "text-espresso"
+                      : "text-ink hover:text-espresso"
                   }`}
                 >
                   {item.label}
@@ -296,14 +296,14 @@ export function Navbar() {
                 href={SITE_INFO.phoneHref}
                 className="inline-flex items-center gap-2 font-medium text-ink"
               >
-                <Phone className="w-3.5 h-3.5 text-forest" />
+                <Phone className="w-3.5 h-3.5 text-espresso" />
                 {SITE_INFO.phoneDisplay}
               </a>
               <a
                 href={`mailto:${SITE_INFO.email}`}
                 className="inline-flex items-center gap-2 font-medium text-ink"
               >
-                <Mail className="w-3.5 h-3.5 text-forest" />
+                <Mail className="w-3.5 h-3.5 text-espresso" />
                 {SITE_INFO.email}
               </a>
             </div>

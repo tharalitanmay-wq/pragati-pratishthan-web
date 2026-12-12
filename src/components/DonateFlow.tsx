@@ -94,7 +94,7 @@ export function DonateFlow() {
       {/* Sponsorship Opportunities Schedule */}
       <div className="bg-white border border-line rounded-md p-6 sm:p-8">
         <div className="mb-6">
-          <p className="text-xs font-bold uppercase tracking-widest text-forest">
+          <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
             Support Opportunities
           </p>
           <h2 className="mt-1 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -116,8 +116,8 @@ export function DonateFlow() {
                 onClick={() => handleSelectTier(tier.id, tier.suggestedAmount)}
                 className={`w-full text-left py-4 px-3 sm:px-4 transition-colors cursor-pointer flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-l-3 ${
                   isSelected
-                    ? "border-l-forest bg-warm/60"
-                    : "border-l-transparent hover:bg-canvas"
+                    ? "border-l-espresso bg-peach/35"
+                    : "border-l-transparent hover:bg-warm/50"
                 }`}
               >
                 <div className="max-w-xl">
@@ -130,7 +130,7 @@ export function DonateFlow() {
                 </div>
                 <span
                   className={`shrink-0 font-serif-display font-bold text-base tabular-nums ${
-                    isSelected ? "text-forest" : "text-ink"
+                    isSelected ? "text-espresso" : "text-ink"
                   }`}
                 >
                   {tier.amountLabel}
@@ -149,7 +149,7 @@ export function DonateFlow() {
             }}
             className={`text-sm font-semibold px-4 py-2 rounded-md border transition-colors cursor-pointer ${
               selectedTierId === "custom"
-                ? "border-forest bg-forest text-white"
+                ? "border-espresso bg-espresso text-white"
                 : "border-line text-ink hover:bg-warm"
             }`}
           >
@@ -170,8 +170,8 @@ export function DonateFlow() {
             <span
               className={`w-6 h-6 rounded-sm text-xs font-bold flex items-center justify-center ${
                 step === 1
-                  ? "bg-forest text-white"
-                  : "bg-warm text-forest border border-line"
+                  ? "bg-espresso text-white"
+                  : "bg-warm text-espresso border border-line"
               }`}
             >
               {step === 2 ? <Check className="w-3.5 h-3.5" /> : "1"}
@@ -189,7 +189,7 @@ export function DonateFlow() {
             <span
               className={`w-6 h-6 rounded-sm text-xs font-bold flex items-center justify-center ${
                 step === 2
-                  ? "bg-forest text-white"
+                  ? "bg-espresso text-white"
                   : "bg-warm text-muted border border-line"
               }`}
             >
@@ -210,13 +210,13 @@ export function DonateFlow() {
             {error && (
               <div
                 role="alert"
-                className="rounded-md bg-red-50 border border-red-200 text-red-800 px-4 py-3 text-sm font-medium"
+                className="rounded-md bg-[#fdf2ed] border border-clay text-espresso-dark px-4 py-3 text-sm font-medium"
               >
                 {error}
               </div>
             )}
 
-            <div className="border-l-2 border-forest bg-canvas px-4 py-2.5 text-sm">
+            <div className="border-l-2 border-espresso bg-warm/60 px-4 py-2.5 text-sm">
               <span className="font-semibold text-muted">Selected Cause: </span>
               <span className="font-bold text-ink">{categoryLabel}</span>
             </div>
@@ -227,7 +227,7 @@ export function DonateFlow() {
                   htmlFor="donor-name"
                   className="block text-sm font-semibold text-ink mb-1.5"
                 >
-                  Full Name <span className="text-terracotta">*</span>
+                  Full Name <span className="text-clay-dark">*</span>
                 </label>
                 <input
                   id="donor-name"
@@ -236,7 +236,7 @@ export function DonateFlow() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Enter your full name"
-                  className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -245,7 +245,7 @@ export function DonateFlow() {
                   htmlFor="donor-email"
                   className="block text-sm font-semibold text-ink mb-1.5"
                 >
-                  Email Address <span className="text-terracotta">*</span>
+                  Email Address <span className="text-clay-dark">*</span>
                 </label>
                 <input
                   id="donor-email"
@@ -254,7 +254,7 @@ export function DonateFlow() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="you@example.com"
-                  className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -263,7 +263,7 @@ export function DonateFlow() {
                   htmlFor="donor-phone"
                   className="block text-sm font-semibold text-ink mb-1.5"
                 >
-                  Mobile Number <span className="text-terracotta">*</span>
+                  Mobile Number <span className="text-clay-dark">*</span>
                 </label>
                 <input
                   id="donor-phone"
@@ -272,7 +272,7 @@ export function DonateFlow() {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+91 98XXXXXXXX"
-                  className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -282,7 +282,7 @@ export function DonateFlow() {
                   className="block text-sm font-semibold text-ink mb-1.5"
                 >
                   Contribution Amount (INR){" "}
-                  <span className="text-terracotta">*</span>
+                  <span className="text-clay-dark">*</span>
                 </label>
                 <input
                   id="donor-amount"
@@ -293,7 +293,7 @@ export function DonateFlow() {
                   value={amount}
                   onChange={(e) => setAmount(e.target.value)}
                   placeholder="10000"
-                  className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink tabular-nums focus:border-forest focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink tabular-nums focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
             </div>
@@ -304,7 +304,7 @@ export function DonateFlow() {
                   htmlFor="donor-address"
                   className="block text-sm font-semibold text-ink mb-1.5"
                 >
-                  Address <span className="text-terracotta">*</span>
+                  Address <span className="text-clay-dark">*</span>
                 </label>
                 <input
                   id="donor-address"
@@ -313,7 +313,7 @@ export function DonateFlow() {
                   value={address}
                   onChange={(e) => setAddress(e.target.value)}
                   placeholder="City, State, PIN Code"
-                  className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
               <div>
@@ -330,7 +330,7 @@ export function DonateFlow() {
                   onChange={(e) => setPan(e.target.value.toUpperCase())}
                   placeholder="ABCDE1234F"
                   maxLength={10}
-                  className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink uppercase focus:border-forest focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink uppercase focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
             </div>
@@ -338,7 +338,7 @@ export function DonateFlow() {
             <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <p className="text-xs text-muted inline-flex items-center gap-1.5">
                 <ShieldCheck
-                  className="w-4 h-4 text-forest shrink-0"
+                  className="w-4 h-4 text-espresso shrink-0"
                   aria-hidden="true"
                 />
                 <span>
@@ -350,7 +350,7 @@ export function DonateFlow() {
               <button
                 type="submit"
                 disabled={submitting}
-                className="inline-flex items-center justify-center bg-forest hover:bg-forest-dark disabled:opacity-60 text-white font-semibold text-sm sm:text-base px-7 py-3 rounded-md transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark disabled:opacity-60 text-white font-semibold text-sm sm:text-base px-7 py-3 rounded-md transition-colors cursor-pointer"
               >
                 {submitting ? "Proceeding..." : "Proceed to Payment"}
               </button>
@@ -358,9 +358,9 @@ export function DonateFlow() {
           </form>
         ) : (
           <div className="space-y-6">
-            <div className="rounded-md bg-emerald-50 border border-emerald-200 p-4 sm:p-5 flex items-start gap-3">
+            <div className="rounded-md bg-peach/45 border border-clay px-4 py-4 sm:p-5 flex items-start gap-3">
               <CheckCircle2
-                className="w-5 h-5 text-forest shrink-0 mt-0.5"
+                className="w-5 h-5 text-espresso shrink-0 mt-0.5"
                 aria-hidden="true"
               />
               <div className="text-sm">
@@ -373,7 +373,7 @@ export function DonateFlow() {
                     {referenceId}
                   </span>{" "}
                   &bull; Amount:{" "}
-                  <span className="font-bold text-forest tabular-nums">
+                  <span className="font-bold text-espresso tabular-nums">
                     ₹{numericAmount.toLocaleString("en-IN")}
                   </span>
                 </p>
@@ -392,7 +392,7 @@ export function DonateFlow() {
                   />
                 </div>
                 <span className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-muted">
-                  <QrCode className="w-3.5 h-3.5 text-forest" />
+                  <QrCode className="w-3.5 h-3.5 text-espresso" />
                   Scan with any UPI app (GPay, PhonePe, Paytm, BHIM)
                 </span>
               </div>
@@ -421,7 +421,7 @@ export function DonateFlow() {
                   <button
                     type="button"
                     onClick={handleCopyUpi}
-                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-white border border-line text-xs font-bold text-ink hover:bg-forest hover:text-white hover:border-forest transition-colors cursor-pointer"
+                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-white border border-line text-xs font-bold text-ink hover:bg-espresso hover:text-white hover:border-espresso transition-colors cursor-pointer"
                   >
                     {copiedUpi ? (
                       <>
@@ -440,13 +440,13 @@ export function DonateFlow() {
                 <div className="flex flex-wrap gap-3">
                   <a
                     href={upiDeepLink}
-                    className="inline-flex items-center bg-forest hover:bg-forest-dark text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
+                    className="inline-flex items-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
                   >
                     Open UPI App on Mobile
                   </a>
                   <a
                     href={SITE_INFO.phoneHref}
-                    className="inline-flex items-center gap-2 border border-line bg-canvas hover:bg-warm text-indigo font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
+                    className="inline-flex items-center gap-2 border border-line bg-canvas hover:bg-warm text-espresso font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
                   >
                     <Phone className="w-4 h-4" />
                     <span>Bank Details &amp; Receipt: {SITE_INFO.phoneDisplay}</span>

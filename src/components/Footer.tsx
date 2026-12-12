@@ -5,7 +5,7 @@ import { SITE_INFO } from "@/data/site";
 
 export function Footer() {
   return (
-    <footer className="bg-[#181b19] text-stone-300 border-t border-stone-800">
+    <footer className="bg-espresso-deep text-stone border-t border-espresso">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand Column */}
@@ -24,12 +24,12 @@ export function Footer() {
                 <span className="block font-serif-display font-bold text-xl text-white">
                   {SITE_INFO.name}
                 </span>
-                <span className="block text-xs text-stone-300 font-medium tracking-wide">
+                <span className="block text-xs text-peach font-medium tracking-wide">
                   {SITE_INFO.tagline}
                 </span>
               </div>
             </Link>
-            <p className="text-sm text-stone-300/90 leading-relaxed max-w-sm">
+            <p className="text-sm text-stone/90 leading-relaxed max-w-sm">
               Established in {SITE_INFO.foundedYear} by {SITE_INFO.founder}.{" "}
               {SITE_INFO.registrationNote}.
             </p>
@@ -40,7 +40,7 @@ export function Footer() {
                   href={s.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-stone-300 hover:text-white underline underline-offset-4 decoration-stone-600 hover:decoration-white transition-colors"
+                  className="inline-flex items-center gap-1 text-peach/90 hover:text-white underline underline-offset-4 decoration-clay hover:decoration-peach transition-colors"
                 >
                   <span>{s.name === "X (Twitter)" ? "X" : s.name}</span>
                   <ArrowUpRight className="w-3 h-3" aria-hidden="true" />
@@ -51,14 +51,14 @@ export function Footer() {
 
           {/* Explore Links */}
           <div className="lg:col-span-2">
-            <h2 className="text-xs font-bold uppercase tracking-widest text-stone-400 mb-4">
+            <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
               Explore
             </h2>
             <ul className="space-y-2.5 text-sm">
               <li>
                 <Link
                   href="/our-story"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Our Story
                 </Link>
@@ -66,7 +66,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/team"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Leadership &amp; Team
                 </Link>
@@ -74,7 +74,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/the-challenge"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   The Challenge
                 </Link>
@@ -82,7 +82,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/our-approach"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Our Approach
                 </Link>
@@ -90,7 +90,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/our-impact"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Our Impact
                 </Link>
@@ -98,7 +98,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/blog"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Field Stories
                 </Link>
@@ -108,14 +108,14 @@ export function Footer() {
 
           {/* Support & Legal */}
           <div className="lg:col-span-2">
-            <h2 className="text-xs font-bold uppercase tracking-widest text-stone-400 mb-4">
+            <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
               Support &amp; Legal
             </h2>
             <ul className="space-y-2.5 text-sm">
               <li>
                 <Link
                   href="/donate"
-                  className="text-emerald-300 hover:text-emerald-200 font-semibold transition-colors"
+                  className="text-peach hover:text-white font-semibold transition-colors"
                 >
                   Donate Now
                 </Link>
@@ -123,7 +123,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/join-us"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Volunteer &amp; CSR
                 </Link>
@@ -131,7 +131,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Contact Us
                 </Link>
@@ -139,7 +139,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/privacy-policy"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Privacy Policy
                 </Link>
@@ -147,7 +147,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/terms-conditions"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Terms &amp; Conditions
                 </Link>
@@ -155,7 +155,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/refund-policy"
-                  className="text-stone-300 hover:text-white transition-colors"
+                  className="text-stone hover:text-white transition-colors"
                 >
                   Refund Policy
                 </Link>
@@ -165,13 +165,13 @@ export function Footer() {
 
           {/* Offices & Contact */}
           <div className="lg:col-span-4 space-y-4">
-            <h2 className="text-xs font-bold uppercase tracking-widest text-stone-400 mb-4">
+            <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
               Offices &amp; Contact
             </h2>
-            <div className="space-y-3 text-sm text-stone-300">
+            <div className="space-y-3 text-sm text-stone">
               <div className="flex items-start gap-2.5">
                 <MapPin
-                  className="w-4 h-4 text-emerald-400 shrink-0 mt-1"
+                  className="w-4 h-4 text-peach shrink-0 mt-1"
                   aria-hidden="true"
                 />
                 <div>
@@ -183,7 +183,7 @@ export function Footer() {
               </div>
               <div className="flex items-start gap-2.5">
                 <MapPin
-                  className="w-4 h-4 text-emerald-400 shrink-0 mt-1"
+                  className="w-4 h-4 text-peach shrink-0 mt-1"
                   aria-hidden="true"
                 />
                 <div>
@@ -195,7 +195,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-2.5 pt-1">
                 <Phone
-                  className="w-4 h-4 text-emerald-400 shrink-0"
+                  className="w-4 h-4 text-peach shrink-0"
                   aria-hidden="true"
                 />
                 <a
@@ -207,7 +207,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail
-                  className="w-4 h-4 text-emerald-400 shrink-0"
+                  className="w-4 h-4 text-peach shrink-0"
                   aria-hidden="true"
                 />
                 <a
@@ -223,8 +223,8 @@ export function Footer() {
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-stone-800 bg-[#121413]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-400">
+      <div className="border-t border-espresso-dark bg-[#21160d]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone/80">
           <p>
             &copy; {new Date().getFullYear()} {SITE_INFO.name}. All rights
             reserved.

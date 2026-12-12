@@ -28,7 +28,7 @@ export default function OurStoryPage() {
       <section className="py-16 sm:py-20 bg-white border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 space-y-5">
-            <p className="text-xs font-bold uppercase tracking-widest text-forest">
+            <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
               Our Genesis (1972)
             </p>
             <h2 className="font-serif-display font-bold text-3xl sm:text-4xl text-ink leading-tight">
@@ -84,8 +84,8 @@ export default function OurStoryPage() {
       <section className="py-16 sm:py-20 bg-canvas border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
-            <div className="border-l-2 border-indigo pl-6 space-y-3">
-              <p className="text-xs font-bold uppercase tracking-widest text-indigo">
+            <div className="border-l-2 border-clay pl-6 space-y-3">
+              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                 Our Vision
               </p>
               <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -99,8 +99,8 @@ export default function OurStoryPage() {
               </p>
             </div>
 
-            <div className="border-l-2 border-forest pl-6 space-y-3">
-              <p className="text-xs font-bold uppercase tracking-widest text-forest">
+            <div className="border-l-2 border-espresso pl-6 space-y-3">
+              <p className="text-xs font-bold uppercase tracking-widest text-espresso">
                 Our Mission
               </p>
               <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -122,7 +122,7 @@ export default function OurStoryPage() {
               {STORY_PILLARS.map((pillar) => (
                 <div
                   key={pillar.title}
-                  className="border-t-2 border-forest pt-4"
+                  className="border-t-2 border-espresso pt-4"
                 >
                   <h4 className="font-bold text-base sm:text-lg text-ink mb-3.5">
                     {pillar.title}
@@ -131,7 +131,7 @@ export default function OurStoryPage() {
                     {pillar.points.map((pt) => (
                       <li key={pt} className="flex items-start gap-2">
                         <Check
-                          className="w-4 h-4 text-forest shrink-0 mt-0.5"
+                          className="w-4 h-4 text-espresso shrink-0 mt-0.5"
                           aria-hidden="true"
                         />
                         <span>{pt}</span>
@@ -149,7 +149,7 @@ export default function OurStoryPage() {
       <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-terracotta">
+            <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
               Areas of Work
             </p>
             <h2 className="mt-2 font-serif-display font-bold text-3xl text-ink">
@@ -160,7 +160,7 @@ export default function OurStoryPage() {
           <ol className="grid grid-cols-1 md:grid-cols-2 gap-x-12 divide-y divide-line border-t border-b border-line">
             {AREAS_OF_WORK.map((item, idx) => (
               <li key={item.title} className="py-5 flex items-baseline gap-4">
-                <span className="font-serif-display font-bold text-base text-terracotta tabular-nums shrink-0">
+                <span className="font-serif-display font-bold text-base text-espresso tabular-nums shrink-0">
                   0{idx + 1}
                 </span>
                 <div>

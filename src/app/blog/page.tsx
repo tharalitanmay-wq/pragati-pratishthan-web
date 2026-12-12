@@ -38,10 +38,10 @@ export default function BlogIndexPage() {
                     className="object-cover group-hover:scale-102 transition-transform duration-500"
                   />
                 </div>
-                <p className="text-[11px] font-bold uppercase tracking-wider text-terracotta mb-1.5">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-clay-dark mb-1.5">
                   {post.category} &bull; {post.publishedAt} &bull; {post.readTime}
                 </p>
-                <h2 className="font-serif-display font-bold text-xl text-ink leading-snug group-hover:text-forest transition-colors">
+                <h2 className="font-serif-display font-bold text-xl text-ink leading-snug group-hover:text-espresso transition-colors">
                   <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                 </h2>
                 <p className="mt-2.5 text-sm text-muted leading-relaxed">
@@ -51,7 +51,7 @@ export default function BlogIndexPage() {
               <div className="mt-5 pt-3 border-t border-line">
                 <Link
                   href={`/blog/${post.slug}`}
-                  className="inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:text-forest-dark"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark"
                 >
                   <span>Read Full Article</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />

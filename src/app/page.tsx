@@ -34,7 +34,7 @@ export default function HomePage() {
                 idx > 0 ? "sm:pl-8" : ""
               }`}
             >
-              <p className="font-serif-display font-bold text-3xl sm:text-4xl text-forest tabular-nums">
+              <p className="font-serif-display font-bold text-3xl sm:text-4xl text-espresso tabular-nums">
                 {stat.value}
               </p>
               <p className="mt-1.5 font-bold text-sm sm:text-base text-ink">
@@ -54,7 +54,7 @@ export default function HomePage() {
           <Reveal>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
               <div className="lg:col-span-6">
-                <div className="relative aspect-video w-full rounded-md overflow-hidden bg-black border border-line shadow-sm">
+                <div className="relative aspect-video w-full rounded-md overflow-hidden bg-espresso-deep border border-line shadow-sm">
                   <iframe
                     src={`https://www.youtube-nocookie.com/embed/${SITE_INFO.youtubeVideoId}`}
                     title="Empowering Futures: The Journey of Hearing Impaired Students at Pragati Pratishthan"
@@ -64,14 +64,14 @@ export default function HomePage() {
                     loading="lazy"
                   />
                 </div>
-                <p className="mt-3 text-xs text-muted border-l-2 border-line pl-3">
+                <p className="mt-3 text-xs text-muted border-l-2 border-clay pl-3">
                   From Silence to Strength — Watch the journey of our students
                   in Jawhar, Palghar District.
                 </p>
               </div>
 
               <div className="lg:col-span-6 space-y-5">
-                <p className="text-xs font-bold uppercase tracking-widest text-terracotta">
+                <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                   Active Academic Year Appeal
                 </p>
 
@@ -86,13 +86,13 @@ export default function HomePage() {
                   activities like Craft, Warli Art, and Karate.
                 </p>
 
-                {/* Clean hairline table-like tier preview */}
+                {/* Clean hairline sponsorship preview */}
                 <div className="border-y border-line divide-y divide-line">
                   <div className="py-3 flex items-center justify-between gap-4">
                     <span className="text-sm font-medium text-ink">
                       School &amp; Sports Uniform (Annual)
                     </span>
-                    <span className="font-serif-display font-bold text-base text-forest tabular-nums">
+                    <span className="font-serif-display font-bold text-base text-espresso tabular-nums">
                       ₹1,000 / year
                     </span>
                   </div>
@@ -100,7 +100,7 @@ export default function HomePage() {
                     <span className="text-sm font-medium text-ink">
                       Sponsor a Student (दत्तक पालक)
                     </span>
-                    <span className="font-serif-display font-bold text-base text-forest tabular-nums">
+                    <span className="font-serif-display font-bold text-base text-espresso tabular-nums">
                       ₹10,000 / year
                     </span>
                   </div>
@@ -109,13 +109,13 @@ export default function HomePage() {
                 <div className="flex flex-wrap items-center gap-5 pt-2">
                   <Link
                     href="/donate"
-                    className="inline-flex items-center justify-center bg-forest hover:bg-forest-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
+                    className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
                   >
                     Donate to Support Students
                   </Link>
                   <Link
                     href="/our-impact"
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-indigo hover:text-forest transition-colors"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
                   >
                     <span>See 50+ Years of Impact</span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -133,7 +133,7 @@ export default function HomePage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-line">
               <div className="max-w-2xl">
-                <p className="text-xs font-bold uppercase tracking-widest text-forest">
+                <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                   What We Do
                 </p>
                 <h2 className="mt-2 font-serif-display font-bold text-3xl sm:text-4xl text-ink">
@@ -147,7 +147,7 @@ export default function HomePage() {
               </div>
               <Link
                 href="/our-approach"
-                className="inline-flex items-center gap-2 text-sm font-bold text-indigo hover:text-forest transition-colors shrink-0"
+                className="inline-flex items-center gap-2 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors shrink-0"
               >
                 <span>Explore Our Approach</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -168,7 +168,7 @@ export default function HomePage() {
                 />
               </div>
               <div className="lg:col-span-6 space-y-4">
-                <p className="text-xs font-bold uppercase tracking-wider text-terracotta">
+                <p className="text-xs font-bold uppercase tracking-wider text-clay-dark">
                   {leadProgram.category} &mdash; {leadProgram.metric}
                 </p>
                 <h3 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink leading-snug">
@@ -180,7 +180,7 @@ export default function HomePage() {
                 <div className="pt-2">
                   <Link
                     href="/our-impact"
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:text-forest-dark transition-colors"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
                   >
                     <span>View Education Outcomes</span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -205,7 +205,7 @@ export default function HomePage() {
                         className="object-cover"
                       />
                     </div>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-forest mb-1.5">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-clay-dark mb-1.5">
                       {program.metric}
                     </p>
                     <h3 className="font-serif-display font-bold text-xl text-ink leading-snug">
@@ -218,7 +218,7 @@ export default function HomePage() {
                   <div className="mt-5 pt-3 border-t border-line">
                     <Link
                       href="/our-impact"
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-indigo hover:text-forest transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
                     >
                       <span>Explore Outcomes</span>
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -231,12 +231,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. Who We Are & 7 Numbered Pillars (Editorial Index, No Card Grid) */}
+      {/* 5. Who We Are & 7 Numbered Pillars */}
       <section className="py-16 sm:py-22 bg-canvas">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             <Reveal className="lg:col-span-5 space-y-5 lg:sticky lg:top-28">
-              <p className="text-xs font-bold uppercase tracking-widest text-forest">
+              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                 Who We Are
               </p>
               <h2 className="font-serif-display font-bold text-3xl sm:text-4xl text-ink leading-tight">
@@ -268,7 +268,7 @@ export default function HomePage() {
               <div className="pt-2">
                 <Link
                   href="/our-story"
-                  className="inline-flex items-center gap-2 bg-indigo hover:bg-[#151852] text-white font-semibold text-sm px-6 py-3 rounded-md transition-colors"
+                  className="inline-flex items-center gap-2 bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-6 py-3 rounded-md transition-colors"
                 >
                   <span>Read Our Full Story</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -278,7 +278,7 @@ export default function HomePage() {
 
             <Reveal className="lg:col-span-7" delay={0.08}>
               <div className="pb-4 border-b border-line">
-                <p className="text-xs font-bold uppercase tracking-widest text-terracotta">
+                <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                   Areas of Work
                 </p>
                 <h3 className="mt-1 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -292,7 +292,7 @@ export default function HomePage() {
                     key={area.title}
                     className="py-5 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-5 items-baseline"
                   >
-                    <span className="sm:col-span-1 font-serif-display font-bold text-lg text-terracotta tabular-nums">
+                    <span className="sm:col-span-1 font-serif-display font-bold text-lg text-espresso tabular-nums">
                       0{idx + 1}
                     </span>
                     <div className="sm:col-span-11">
@@ -316,7 +316,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl mb-10">
-              <p className="text-xs font-bold uppercase tracking-widest text-forest">
+              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                 1972 – Present
               </p>
               <h2 className="mt-2 font-serif-display font-bold text-3xl sm:text-4xl text-ink">
@@ -332,12 +332,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. CSR / FCRA Partners (Quiet Gallery Strip) */}
+      {/* 7. CSR / FCRA Partners */}
       <section className="py-14 sm:py-16 bg-canvas border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
             <div>
-              <p className="text-xs font-bold uppercase tracking-widest text-indigo">
+              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                 Institutional Support
               </p>
               <h2 className="mt-1 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -346,7 +346,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/join-us#csr-partnership"
-              className="inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:text-forest-dark transition-colors"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
             >
               <span>Partner With Us for CSR</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -374,11 +374,11 @@ export default function HomePage() {
       </section>
 
       {/* 8. Community Voices (Editorial Pull-Quotes) */}
-      <section className="py-16 sm:py-20 bg-warm/75 border-b border-line">
+      <section className="py-16 sm:py-20 bg-warm border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl mb-12">
-              <p className="text-xs font-bold uppercase tracking-widest text-forest">
+              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                 Community Voices
               </p>
               <h2 className="mt-2 font-serif-display font-bold text-3xl sm:text-4xl text-ink">
@@ -390,7 +390,7 @@ export default function HomePage() {
               {TESTIMONIALS.map((t) => (
                 <blockquote
                   key={t.author}
-                  className="border-l-2 border-forest pl-6 flex flex-col justify-between"
+                  className="border-l-2 border-espresso pl-6 flex flex-col justify-between"
                 >
                   <p className="font-serif-display italic text-lg sm:text-xl text-ink leading-relaxed">
                     &ldquo;{t.quote}&rdquo;
@@ -414,7 +414,7 @@ export default function HomePage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 mb-10 border-b border-line">
               <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-forest">
+                <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                   Field Updates
                 </p>
                 <h2 className="mt-2 font-serif-display font-bold text-3xl sm:text-4xl text-ink">
@@ -423,7 +423,7 @@ export default function HomePage() {
               </div>
               <Link
                 href="/blog"
-                className="inline-flex items-center gap-2 text-sm font-bold text-indigo hover:text-forest transition-colors"
+                className="inline-flex items-center gap-2 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
               >
                 <span>View All Updates</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -446,10 +446,10 @@ export default function HomePage() {
                         className="object-cover group-hover:scale-102 transition-transform duration-500"
                       />
                     </div>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-terracotta mb-1.5">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-clay-dark mb-1.5">
                       {post.category} &bull; {post.publishedAt}
                     </p>
-                    <h3 className="font-serif-display font-bold text-lg sm:text-xl text-ink leading-snug group-hover:text-forest transition-colors">
+                    <h3 className="font-serif-display font-bold text-lg sm:text-xl text-ink leading-snug group-hover:text-espresso transition-colors">
                       <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                     </h3>
                     <p className="mt-2.5 text-sm text-muted leading-relaxed line-clamp-3">
@@ -459,7 +459,7 @@ export default function HomePage() {
                   <div className="mt-5 pt-3 border-t border-line">
                     <Link
                       href={`/blog/${post.slug}`}
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-forest hover:text-forest-dark"
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark"
                     >
                       <span>Read Story</span>
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />

@@ -27,8 +27,8 @@ export default function JoinUsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Context */}
           <div className="lg:col-span-5 space-y-8">
-            <div className="border-l-2 border-forest pl-5 space-y-4">
-              <p className="text-xs font-bold uppercase tracking-widest text-forest">
+            <div className="border-l-2 border-espresso pl-5 space-y-4">
+              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                 Why Join Pragati Pratishthan
               </p>
               <h2 className="font-serif-display font-bold text-2xl text-ink">
@@ -50,7 +50,7 @@ export default function JoinUsPage() {
                 ].map((pt) => (
                   <li key={pt} className="flex items-start gap-2.5">
                     <Check
-                      className="w-4 h-4 text-forest shrink-0 mt-0.5"
+                      className="w-4 h-4 text-espresso shrink-0 mt-0.5"
                       aria-hidden="true"
                     />
                     <span>{pt}</span>
@@ -60,7 +60,7 @@ export default function JoinUsPage() {
             </div>
 
             <div className="pt-4 border-t border-line space-y-4">
-              <h3 className="font-bold text-xs uppercase tracking-widest text-indigo">
+              <h3 className="font-bold text-xs uppercase tracking-widest text-clay-dark">
                 Trusted CSR &amp; Institutional Partners
               </h3>
               <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-3 gap-px bg-line border border-line rounded-md overflow-hidden">

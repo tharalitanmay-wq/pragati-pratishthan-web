@@ -46,14 +46,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-forest-dark mb-6"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-espresso hover:text-espresso-dark mb-6"
           >
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             <span>Back to All Stories</span>
           </Link>
 
           <div className="space-y-3">
-            <p className="text-xs font-bold uppercase tracking-wider text-terracotta">
+            <p className="text-xs font-bold uppercase tracking-wider text-clay-dark">
               {post.category} &bull; {post.publishedAt} &bull; {post.readTime}
             </p>
 
@@ -91,7 +91,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </div>
             <Link
               href="/donate"
-              className="inline-flex items-center justify-center bg-forest hover:bg-forest-dark text-white font-semibold text-sm px-6 py-3 rounded-md shrink-0 transition-colors"
+              className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-6 py-3 rounded-md shrink-0 transition-colors"
             >
               Support This Cause
             </Link>

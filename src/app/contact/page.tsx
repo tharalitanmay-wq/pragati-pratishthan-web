@@ -28,7 +28,7 @@ export default function ContactPage() {
           <div className="lg:col-span-5 space-y-8">
             <div className="space-y-5">
               <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-forest">
+                <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                   Direct Channels
                 </p>
                 <h2 className="mt-1 font-serif-display font-bold text-2xl text-ink">
@@ -39,7 +39,7 @@ export default function ContactPage() {
               <div className="divide-y divide-line border-t border-b border-line text-sm">
                 <div className="py-4 flex items-start gap-3">
                   <MapPin
-                    className="w-4 h-4 text-forest shrink-0 mt-1"
+                    className="w-4 h-4 text-espresso shrink-0 mt-1"
                     aria-hidden="true"
                   />
                   <div>
@@ -54,7 +54,7 @@ export default function ContactPage() {
 
                 <div className="py-4 flex items-start gap-3">
                   <MapPin
-                    className="w-4 h-4 text-indigo shrink-0 mt-1"
+                    className="w-4 h-4 text-clay-dark shrink-0 mt-1"
                     aria-hidden="true"
                   />
                   <div>
@@ -69,14 +69,14 @@ export default function ContactPage() {
 
                 <div className="py-4 flex items-start gap-3">
                   <Phone
-                    className="w-4 h-4 text-forest shrink-0 mt-1"
+                    className="w-4 h-4 text-espresso shrink-0 mt-1"
                     aria-hidden="true"
                   />
                   <div>
                     <p className="font-bold text-ink">Phone / Helpline</p>
                     <a
                       href={SITE_INFO.phoneHref}
-                      className="text-forest font-semibold hover:underline mt-0.5 inline-block"
+                      className="text-espresso font-semibold hover:underline mt-0.5 inline-block"
                     >
                       {SITE_INFO.phoneDisplay}
                     </a>
@@ -85,14 +85,14 @@ export default function ContactPage() {
 
                 <div className="py-4 flex items-start gap-3">
                   <Mail
-                    className="w-4 h-4 text-forest shrink-0 mt-1"
+                    className="w-4 h-4 text-espresso shrink-0 mt-1"
                     aria-hidden="true"
                   />
                   <div>
                     <p className="font-bold text-ink">Email Address</p>
                     <a
                       href={`mailto:${SITE_INFO.email}`}
-                      className="text-forest font-semibold hover:underline mt-0.5 inline-block"
+                      className="text-espresso font-semibold hover:underline mt-0.5 inline-block"
                     >
                       {SITE_INFO.email}
                     </a>
@@ -120,7 +120,7 @@ export default function ContactPage() {
                   href={SITE_INFO.offices.campus.mapExternalUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 font-bold text-indigo hover:text-forest shrink-0"
+                  className="inline-flex items-center gap-1 font-bold text-espresso hover:text-espresso-dark shrink-0"
                 >
                   <span>Open Map</span>
                   <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />

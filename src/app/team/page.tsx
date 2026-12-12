@@ -45,7 +45,7 @@ export default function TeamPage() {
                       />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center bg-warm">
-                        <span className="font-serif-display font-bold text-4xl text-indigo/80">
+                        <span className="font-serif-display font-bold text-4xl text-espresso">
                           {member.initials}
                         </span>
                       </div>
@@ -53,7 +53,7 @@ export default function TeamPage() {
                   </div>
                   <p
                     className={`text-[11px] font-bold uppercase tracking-widest mb-1 ${
-                      isExecutive ? "text-forest" : "text-muted"
+                      isExecutive ? "text-espresso" : "text-clay-dark"
                     }`}
                   >
                     {member.role}

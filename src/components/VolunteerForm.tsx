@@ -75,7 +75,7 @@ export function VolunteerForm() {
           onClick={() => setTrack("volunteer")}
           className={`inline-flex items-center gap-2 pb-3 -mb-px text-sm font-bold border-b-2 transition-colors cursor-pointer ${
             track === "volunteer"
-              ? "border-forest text-forest"
+              ? "border-espresso text-espresso"
               : "border-transparent text-muted hover:text-ink"
           }`}
         >
@@ -89,7 +89,7 @@ export function VolunteerForm() {
           onClick={() => setTrack("csr")}
           className={`inline-flex items-center gap-2 pb-3 -mb-px text-sm font-bold border-b-2 transition-colors cursor-pointer ${
             track === "csr"
-              ? "border-indigo text-indigo"
+              ? "border-espresso text-espresso"
               : "border-transparent text-muted hover:text-ink"
           }`}
         >
@@ -102,7 +102,7 @@ export function VolunteerForm() {
         {error && (
           <div
             role="alert"
-            className="rounded-md bg-red-50 border border-red-200 text-red-800 px-4 py-3 text-sm font-medium"
+            className="rounded-md bg-[#fdf2ed] border border-clay text-espresso-dark px-4 py-3 text-sm font-medium"
           >
             {error}
           </div>
@@ -110,9 +110,9 @@ export function VolunteerForm() {
         {successMsg && (
           <div
             role="status"
-            className="rounded-md bg-emerald-50 border border-emerald-200 text-emerald-900 px-4 py-3 text-sm font-medium flex items-start gap-2.5"
+            className="rounded-md bg-peach/45 border border-clay text-ink px-4 py-3 text-sm font-medium flex items-start gap-2.5"
           >
-            <CheckCircle2 className="w-5 h-5 text-forest shrink-0 mt-0.5" />
+            <CheckCircle2 className="w-5 h-5 text-espresso shrink-0 mt-0.5" />
             <span>{successMsg}</span>
           </div>
         )}
@@ -123,7 +123,7 @@ export function VolunteerForm() {
               htmlFor="vol-name"
               className="block text-sm font-semibold text-ink mb-1.5"
             >
-              Your Name <span className="text-terracotta">*</span>
+              Your Name <span className="text-clay-dark">*</span>
             </label>
             <input
               id="vol-name"
@@ -132,7 +132,7 @@ export function VolunteerForm() {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Full name"
-              className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -141,7 +141,7 @@ export function VolunteerForm() {
               htmlFor="vol-email"
               className="block text-sm font-semibold text-ink mb-1.5"
             >
-              Email Address <span className="text-terracotta">*</span>
+              Email Address <span className="text-clay-dark">*</span>
             </label>
             <input
               id="vol-email"
@@ -150,7 +150,7 @@ export function VolunteerForm() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -159,7 +159,7 @@ export function VolunteerForm() {
               htmlFor="vol-phone"
               className="block text-sm font-semibold text-ink mb-1.5"
             >
-              Phone Number <span className="text-terracotta">*</span>
+              Phone Number <span className="text-clay-dark">*</span>
             </label>
             <input
               id="vol-phone"
@@ -168,7 +168,7 @@ export function VolunteerForm() {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="+91 98XXXXXXXX"
-              className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -178,7 +178,7 @@ export function VolunteerForm() {
                 htmlFor="vol-dob"
                 className="block text-sm font-semibold text-ink mb-1.5"
               >
-                Date of Birth <span className="text-terracotta">*</span>
+                Date of Birth <span className="text-clay-dark">*</span>
               </label>
               <input
                 id="vol-dob"
@@ -186,7 +186,7 @@ export function VolunteerForm() {
                 required
                 value={dateOfBirth}
                 onChange={(e) => setDateOfBirth(e.target.value)}
-                className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
               />
             </div>
           ) : (
@@ -196,7 +196,7 @@ export function VolunteerForm() {
                 className="block text-sm font-semibold text-ink mb-1.5"
               >
                 Organization / Foundation{" "}
-                <span className="text-terracotta">*</span>
+                <span className="text-clay-dark">*</span>
               </label>
               <input
                 id="vol-org"
@@ -205,7 +205,7 @@ export function VolunteerForm() {
                 value={organization}
                 onChange={(e) => setOrganization(e.target.value)}
                 placeholder="Company or Institution name"
-                className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
               />
             </div>
           )}
@@ -217,7 +217,7 @@ export function VolunteerForm() {
               htmlFor="vol-address"
               className="block text-sm font-semibold text-ink mb-1.5"
             >
-              Address / City <span className="text-terracotta">*</span>
+              Address / City <span className="text-clay-dark">*</span>
             </label>
             <input
               id="vol-address"
@@ -226,7 +226,7 @@ export function VolunteerForm() {
               value={address}
               onChange={(e) => setAddress(e.target.value)}
               placeholder="City, State"
-              className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
           <div>
@@ -235,7 +235,7 @@ export function VolunteerForm() {
               className="block text-sm font-semibold text-ink mb-1.5"
             >
               {track === "volunteer" ? "Occupation" : "Focus Area of Interest"}{" "}
-              <span className="text-terracotta">*</span>
+              <span className="text-clay-dark">*</span>
             </label>
             <input
               id="vol-occ"
@@ -248,7 +248,7 @@ export function VolunteerForm() {
                   ? "Student, Educator, Engineer, etc."
                   : "Education, Water, Solar, Skill Training"
               }
-              className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
         </div>
@@ -270,18 +270,14 @@ export function VolunteerForm() {
                 ? "Share how you'd like to contribute (teaching, workshops, field support, etc.)"
                 : "Share your CSR/partnership goals and timeline"
             }
-            className="w-full rounded-md border border-line bg-canvas/50 px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
           />
         </div>
 
         <button
           type="submit"
           disabled={submitting}
-          className={`inline-flex items-center text-white font-semibold text-sm sm:text-base px-7 py-3 rounded-md transition-colors cursor-pointer ${
-            track === "csr"
-              ? "bg-indigo hover:bg-[#151852]"
-              : "bg-forest hover:bg-forest-dark"
-          } disabled:opacity-60`}
+          className="inline-flex items-center bg-espresso hover:bg-espresso-dark disabled:opacity-60 text-white font-semibold text-sm sm:text-base px-7 py-3 rounded-md transition-colors cursor-pointer"
         >
           {submitting
             ? "Submitting..."
