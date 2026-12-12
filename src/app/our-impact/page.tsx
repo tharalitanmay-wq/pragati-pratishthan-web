@@ -3,6 +3,7 @@ import Image from "next/image";
 import { PageHeader } from "@/components/PageHeader";
 import { ImpactTimeline } from "@/components/ImpactTimeline";
 import { VolunteerBanner } from "@/components/VolunteerBanner";
+import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
   title: "Our Impact",
@@ -64,23 +65,24 @@ export default function OurImpactPage() {
               }`}
             >
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-                <div
-                  className={`lg:col-span-5 relative aspect-[4/3] w-full rounded-md overflow-hidden border border-line ${
-                    reversed ? "lg:order-2" : ""
-                  }`}
+                <Reveal
+                  className={`lg:col-span-5 ${reversed ? "lg:order-2" : ""}`}
                 >
-                  <Image
-                    src={item.image}
-                    alt={item.imageAlt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 42vw"
-                    className="object-cover"
-                  />
-                </div>
-                <div
+                  <div className="relative aspect-[4/3] w-full rounded-md overflow-hidden border border-line">
+                    <Image
+                      src={item.image}
+                      alt={item.imageAlt}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 42vw"
+                      className="object-cover"
+                    />
+                  </div>
+                </Reveal>
+                <Reveal
                   className={`lg:col-span-7 space-y-3.5 ${
                     reversed ? "lg:order-1" : ""
                   }`}
+                  delay={0.08}
                 >
                   <p className="text-xs font-bold uppercase tracking-wider text-clay-dark">
                     {item.headline}
@@ -91,7 +93,7 @@ export default function OurImpactPage() {
                   <p className="text-base text-muted leading-relaxed">
                     {item.body}
                   </p>
-                </div>
+                </Reveal>
               </div>
             </section>
           );
@@ -100,15 +102,19 @@ export default function OurImpactPage() {
 
       <section className="py-16 sm:py-20 bg-white border-t border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mb-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
-              Historical Archive
-            </p>
-            <h2 className="mt-2 font-serif-display font-bold text-3xl text-ink">
-              Complete Milestone Timeline (1972–2024)
-            </h2>
-          </div>
-          <ImpactTimeline />
+          <Reveal>
+            <div className="max-w-2xl mb-10">
+              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
+                Historical Archive
+              </p>
+              <h2 className="mt-2 font-serif-display font-bold text-3xl text-ink">
+                Complete Milestone Timeline (1972–2024)
+              </h2>
+            </div>
+          </Reveal>
+          <Reveal delay={0.08}>
+            <ImpactTimeline />
+          </Reveal>
         </div>
       </section>
 

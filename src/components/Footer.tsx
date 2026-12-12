@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Mail, MapPin, Phone, ArrowUpRight } from "lucide-react";
+import { Reveal } from "@/components/Reveal";
 import { SITE_INFO } from "@/data/site";
 
 export function Footer() {
@@ -9,7 +10,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand Column */}
-          <div className="lg:col-span-4 space-y-4">
+          <Reveal className="lg:col-span-4 space-y-4">
             <Link href="/" className="inline-flex items-center gap-3.5">
               <div className="w-13 h-15 rounded-sm bg-white p-1.5 shrink-0 flex items-center justify-center">
                 <Image
@@ -47,10 +48,10 @@ export function Footer() {
                 </a>
               ))}
             </div>
-          </div>
+          </Reveal>
 
           {/* Explore Links */}
-          <div className="lg:col-span-2">
+          <Reveal className="lg:col-span-2" delay={0.05}>
             <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
               Explore
             </h2>
@@ -104,10 +105,10 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
-          </div>
+          </Reveal>
 
           {/* Support & Legal */}
-          <div className="lg:col-span-2">
+          <Reveal className="lg:col-span-2" delay={0.1}>
             <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
               Support &amp; Legal
             </h2>
@@ -161,10 +162,10 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
-          </div>
+          </Reveal>
 
           {/* Offices & Contact */}
-          <div className="lg:col-span-4 space-y-4">
+          <Reveal className="lg:col-span-4 space-y-4" delay={0.15}>
             <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
               Offices &amp; Contact
             </h2>
@@ -218,7 +219,7 @@ export function Footer() {
                 </a>
               </div>
             </div>
-          </div>
+          </Reveal>
         </div>
       </div>
 

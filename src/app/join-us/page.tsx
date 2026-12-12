@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Check } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { VolunteerForm } from "@/components/VolunteerForm";
+import { Reveal } from "@/components/Reveal";
 import { CSR_PARTNERS } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -26,7 +27,7 @@ export default function JoinUsPage() {
       <section id="csr-partnership" className="py-16 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Context */}
-          <div className="lg:col-span-5 space-y-8">
+          <Reveal className="lg:col-span-5 space-y-8">
             <div className="border-l-2 border-espresso pl-5 space-y-4">
               <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
                 Why Join Pragati Pratishthan
@@ -81,10 +82,13 @@ export default function JoinUsPage() {
                 ))}
               </div>
             </div>
-          </div>
+          </Reveal>
 
           {/* Right Form */}
-          <div className="lg:col-span-7 bg-white border border-line rounded-md p-6 sm:p-9">
+          <Reveal
+            className="lg:col-span-7 bg-white border border-line rounded-md p-6 sm:p-9"
+            delay={0.08}
+          >
             <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink mb-2">
               Register Your Interest
             </h2>
@@ -93,7 +97,7 @@ export default function JoinUsPage() {
               and submit your details.
             </p>
             <VolunteerForm />
-          </div>
+          </Reveal>
         </div>
       </section>
     </>

@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Check } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { VolunteerBanner } from "@/components/VolunteerBanner";
+import { Reveal } from "@/components/Reveal";
 import { APPROACH_SECTIONS } from "@/data/programs";
 
 export const metadata: Metadata = {
@@ -26,14 +27,16 @@ export default function OurApproachPage() {
       {/* 3-Step Methodology Framework */}
       <section className="py-14 sm:py-16 bg-white border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mb-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
-              How Change Happens
-            </p>
-            <h2 className="mt-2 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
-              Our Community-First Model
-            </h2>
-          </div>
+          <Reveal>
+            <div className="max-w-2xl mb-10">
+              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
+                How Change Happens
+              </p>
+              <h2 className="mt-2 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
+                Our Community-First Model
+              </h2>
+            </div>
+          </Reveal>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-line">
             {[
@@ -53,8 +56,9 @@ export default function OurApproachPage() {
                 desc: "Higher year-round farm yields, local enterprise, reduced distress migration, and confident educated youth.",
               },
             ].map((card, i) => (
-              <div
+              <Reveal
                 key={card.step}
+                delay={i * 0.08}
                 className={`pt-6 first:pt-0 md:pt-0 ${
                   i > 0 ? "md:pl-8" : ""
                 }`}
@@ -68,7 +72,7 @@ export default function OurApproachPage() {
                 <p className="mt-2 text-sm text-muted leading-relaxed">
                   {card.desc}
                 </p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -77,36 +81,38 @@ export default function OurApproachPage() {
       {/* Detailed Approach Programs */}
       <section className="py-16 sm:py-20 bg-canvas">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-14">
-          {APPROACH_SECTIONS.map((section) => (
-            <article key={section.title} className="flex flex-col">
-              <div className="relative aspect-[16/10] w-full rounded-md overflow-hidden border border-line mb-5">
-                <Image
-                  src={section.image}
-                  alt={section.imageAlt}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover"
-                />
-              </div>
-              <h2 className="font-serif-display font-bold text-2xl text-ink">
-                {section.title}
-              </h2>
-              <p className="mt-2.5 text-sm sm:text-base text-muted leading-relaxed">
-                {section.summary}
-              </p>
+          {APPROACH_SECTIONS.map((section, idx) => (
+            <Reveal key={section.title} delay={(idx % 2) * 0.08}>
+              <article className="flex flex-col">
+                <div className="relative aspect-[16/10] w-full rounded-md overflow-hidden border border-line mb-5">
+                  <Image
+                    src={section.image}
+                    alt={section.imageAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
+                <h2 className="font-serif-display font-bold text-2xl text-ink">
+                  {section.title}
+                </h2>
+                <p className="mt-2.5 text-sm sm:text-base text-muted leading-relaxed">
+                  {section.summary}
+                </p>
 
-              <ul className="mt-4 pt-4 border-t border-line flex flex-wrap gap-x-5 gap-y-2">
-                {section.highlights.map((tag) => (
-                  <li
-                    key={tag}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-espresso"
-                  >
-                    <Check className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span>{tag}</span>
-                  </li>
-                ))}
-              </ul>
-            </article>
+                <ul className="mt-4 pt-4 border-t border-line flex flex-wrap gap-x-5 gap-y-2">
+                  {section.highlights.map((tag) => (
+                    <li
+                      key={tag}
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-espresso"
+                    >
+                      <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                      <span>{tag}</span>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            </Reveal>
           ))}
         </div>
       </section>

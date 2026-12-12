@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Mail, MapPin, Phone, ExternalLink } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { ContactForm } from "@/components/ContactForm";
+import { Reveal } from "@/components/Reveal";
 import { SITE_INFO } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -25,7 +26,7 @@ export default function ContactPage() {
       <section className="py-16 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Visible Contact Information */}
-          <div className="lg:col-span-5 space-y-8">
+          <Reveal className="lg:col-span-5 space-y-8">
             <div className="space-y-5">
               <div>
                 <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
@@ -127,10 +128,13 @@ export default function ContactPage() {
                 </a>
               </div>
             </div>
-          </div>
+          </Reveal>
 
           {/* Right Form */}
-          <div className="lg:col-span-7 bg-white border border-line rounded-md p-6 sm:p-9">
+          <Reveal
+            className="lg:col-span-7 bg-white border border-line rounded-md p-6 sm:p-9"
+            delay={0.08}
+          >
             <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink mb-2">
               Write to Us
             </h2>
@@ -139,7 +143,7 @@ export default function ContactPage() {
               you.
             </p>
             <ContactForm />
-          </div>
+          </Reveal>
         </div>
       </section>
     </>

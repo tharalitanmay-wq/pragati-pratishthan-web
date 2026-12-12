@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { VolunteerBanner } from "@/components/VolunteerBanner";
+import { Reveal } from "@/components/Reveal";
 import { CHALLENGES_LIST } from "@/data/programs";
 
 export const metadata: Metadata = {
@@ -35,23 +36,24 @@ export default function TheChallengePage() {
               }`}
             >
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-                <div
-                  className={`lg:col-span-5 relative aspect-[4/3] w-full rounded-md overflow-hidden border border-line ${
-                    reversed ? "lg:order-2" : ""
-                  }`}
+                <Reveal
+                  className={`lg:col-span-5 ${reversed ? "lg:order-2" : ""}`}
                 >
-                  <Image
-                    src={item.image}
-                    alt={item.imageAlt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 42vw"
-                    className="object-cover"
-                  />
-                </div>
-                <div
+                  <div className="relative aspect-[4/3] w-full rounded-md overflow-hidden border border-line">
+                    <Image
+                      src={item.image}
+                      alt={item.imageAlt}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 42vw"
+                      className="object-cover"
+                    />
+                  </div>
+                </Reveal>
+                <Reveal
                   className={`lg:col-span-7 space-y-4 ${
                     reversed ? "lg:order-1" : ""
                   }`}
+                  delay={0.08}
                 >
                   <p className="text-xs font-bold uppercase tracking-widest text-clay-dark tabular-nums">
                     Challenge 0{idx + 1}
@@ -71,7 +73,7 @@ export default function TheChallengePage() {
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </Link>
                   </div>
-                </div>
+                </Reveal>
               </div>
             </section>
           );

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { Reveal } from "@/components/Reveal";
 
 interface PageHeaderProps {
   eyebrow: string;
@@ -23,7 +24,7 @@ export function PageHeader({
     <section className="bg-warm border-b border-line">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          <div className={image ? "lg:col-span-7" : "lg:col-span-9"}>
+          <Reveal className={image ? "lg:col-span-7" : "lg:col-span-9"}>
             <nav
               aria-label="Breadcrumb"
               className="flex items-center gap-1.5 text-xs sm:text-sm text-muted mb-5"
@@ -44,10 +45,10 @@ export function PageHeader({
             <p className="mt-4 text-base sm:text-lg text-muted max-w-2xl leading-relaxed">
               {description}
             </p>
-          </div>
+          </Reveal>
 
           {image && (
-            <div className="lg:col-span-5">
+            <Reveal className="lg:col-span-5" delay={0.08}>
               <div className="relative aspect-[16/10] w-full rounded-md overflow-hidden border border-line bg-white shadow-xs">
                 <Image
                   src={image}
@@ -58,7 +59,7 @@ export function PageHeader({
                   className="object-cover"
                 />
               </div>
-            </div>
+            </Reveal>
           )}
         </div>
       </div>

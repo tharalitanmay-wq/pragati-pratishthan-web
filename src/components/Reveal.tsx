@@ -1,7 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
-import type { ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 
 interface RevealProps {
   children: ReactNode;
@@ -10,21 +9,53 @@ interface RevealProps {
 }
 
 export function Reveal({ children, className = "", delay = 0 }: RevealProps) {
-  const prefersReducedMotion = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  const [visible, setVisible] = useState(false);
 
-  if (prefersReducedMotion) {
-    return <div className={className}>{children}</div>;
-  }
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    if (
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) {
+            setVisible(false);
+          } else if (
+            entry.intersectionRatio >= 0.08 ||
+            entry.boundingClientRect.height > window.innerHeight * 0.75
+          ) {
+            setVisible(true);
+          }
+        }
+      },
+      {
+        threshold: [0, 0.08, 0.2],
+        rootMargin: "0px 0px -16px 0px",
+      }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: "some" }}
-      transition={{ duration: 0.42, delay, ease: [0.25, 0.1, 0.25, 1] }}
-      className={className}
+    <div
+      ref={ref}
+      data-visible={visible ? "true" : "false"}
+      style={{
+        transitionDelay: visible && delay > 0 ? `${Math.round(delay * 1000)}ms` : "0ms",
+      }}
+      className={`scroll-reveal ${className}`}
     >
       {children}
-    </motion.div>
+    </div>
   );
 }

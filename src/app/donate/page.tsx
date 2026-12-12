@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { PageHeader } from "@/components/PageHeader";
 import { DonateFlow } from "@/components/DonateFlow";
+import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
   title: "Donate",
@@ -24,7 +25,7 @@ export default function DonatePage() {
       <section className="py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Campaign Story & Student Photo */}
-          <div className="lg:col-span-4 space-y-6">
+          <Reveal className="lg:col-span-4 space-y-6">
             <figure className="bg-white border border-line rounded-md overflow-hidden">
               <div className="relative aspect-[3/4] w-full">
                 <Image
@@ -71,12 +72,12 @@ export default function DonatePage() {
                 for your official donation receipt.
               </p>
             </div>
-          </div>
+          </Reveal>
 
           {/* Right Interactive Sponsorship & Payment Flow */}
-          <div className="lg:col-span-8">
+          <Reveal className="lg:col-span-8" delay={0.08}>
             <DonateFlow />
-          </div>
+          </Reveal>
         </div>
       </section>
     </>
