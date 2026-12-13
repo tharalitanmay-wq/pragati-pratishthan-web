@@ -194,14 +194,16 @@ export default function HomePage() {
           {/* Lead Program Feature */}
           <Reveal className="mb-10">
             <article className="group rounded-lg bg-canvas border border-line overflow-hidden hover:border-clay hover:shadow-md transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 items-stretch">
-              <div className="lg:col-span-6 relative aspect-[16/10] lg:aspect-auto lg:min-h-[340px] w-full overflow-hidden">
-                <Image
-                  src={leadProgram.image}
-                  alt={leadProgram.imageAlt}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className={`object-cover ${leadProgram.objectPosition} group-hover:scale-[1.03] transition-transform duration-500`}
-                />
+              <div className="lg:col-span-6 bg-warm/70 p-3 sm:p-4 flex items-center justify-center border-b lg:border-b-0 lg:border-r border-line">
+                <div className="relative aspect-[3/2] w-full overflow-hidden rounded-sm">
+                  <Image
+                    src={leadProgram.image}
+                    alt={leadProgram.imageAlt}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-contain object-center"
+                  />
+                </div>
               </div>
               <div className="lg:col-span-6 p-7 sm:p-9 lg:p-10 flex flex-col justify-between space-y-5">
                 <div className="space-y-4">
@@ -253,14 +255,16 @@ export default function HomePage() {
               return (
                 <Reveal key={program.id} delay={idx * 0.08} className="h-full">
                   <article className="group h-full rounded-lg bg-canvas border border-line overflow-hidden hover:border-clay hover:-translate-y-1 hover:shadow-md transition-all duration-300 flex flex-col">
-                    <div className="relative aspect-[16/11] w-full overflow-hidden border-b border-line">
-                      <Image
-                        src={program.image}
-                        alt={program.imageAlt}
-                        fill
-                        sizes="(max-width: 768px) 100vw, 33vw"
-                        className={`object-cover ${program.objectPosition} group-hover:scale-[1.04] transition-transform duration-500`}
-                      />
+                    <div className="bg-warm/70 p-2.5 sm:p-3 border-b border-line">
+                      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm">
+                        <Image
+                          src={program.image}
+                          alt={program.imageAlt}
+                          fill
+                          sizes="(max-width: 768px) 100vw, 33vw"
+                          className="object-contain object-center"
+                        />
+                      </div>
                     </div>
 
                     <div className="p-6 flex-1 flex flex-col justify-between space-y-5">
