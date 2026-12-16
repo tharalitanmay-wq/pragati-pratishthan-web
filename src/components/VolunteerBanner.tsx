@@ -21,7 +21,7 @@ export function VolunteerBanner({
           <h2 className="font-serif-display font-bold text-2xl sm:text-3xl leading-snug">
             {title}
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-stone leading-relaxed">
+          <p className="mt-3 text-sm sm:text-base text-warm leading-relaxed">
             {subtitle}
           </p>
         </Reveal>
@@ -32,7 +32,7 @@ export function VolunteerBanner({
         >
           <Link
             href="/donate"
-            className="inline-flex items-center justify-center bg-peach text-espresso-deep hover:bg-white font-bold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
+            className="inline-flex items-center justify-center bg-peach text-espresso-deep hover:bg-warm font-bold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
           >
             Donate Now
           </Link>

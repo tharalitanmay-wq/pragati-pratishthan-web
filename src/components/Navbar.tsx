@@ -36,7 +36,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full bg-canvas/95 backdrop-blur-sm border-b border-line">
       {/* Top Contact Bar */}
-      <div className="bg-espresso-dark text-peach/90 text-xs border-b border-espresso-deep/20">
+      <div className="bg-espresso-dark text-warm text-xs border-b border-espresso-deep/25">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between gap-4">
           <div className="flex items-center gap-5 truncate">
             <a
@@ -55,10 +55,10 @@ export function Navbar() {
             </a>
           </div>
           <div className="flex items-center gap-4 shrink-0">
-            <span className="hidden md:inline text-stone">
+            <span className="hidden md:inline text-warm/80">
               Jawhar &amp; Mokhada, Palghar District
             </span>
-            <div className="flex items-center gap-3 text-stone">
+            <div className="flex items-center gap-3 text-warm/85">
               {SITE_INFO.socials.map((s) => (
                 <a
                   key={s.name}

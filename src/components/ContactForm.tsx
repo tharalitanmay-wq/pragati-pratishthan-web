@@ -48,7 +48,7 @@ export function ContactForm() {
       {error && (
         <div
           role="alert"
-          className="rounded-md bg-[#fdf2ed] border border-clay text-espresso-dark px-4 py-3 text-sm font-medium"
+          className="rounded-md bg-warm border border-clay-dark text-ink px-4 py-3 text-sm font-medium"
         >
           {error}
         </div>

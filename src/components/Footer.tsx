@@ -6,7 +6,7 @@ import { SITE_INFO } from "@/data/site";
 
 export function Footer() {
   return (
-    <footer className="bg-espresso-deep text-stone border-t border-espresso">
+    <footer className="bg-espresso-deep text-warm/85 border-t border-espresso">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand Column */}
@@ -30,7 +30,7 @@ export function Footer() {
                 </span>
               </div>
             </Link>
-            <p className="text-sm text-stone/90 leading-relaxed max-w-sm">
+            <p className="text-sm text-warm/85 leading-relaxed max-w-sm">
               Established in {SITE_INFO.foundedYear} by {SITE_INFO.founder}.{" "}
               {SITE_INFO.registrationNote}.
             </p>
@@ -41,7 +41,7 @@ export function Footer() {
                   href={s.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-peach/90 hover:text-white underline underline-offset-4 decoration-clay hover:decoration-peach transition-colors"
+                  className="inline-flex items-center gap-1 text-peach hover:text-white underline underline-offset-4 decoration-stone hover:decoration-peach transition-colors"
                 >
                   <span>{s.name === "X (Twitter)" ? "X" : s.name}</span>
                   <ArrowUpRight className="w-3 h-3" aria-hidden="true" />
@@ -59,7 +59,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/our-story"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Our Story
                 </Link>
@@ -67,7 +67,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/team"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Leadership &amp; Team
                 </Link>
@@ -75,7 +75,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/the-challenge"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   The Challenge
                 </Link>
@@ -83,7 +83,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/our-approach"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Our Approach
                 </Link>
@@ -91,7 +91,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/our-impact"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Our Impact
                 </Link>
@@ -99,7 +99,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/blog"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Field Stories
                 </Link>
@@ -124,7 +124,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/join-us"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Volunteer &amp; CSR
                 </Link>
@@ -132,7 +132,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Contact Us
                 </Link>
@@ -140,7 +140,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/privacy-policy"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Privacy Policy
                 </Link>
@@ -148,7 +148,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/terms-conditions"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Terms &amp; Conditions
                 </Link>
@@ -156,7 +156,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/refund-policy"
-                  className="text-stone hover:text-white transition-colors"
+                  className="text-warm/85 hover:text-white transition-colors"
                 >
                   Refund Policy
                 </Link>
@@ -169,7 +169,7 @@ export function Footer() {
             <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
               Offices &amp; Contact
             </h2>
-            <div className="space-y-3 text-sm text-stone">
+            <div className="space-y-3 text-sm text-warm/85">
               <div className="flex items-start gap-2.5">
                 <MapPin
                   className="w-4 h-4 text-peach shrink-0 mt-1"
@@ -224,8 +224,8 @@ export function Footer() {
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-espresso-dark bg-[#21160d]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone/80">
+      <div className="border-t border-espresso-dark bg-[#1b2029]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-warm/75">
           <p>
             &copy; {new Date().getFullYear()} {SITE_INFO.name}. All rights
             reserved.

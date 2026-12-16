@@ -87,8 +87,8 @@ export function HeroSection() {
       </div>
 
       {/* Bottom Editorial Slide Switcher */}
-      <div className="relative z-10 border-t border-clay/30 bg-espresso-deep">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-clay/30">
+      <div className="relative z-10 border-t border-stone/30 bg-espresso-deep">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-stone/30">
           {HERO_SLIDES.map((s, idx) => {
             const isActive = idx === active;
             return (
@@ -97,12 +97,12 @@ export function HeroSection() {
                 type="button"
                 onClick={() => setActive(idx)}
                 className={`text-left py-3.5 sm:px-5 first:sm:pl-0 last:sm:pr-0 transition-colors cursor-pointer flex items-center gap-3 ${
-                  isActive ? "text-white" : "text-stone/80 hover:text-peach"
+                  isActive ? "text-white" : "text-warm/75 hover:text-peach"
                 }`}
               >
                 <span
                   className={`text-xs font-bold tabular-nums ${
-                    isActive ? "text-peach" : "text-clay"
+                    isActive ? "text-peach" : "text-stone"
                   }`}
                 >
                   0{idx + 1}
