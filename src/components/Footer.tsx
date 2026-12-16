@@ -25,7 +25,7 @@ export function Footer() {
                 <span className="block font-serif-display font-bold text-xl text-white">
                   {SITE_INFO.name}
                 </span>
-                <span className="block text-xs text-peach font-medium tracking-wide">
+                <span className="block text-xs text-[#6ee3f0] font-medium tracking-wide">
                   {SITE_INFO.tagline}
                 </span>
               </div>
@@ -41,7 +41,7 @@ export function Footer() {
                   href={s.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-peach hover:text-white underline underline-offset-4 decoration-stone hover:decoration-peach transition-colors"
+                  className="inline-flex items-center gap-1 text-[#6ee3f0] hover:text-white underline underline-offset-4 decoration-stone hover:decoration-[#6ee3f0] transition-colors"
                 >
                   <span>{s.name === "X (Twitter)" ? "X" : s.name}</span>
                   <ArrowUpRight className="w-3 h-3" aria-hidden="true" />
@@ -52,7 +52,7 @@ export function Footer() {
 
           {/* Explore Links */}
           <Reveal className="lg:col-span-2" delay={0.05}>
-            <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
+            <h2 className="text-xs font-bold uppercase tracking-widest text-[#6ee3f0] mb-4">
               Explore
             </h2>
             <ul className="space-y-2.5 text-sm">
@@ -109,14 +109,14 @@ export function Footer() {
 
           {/* Support & Legal */}
           <Reveal className="lg:col-span-2" delay={0.1}>
-            <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
+            <h2 className="text-xs font-bold uppercase tracking-widest text-[#6ee3f0] mb-4">
               Support &amp; Legal
             </h2>
             <ul className="space-y-2.5 text-sm">
               <li>
                 <Link
                   href="/donate"
-                  className="text-peach hover:text-white font-semibold transition-colors"
+                  className="text-[#6ee3f0] hover:text-white font-semibold transition-colors"
                 >
                   Donate Now
                 </Link>
@@ -166,13 +166,13 @@ export function Footer() {
 
           {/* Offices & Contact */}
           <Reveal className="lg:col-span-4 space-y-4" delay={0.15}>
-            <h2 className="text-xs font-bold uppercase tracking-widest text-peach mb-4">
+            <h2 className="text-xs font-bold uppercase tracking-widest text-[#6ee3f0] mb-4">
               Offices &amp; Contact
             </h2>
             <div className="space-y-3 text-sm text-warm/85">
               <div className="flex items-start gap-2.5">
                 <MapPin
-                  className="w-4 h-4 text-peach shrink-0 mt-1"
+                  className="w-4 h-4 text-[#6ee3f0] shrink-0 mt-1"
                   aria-hidden="true"
                 />
                 <div>
@@ -184,7 +184,7 @@ export function Footer() {
               </div>
               <div className="flex items-start gap-2.5">
                 <MapPin
-                  className="w-4 h-4 text-peach shrink-0 mt-1"
+                  className="w-4 h-4 text-[#6ee3f0] shrink-0 mt-1"
                   aria-hidden="true"
                 />
                 <div>
@@ -196,7 +196,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-2.5 pt-1">
                 <Phone
-                  className="w-4 h-4 text-peach shrink-0"
+                  className="w-4 h-4 text-[#6ee3f0] shrink-0"
                   aria-hidden="true"
                 />
                 <a
@@ -208,7 +208,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail
-                  className="w-4 h-4 text-peach shrink-0"
+                  className="w-4 h-4 text-[#6ee3f0] shrink-0"
                   aria-hidden="true"
                 />
                 <a
@@ -224,7 +224,7 @@ export function Footer() {
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-espresso-dark bg-[#1b2029]">
+      <div className="border-t border-espresso-dark bg-[#122a38]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-warm/75">
           <p>
             &copy; {new Date().getFullYear()} {SITE_INFO.name}. All rights

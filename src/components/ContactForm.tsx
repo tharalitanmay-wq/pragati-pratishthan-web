@@ -56,7 +56,7 @@ export function ContactForm() {
       {successMsg && (
         <div
           role="status"
-          className="rounded-md bg-peach/45 border border-clay text-ink px-4 py-3 text-sm font-medium flex items-start gap-2.5"
+          className="rounded-md bg-peach/15 border border-clay-dark text-ink px-4 py-3 text-sm font-medium flex items-start gap-2.5"
         >
           <CheckCircle2 className="w-5 h-5 text-espresso shrink-0 mt-0.5" />
           <span>{successMsg}</span>

@@ -54,7 +54,7 @@ export function HeroSection() {
             />
 
             <div className="relative z-10">
-              <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-peach mb-2 [text-shadow:0_1px_10px_rgba(0,0,0,0.9)]">
+              <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#7ce5f1] mb-2 [text-shadow:0_1px_10px_rgba(0,0,0,0.9)]">
                 {current.eyebrow}
               </p>
 
@@ -97,12 +97,12 @@ export function HeroSection() {
                 type="button"
                 onClick={() => setActive(idx)}
                 className={`text-left py-3.5 sm:px-5 first:sm:pl-0 last:sm:pr-0 transition-colors cursor-pointer flex items-center gap-3 ${
-                  isActive ? "text-white" : "text-warm/75 hover:text-peach"
+                  isActive ? "text-white" : "text-warm/75 hover:text-[#7ce5f1]"
                 }`}
               >
                 <span
                   className={`text-xs font-bold tabular-nums ${
-                    isActive ? "text-peach" : "text-stone"
+                    isActive ? "text-[#7ce5f1]" : "text-stone"
                   }`}
                 >
                   0{idx + 1}

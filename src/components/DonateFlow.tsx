@@ -116,7 +116,7 @@ export function DonateFlow() {
                 onClick={() => handleSelectTier(tier.id, tier.suggestedAmount)}
                 className={`w-full text-left py-4 px-3 sm:px-4 transition-colors cursor-pointer flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-l-3 ${
                   isSelected
-                    ? "border-l-espresso bg-peach/35"
+                    ? "border-l-espresso bg-peach/15"
                     : "border-l-transparent hover:bg-warm/50"
                 }`}
               >
@@ -358,7 +358,7 @@ export function DonateFlow() {
           </form>
         ) : (
           <div className="space-y-6">
-            <div className="rounded-md bg-peach/45 border border-clay px-4 py-4 sm:p-5 flex items-start gap-3">
+            <div className="rounded-md bg-peach/15 border border-clay-dark px-4 py-4 sm:p-5 flex items-start gap-3">
               <CheckCircle2
                 className="w-5 h-5 text-espresso shrink-0 mt-0.5"
                 aria-hidden="true"

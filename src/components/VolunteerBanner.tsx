@@ -15,7 +15,7 @@ export function VolunteerBanner({
     <section className="bg-espresso text-white border-t border-espresso-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
         <Reveal className="max-w-2xl border-l-2 border-peach pl-5">
-          <p className="text-xs font-bold uppercase tracking-widest text-peach mb-2">
+          <p className="text-xs font-bold uppercase tracking-widest text-[#7ce5f1] mb-2">
             Take Action With Us
           </p>
           <h2 className="font-serif-display font-bold text-2xl sm:text-3xl leading-snug">
@@ -32,7 +32,7 @@ export function VolunteerBanner({
         >
           <Link
             href="/donate"
-            className="inline-flex items-center justify-center bg-peach text-espresso-deep hover:bg-warm font-bold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
+            className="inline-flex items-center justify-center bg-warm text-espresso-deep hover:bg-white font-bold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
           >
             Donate Now
           </Link>

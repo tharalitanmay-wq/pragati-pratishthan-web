@@ -209,7 +209,7 @@ export default function HomePage() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between gap-3">
                     <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-espresso">
-                      <span className="w-7 h-7 rounded-sm bg-peach/55 text-espresso flex items-center justify-center">
+                      <span className="w-7 h-7 rounded-sm bg-peach/18 text-espresso flex items-center justify-center">
                         <GraduationCap className="w-4 h-4" aria-hidden="true" />
                       </span>
                       <span>{leadProgram.category}</span>
@@ -271,7 +271,7 @@ export default function HomePage() {
                       <div className="space-y-3">
                         <div className="flex items-center justify-between gap-2">
                           <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-clay-dark">
-                            <span className="w-7 h-7 rounded-sm bg-peach/55 text-espresso flex items-center justify-center shrink-0">
+                            <span className="w-7 h-7 rounded-sm bg-peach/18 text-espresso flex items-center justify-center shrink-0">
                               <Icon className="w-4 h-4" aria-hidden="true" />
                             </span>
                             <span>{program.category}</span>
