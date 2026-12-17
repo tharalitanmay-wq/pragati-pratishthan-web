@@ -214,45 +214,68 @@ export const FIVE_PILLARS: PillarDetail[] = [
         title: "Tap Water Scheme:",
         description:
           "Pragati Pratishthan's Drinking Water Projects have brought safe and reliable water access to over 150 interior tribal villages, saving more than 30,000 women from long and exhausting journeys to fetch water. This initiative has improved quality of life, reduced their daily burden and enabled women to focus more on their families, education and livelihoods.",
+        photoIndex: 0,
       },
       {
         number: 2,
         title: "Cement Check Dams:",
         description:
           "Developing water conservation structures to improve groundwater recharge and irrigation.",
+        photoIndex: 4,
       },
       {
         number: 3,
         title: "Subsurface Bunds:",
         description:
           "Underground water conservation structures that help recharge groundwater, improve well water availability and ensure sustainable irrigation for farmers.",
+        photoIndex: 5,
       },
     ],
-    coverImage: "/images/programs/tap-water.jpg",
+    coverImage: "/images/water/tap-water-village-standpost.jpg",
     coverImageAlt:
-      "Community piped tap water scheme inaugurated with tribal women in Palghar",
+      "Tribal women and youth filling clean water from a community tap water standpost in a village",
+    coverObjectPosition: "object-[center_20%]",
     photos: [
+      {
+        src: "/images/water/tap-water-village-standpost.jpg",
+        alt: "Village youth and women filling drinking water from twin taps on a masonry standpost",
+        caption: "Tap Water Scheme — Running Drinking Water Standpost in Village",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/water/tap-water-women-children.jpg",
+        alt: "Women and children collecting clean water in pots and buckets at a village twin-tap standpost",
+        caption: "Tap Water Scheme — Safe & Reliable Water Near Village Homes",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/water/solar-water-pump-panels.jpg",
+        alt: "Twin solar photovoltaic panel arrays set amid green hills to pump rural drinking water",
+        caption: "Solar Pumping Array Powering Rural Water Supply",
+        objectFit: "cover",
+      },
       {
         src: "/images/programs/tap-water.jpg",
         alt: "Community tap water post providing safe drinking water to women in a tribal village",
-        caption: "Community Tap Water Scheme serving interior tribal villages",
+        caption: "Community Tap Water Post Serving Tribal Women",
         objectFit: "contain",
       },
       {
         src: "/images/programs/dam.jpg",
         alt: "Cement check dam storing water and recharging nearby village well",
         caption: "Cement Check Dam & Groundwater Recharge Well",
+        objectFit: "cover",
       },
       {
         src: "/images/programs/subsurface-dam.jpg",
         alt: "Construction of an underground subsurface bund adjacent to a village well",
-        caption: "Subsurface Bund construction to replenish village well water",
+        caption: "Subsurface Bund Construction to Replenish Village Well Water",
+        objectFit: "cover",
       },
       {
         src: "/images/programs/water-woman.jpg",
         alt: "Tribal woman carrying water vessels prior to household tap water access",
-        caption:
-          "Saving over 30,000 women from strenuous daily water walks",
+        caption: "Saving Over 30,000 Women from Strenuous Daily Water Walks",
         objectFit: "contain",
       },
     ],
