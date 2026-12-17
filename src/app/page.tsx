@@ -6,14 +6,15 @@ import { ImpactTimeline } from "@/components/ImpactTimeline";
 import { VolunteerBanner } from "@/components/VolunteerBanner";
 import { Reveal } from "@/components/Reveal";
 import {
-  HEADLINE_STATS,
   AREAS_OF_WORK,
+  CORE_PROGRAMS,
+  HEADLINE_STATS,
 } from "@/data/programs";
-import { FivePillarsSection } from "@/components/FivePillarsSection";
 import { CSR_PARTNERS, SITE_INFO, TESTIMONIALS } from "@/data/site";
 import { BLOG_POSTS } from "@/data/blog";
 
 export default function HomePage() {
+  const [leadProgram, ...otherPrograms] = CORE_PROGRAMS;
   const marqueeStats = [...HEADLINE_STATS, ...HEADLINE_STATS];
 
   return (
@@ -144,8 +145,118 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Our 5 Pillars */}
-      <FivePillarsSection />
+      {/* 4. What We Do — Clean Editorial Showcase */}
+      <section className="py-16 sm:py-24 bg-[#f4f8fa] border-y border-line">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 mb-12 border-b border-line">
+              <div className="max-w-2xl">
+                <h2 className="font-serif-display font-bold text-3xl sm:text-4xl text-ink">
+                  Integrated Solutions for Tribal Self-Reliance
+                </h2>
+                <p className="mt-3 text-base text-muted leading-relaxed">
+                  For over five decades, we have mobilized communities across
+                  Palghar District to manage water, land, education, and clean
+                  energy sustainably.
+                </p>
+              </div>
+              <Link
+                href="/our-approach"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-espresso hover:text-espresso-dark underline underline-offset-4 decoration-stone hover:decoration-espresso transition-colors shrink-0"
+              >
+                <span>Explore our approach</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </Reveal>
+
+          {/* Lead Program */}
+          <Reveal className="pb-14 mb-14 border-b border-line">
+            <article className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+              <div className="lg:col-span-6 bg-warm/75 rounded-md overflow-hidden">
+                <div className="relative aspect-[3/2] w-full">
+                  <Image
+                    src={leadProgram.image}
+                    alt={leadProgram.imageAlt}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-contain object-center"
+                  />
+                </div>
+              </div>
+              <div className="lg:col-span-6 space-y-4">
+                <p className="text-xs font-semibold uppercase tracking-wider text-clay-dark">
+                  {leadProgram.category}
+                </p>
+                <h3 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink leading-snug">
+                  {leadProgram.title}
+                </h3>
+                <p className="text-sm font-semibold text-espresso">
+                  {leadProgram.metric}
+                </p>
+                <p className="text-base text-muted leading-relaxed">
+                  {leadProgram.summary}
+                </p>
+                <div className="pt-2">
+                  <Link
+                    href="/our-impact"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-espresso hover:text-espresso-dark underline underline-offset-4 decoration-stone hover:decoration-espresso transition-colors"
+                  >
+                    <span>View education outcomes</span>
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </article>
+          </Reveal>
+
+          {/* Supporting 3 Programs */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-12">
+            {otherPrograms.map((program, idx) => (
+              <Reveal key={program.id} delay={idx * 0.08} className="h-full">
+                <article className="group h-full flex flex-col justify-between">
+                  <div>
+                    <div className="bg-warm/75 rounded-md overflow-hidden mb-5">
+                      <div className="relative aspect-[4/3] w-full">
+                        <Image
+                          src={program.image}
+                          alt={program.imageAlt}
+                          fill
+                          sizes="(max-width: 768px) 100vw, 33vw"
+                          className="object-contain object-center"
+                        />
+                      </div>
+                    </div>
+
+                    <p className="text-xs font-semibold uppercase tracking-wider text-clay-dark mb-1.5">
+                      {program.category}
+                    </p>
+                    <h3 className="font-serif-display font-bold text-xl text-ink leading-snug group-hover:text-espresso transition-colors">
+                      <Link href="/our-impact">{program.title}</Link>
+                    </h3>
+                    <p className="mt-1.5 text-xs font-semibold text-espresso">
+                      {program.metric}
+                    </p>
+                    <p className="mt-3 text-sm text-muted leading-relaxed">
+                      {program.summary}
+                    </p>
+                  </div>
+
+                  <div className="mt-5">
+                    <Link
+                      href="/our-impact"
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-espresso hover:text-espresso-dark underline underline-offset-4 decoration-stone hover:decoration-espresso transition-colors"
+                    >
+                      <span>Explore outcomes</span>
+                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* 5. Who We Are & Areas of Work */}
       <section className="py-16 sm:py-24 bg-white">
