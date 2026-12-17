@@ -5,7 +5,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
-  ArrowRight,
   ChevronDown,
   ChevronRight,
   Mail,
@@ -251,12 +250,12 @@ export function Navbar() {
                         : { label: "Our 5 Pillars", path: pathname }
                     )
                   }
-                  className={`inline-flex items-center gap-1 px-2.5 xl:px-3.5 py-2 text-sm font-semibold whitespace-nowrap transition-colors border-b-2 ${
+                  className={`inline-flex items-center gap-1 px-3 xl:px-4 text-sm font-semibold whitespace-nowrap transition-colors ${
                     pillarsOpen
-                      ? "bg-white text-[#8f6203] border-[#e0a526] rounded-t-sm"
+                      ? "h-[74px] sm:h-[78px] bg-white text-[#d99b18] relative z-[52]"
                       : isPillarsActive
-                      ? "text-espresso border-espresso"
-                      : "text-ink border-transparent hover:text-[#8f6203]"
+                      ? "py-2 border-b-2 text-espresso border-espresso"
+                      : "py-2 border-b-2 text-ink border-transparent hover:text-[#d99b18]"
                   }`}
                 >
                   <span>Our 5 Pillars</span>
@@ -302,158 +301,101 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* Desktop "Our 5 Pillars" Mega-Menu Panel (Styled after Seva Sahayog "Our Programs" screenshot) */}
+        {/* Desktop "Our 5 Pillars" Mega-Menu Panel (Modeled after reference "Our Programs" screenshot) */}
         {pillarsOpen && (
           <div className="hidden lg:block absolute left-0 right-0 top-full z-50">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="bg-white border border-[#dce6ec] border-b-4 border-b-[#e0a526] rounded-b-md shadow-xl overflow-hidden max-h-[calc(100vh-7.5rem)] overflow-y-auto">
-                <div className="grid grid-cols-5 xl:grid-cols-6 divide-x divide-[#eef3f6] p-6 gap-5">
+              <div className="bg-white shadow-2xl border border-[#e6edf2] px-8 py-9 xl:px-10 xl:py-10 max-h-[calc(100vh-7.5rem)] overflow-y-auto">
+                <div className="grid grid-cols-3 xl:grid-cols-[1fr_1fr_1fr_1fr_1fr_1.45fr] gap-x-7 gap-y-9 xl:gap-x-6 items-start">
                   {/* Level 1 -> Level 2 & Level 3 Columns */}
-                  {FIVE_PILLARS.map((pillar, idx) => {
+                  {FIVE_PILLARS.map((pillar) => {
                     const isPillarCurrent =
                       pathname === `/pillars/${pillar.slug}`;
                     return (
                       <div
                         key={pillar.id}
                         onMouseEnter={() => setHoveredPillarSlug(pillar.slug)}
-                        className="pl-4 first:pl-0 flex flex-col justify-between"
                       >
-                        <div>
-                          <Link
-                            href={`/pillars/${pillar.slug}`}
-                            onClick={closeMenus}
-                            className="group flex items-start gap-2.5 pb-3 border-b border-[#eef3f6]"
+                        <Link
+                          href={`/pillars/${pillar.slug}`}
+                          onClick={closeMenus}
+                          className="group inline-flex items-center gap-2.5"
+                        >
+                          <PillarIcon
+                            name={pillar.icon}
+                            className="w-6 h-6 text-[#e5a918] shrink-0"
+                          />
+                          <span
+                            className={`text-[15px] font-bold tracking-tight group-hover:text-[#d99b18] transition-colors ${
+                              isPillarCurrent
+                                ? "text-[#d99b18]"
+                                : "text-[#102a43]"
+                            }`}
                           >
-                            <span className="mt-0.5 inline-flex items-center justify-center w-7 h-7 rounded-sm border border-[#f0d89e] bg-[#fdf6e4] text-[#b87e0e] shrink-0 group-hover:border-[#e0a526] transition-colors">
-                              <PillarIcon
-                                name={pillar.icon}
-                                className="w-4 h-4"
-                              />
-                            </span>
-                            <div>
-                              <span className="block text-[10px] font-bold uppercase tracking-wider text-[#8f6203]">
-                                {idx + 1}. Pillar
-                              </span>
-                              <span
-                                className={`block font-serif-display font-bold text-base leading-snug group-hover:text-[#8f6203] transition-colors ${
-                                  isPillarCurrent
-                                    ? "text-[#8f6203]"
-                                    : "text-[#102a43]"
-                                }`}
+                            {pillar.title}
+                          </span>
+                        </Link>
+
+                        {/* Level 3 Initiatives List */}
+                        <ul className="mt-4 space-y-2.5">
+                          {pillar.initiatives.map((item) => (
+                            <li key={item.number}>
+                              <Link
+                                href={`/pillars/${pillar.slug}?initiative=${item.number}#initiatives`}
+                                onClick={closeMenus}
+                                className="group/item flex items-start gap-1.5 text-[13.5px] font-medium text-[#1f2937] hover:text-[#d99b18] transition-colors leading-snug"
                               >
-                                {pillar.title}
-                              </span>
-                            </div>
-                          </Link>
-
-                          {/* Level 3 Numbered Initiatives List */}
-                          <ul className="mt-3 space-y-2">
-                            {pillar.initiatives.map((item) => (
-                              <li key={item.number}>
-                                <Link
-                                  href={`/pillars/${pillar.slug}?initiative=${item.number}#initiatives`}
-                                  onClick={closeMenus}
-                                  className="group/item flex items-start gap-1.5 text-[13px] font-medium text-[#19394b] hover:text-[#102a43] transition-colors leading-snug"
-                                >
-                                  <ChevronRight
-                                    className="w-3.5 h-3.5 mt-0.5 shrink-0 text-[#d99b18] group-hover/item:translate-x-0.5 transition-transform"
-                                    aria-hidden="true"
-                                  />
-                                  <span className="group-hover/item:underline underline-offset-2 decoration-[#e0a526]">
-                                    {item.number}.{" "}
-                                    {item.title.replace(/:$/, "")}
-                                  </span>
-                                </Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-
-                        <div className="mt-4 pt-2.5 border-t border-[#f3f6f8]">
-                          <Link
-                            href={`/pillars/${pillar.slug}`}
-                            onClick={closeMenus}
-                            className="inline-flex items-center gap-1 text-xs font-bold text-[#8f6203] hover:text-[#102a43] transition-colors"
-                          >
-                            <span>Open Pillar</span>
-                            <ArrowRight
-                              className="w-3 h-3"
-                              aria-hidden="true"
-                            />
-                          </Link>
-                        </div>
+                                <ChevronRight
+                                  className="w-3.5 h-3.5 mt-[3px] shrink-0 text-[#102a43] group-hover/item:text-[#d99b18] group-hover/item:translate-x-0.5 transition-all"
+                                  aria-hidden="true"
+                                />
+                                <span>{item.title.replace(/:$/, "")}</span>
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
                       </div>
                     );
                   })}
 
-                  {/* Featured Field Preview Column (xl+) matching Screenshot's Success Story Photo Panel */}
-                  <div className="hidden xl:flex pl-5 flex-col justify-between">
-                    <div>
-                      <div className="flex items-center gap-2 pb-3 border-b border-[#eef3f6]">
-                        <span className="inline-flex items-center justify-center w-7 h-7 rounded-sm border border-[#f0d89e] bg-[#fdf6e4] text-[#b87e0e] shrink-0">
-                          <PillarIcon
-                            name={activePreviewPillar.icon}
-                            className="w-4 h-4"
-                          />
-                        </span>
-                        <span className="font-serif-display font-bold text-base text-[#102a43]">
-                          Field Highlight
-                        </span>
+                  {/* Featured Story / Field Highlight Photo Column */}
+                  <div>
+                    <Link
+                      href={`/pillars/${activePreviewPillar.slug}`}
+                      onClick={closeMenus}
+                      className="inline-flex items-center gap-2.5 group"
+                    >
+                      <PillarIcon
+                        name={activePreviewPillar.icon}
+                        className="w-6 h-6 text-[#e5a918] shrink-0"
+                      />
+                      <span className="text-[15px] font-bold tracking-tight text-[#102a43] group-hover:text-[#d99b18] transition-colors">
+                        {activePreviewPillar.title} Story
+                      </span>
+                    </Link>
+
+                    <Link
+                      href={`/pillars/${activePreviewPillar.slug}`}
+                      onClick={closeMenus}
+                      className="group block mt-4"
+                    >
+                      <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#f4f8fa]">
+                        <Image
+                          src={activePreviewPillar.coverImage}
+                          alt={activePreviewPillar.coverImageAlt}
+                          fill
+                          sizes="(max-width: 1280px) 300px, 260px"
+                          className={`object-cover ${
+                            activePreviewPillar.coverObjectPosition ??
+                            "object-center"
+                          } transition-transform duration-300 group-hover:scale-[1.03]`}
+                        />
                       </div>
-
-                      <Link
-                        href={`/pillars/${activePreviewPillar.slug}`}
-                        onClick={closeMenus}
-                        className="group block mt-3.5"
-                      >
-                        <div className="relative aspect-[16/10] w-full rounded-sm overflow-hidden border border-[#dce6ec] bg-[#f4f8fa]">
-                          <Image
-                            src={activePreviewPillar.coverImage}
-                            alt={activePreviewPillar.coverImageAlt}
-                            fill
-                            sizes="220px"
-                            className={`object-cover ${
-                              activePreviewPillar.coverObjectPosition ??
-                              "object-center"
-                            } transition-transform duration-300 group-hover:scale-[1.03]`}
-                          />
-                        </div>
-                        <p className="mt-2.5 text-xs font-bold uppercase tracking-wider text-[#8f6203]">
-                          {activePreviewPillar.title}
-                        </p>
-                        <p className="mt-0.5 text-xs font-semibold text-[#102a43] leading-snug">
-                          {activePreviewPillar.subtitle}
-                        </p>
-                      </Link>
-                    </div>
-
-                    <div className="mt-4 pt-2.5 border-t border-[#f3f6f8]">
-                      <Link
-                        href="/pillars"
-                        onClick={closeMenus}
-                        className="inline-flex items-center gap-1 text-xs font-bold text-[#102a43] hover:text-[#8f6203] transition-colors"
-                      >
-                        <span>All 5 Pillars Overview</span>
-                        <ArrowRight className="w-3 h-3" aria-hidden="true" />
-                      </Link>
-                    </div>
+                      <p className="mt-2.5 text-xs font-medium text-[#4a6270] leading-snug">
+                        {activePreviewPillar.subtitle}
+                      </p>
+                    </Link>
                   </div>
-                </div>
-
-                {/* Mega-Menu Bottom Bar */}
-                <div className="px-6 py-2.5 bg-[#fafcfd] border-t border-[#eef3f6] flex items-center justify-between text-xs">
-                  <span className="text-[#4a6270]">
-                    Select a pillar to open its dedicated page, or click any
-                    numbered initiative for full details.
-                  </span>
-                  <Link
-                    href="/pillars"
-                    onClick={closeMenus}
-                    className="inline-flex items-center gap-1.5 font-bold text-[#102a43] hover:text-[#8f6203] transition-colors"
-                  >
-                    <span>View All 5 Pillars</span>
-                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                  </Link>
                 </div>
               </div>
             </div>
