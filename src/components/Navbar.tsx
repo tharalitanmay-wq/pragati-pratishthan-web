@@ -10,6 +10,7 @@ import {
   Mail,
   Menu,
   Phone,
+  ShoppingCart,
   X,
 } from "lucide-react";
 import { NAV_ITEMS, SITE_INFO } from "@/data/site";
@@ -79,7 +80,7 @@ export function Navbar() {
                 isOpen ? null : { label: item.label, path: pathname }
               )
             }
-            className={`inline-flex items-center gap-1 px-2.5 xl:px-3.5 py-2 text-sm font-semibold whitespace-nowrap transition-colors border-b-2 ${
+            className={`inline-flex items-center gap-1 px-2 xl:px-3 py-2 text-[13px] xl:text-sm font-semibold whitespace-nowrap transition-colors border-b-2 ${
               active
                 ? "text-espresso border-espresso"
                 : "text-ink border-transparent hover:text-espresso"
@@ -132,7 +133,7 @@ export function Navbar() {
       <Link
         key={item.href}
         href={item.href}
-        className={`px-2.5 xl:px-3.5 py-2 text-sm font-semibold whitespace-nowrap transition-colors border-b-2 ${
+        className={`px-2 xl:px-3 py-2 text-[13px] xl:text-sm font-semibold whitespace-nowrap transition-colors border-b-2 ${
           active
             ? "text-espresso border-espresso"
             : "text-ink border-transparent hover:text-espresso"
@@ -250,7 +251,7 @@ export function Navbar() {
                         : { label: "5 Pillars", path: pathname }
                     )
                   }
-                  className={`inline-flex items-center gap-1 px-3 xl:px-4 text-sm font-semibold whitespace-nowrap transition-colors ${
+                  className={`inline-flex items-center gap-1 px-2 xl:px-3 text-[13px] xl:text-sm font-semibold whitespace-nowrap transition-colors ${
                     pillarsOpen
                       ? "h-[74px] sm:h-[78px] bg-white text-[#d99b18] relative z-[52]"
                       : isPillarsActive
@@ -267,6 +268,18 @@ export function Navbar() {
                   />
                 </button>
               </div>
+
+              <Link
+                href="/products"
+                className={`inline-flex items-center gap-1.5 px-2 xl:px-3 py-2 text-[13px] xl:text-sm font-semibold whitespace-nowrap transition-colors border-b-2 ${
+                  pathname.startsWith("/products")
+                    ? "text-espresso border-espresso"
+                    : "text-ink border-transparent hover:text-espresso"
+                }`}
+              >
+                <span>Our Products</span>
+                <ShoppingCart className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </Link>
 
               {navAfterPillars.map(renderDesktopNavItem)}
             </nav>
@@ -568,6 +581,19 @@ export function Navbar() {
                 </div>
               )}
             </div>
+
+            <Link
+              href="/products"
+              onClick={closeMenus}
+              className={`flex items-center gap-2 px-2 py-3 text-sm font-semibold ${
+                pathname.startsWith("/products")
+                  ? "text-espresso"
+                  : "text-ink hover:text-espresso"
+              }`}
+            >
+              <span>Our Products</span>
+              <ShoppingCart className="w-4 h-4 shrink-0" aria-hidden="true" />
+            </Link>
 
             {navAfterPillars.map((item) => (
               <Link

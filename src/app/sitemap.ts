@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/our-approach",
     "/our-impact",
     "/pillars",
+    "/products",
     "/blog",
     "/join-us",
     "/donate",
