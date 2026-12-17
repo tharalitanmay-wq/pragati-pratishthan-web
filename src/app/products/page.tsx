@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Mail, Package, Phone, ShoppingBag } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
+import { ProductsGalleryClient } from "@/components/ProductsGalleryClient";
 import { VolunteerBanner } from "@/components/VolunteerBanner";
 import { Reveal } from "@/components/Reveal";
 import { SITE_INFO } from "@/data/site";
@@ -17,18 +18,18 @@ const PRODUCT_COLLECTIONS = [
   {
     id: "millet-bakery",
     category: "Food & Local Millets (Jawhar)",
-    title: "Ragi Millet Food & Bakery Range",
+    title: "Ragi Cookies, Millet Laddus & Bakery Range",
     highlights: [
-      "Ragi Laddu (नाचणी लाडू)",
-      "Ragi Instant Dosa Mix (नाचणी डोसा पीठ)",
-      "Natural Ragi Flour (नाचणी पीठ)",
+      "Homemade Ragi (Nachni) Cookies / Biscuits",
+      "Nutritious Millet & Moringa Leaf Laddus",
+      "Ragi Instant Dosa Mix & Natural Ragi Flour",
     ],
     description:
-      "Traditional natural agricultural and bakery products prepared in Jawhar using nutritious local millets like Raagi and Bhagar—generating value addition for local farmers and steady enterprise income for trainees.",
-    image: "/images/programs/bakery.jpg",
+      "Prepared fresh in our women-led Jawhar bakery unit using nutritious local finger millet (Raagi), Bhagar, and moringa—generating value addition for local farmers and steady enterprise income for trainees.",
+    image: "/images/products/millet-moringa-laddu.jpg",
     imageAlt:
-      "Ragi Laddu, Ragi Instant Dosa Mix, and Ragi Flour packets prepared in Jawhar",
-    objectFit: "contain" as const,
+      "Homemade nutritious millet and moringa laddus prepared by women at Pragati Pratishthan Jawhar",
+    objectFit: "cover" as const,
   },
   {
     id: "tailoring-craft",
@@ -72,8 +73,8 @@ export default function OurProductsPage() {
         title="Our Products"
         description="Every purchase directly supports rural women, Jawhar Skill Development trainees, local millet farmers, and our residential students in Palghar District."
         breadcrumbLabel="Our Products"
-        image="/images/programs/bakery.jpg"
-        imageAlt="Natural millet food products produced at Pragati Pratishthan Jawhar"
+        image="/images/products/bakery-kitchen.jpg"
+        imageAlt="Women preparing fresh millet bakery and food products in Pragati Pratishthan Jawhar kitchen"
       />
 
       {/* Product Collections */}
@@ -106,11 +107,7 @@ export default function OurProductsPage() {
                         alt={product.imageAlt}
                         fill
                         sizes="(max-width: 1024px) 100vw, 33vw"
-                        className={
-                          product.objectFit === "contain"
-                            ? "object-contain p-2"
-                            : "object-cover object-center"
-                        }
+                        className="object-cover object-center"
                       />
                     </div>
 
@@ -153,6 +150,22 @@ export default function OurProductsPage() {
               </Reveal>
             ))}
           </div>
+
+          {/* Handmade Bakery & Food Showcase Gallery */}
+          <Reveal className="mt-16 pt-12 border-t border-[#e4edf2]">
+            <div className="max-w-2xl mb-7">
+              <p className="text-xs font-bold uppercase tracking-widest text-[#8f6203]">
+                Fresh from Our Jawhar Kitchen
+              </p>
+              <h2 className="mt-1.5 font-serif-display font-bold text-2xl sm:text-3xl text-[#102a43]">
+                Millet Bakery &amp; Nutrition Showcase
+              </h2>
+              <p className="mt-2 text-sm text-[#4a6270]">
+                Click any photograph to view a larger preview of our kitchen and handmade millet products.
+              </p>
+            </div>
+            <ProductsGalleryClient />
+          </Reveal>
 
           {/* Direct Order & CSR Gifting Enquiry Box */}
           <Reveal className="mt-14">
