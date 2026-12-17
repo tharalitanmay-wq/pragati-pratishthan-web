@@ -64,24 +64,28 @@ export const FIVE_PILLARS: PillarDetail[] = [
         title: "Solar Powered Drip Irrigation Systems:",
         description:
           "Promoting water-efficient irrigation for improved crop growth and productivity.",
+        photoIndex: 0,
       },
       {
         number: 2,
         title: "Farm Ponds:",
         description:
           "Creating on-farm water storage facilities to support year-round agriculture.",
+        photoIndex: 4,
       },
       {
         number: 3,
         title: "Farmers' Training:",
         description:
           "Providing guidance on modern, sustainable and improved agricultural practices.",
+        photoIndex: 5,
       },
       {
         number: 4,
         title: "Organic Farming:",
         description:
           "Encouraging natural farming methods, organic inputs and soil health management.",
+        photoIndex: 6,
       },
       {
         number: 5,
@@ -90,14 +94,34 @@ export const FIVE_PILLARS: PillarDetail[] = [
           "500+ fruit saplings distributed every year to promote sustainable farming.",
       },
     ],
-    coverImage: "/images/programs/smart-agri.jpg",
+    coverImage: "/images/agriculture/solar-drip-farmer.jpg",
     coverImageAlt:
-      "Farmer standing beside healthy crops irrigated with solar power in Palghar District",
+      "Farmer standing in a drip-irrigated field powered by solar panels in Palghar District",
+    coverObjectPosition: "object-[center_20%]",
     photos: [
       {
-        src: "/images/programs/smart-agri.jpg",
-        alt: "Solar powered irrigation supporting healthy green crops in a tribal village",
-        caption: "Solar Powered Irrigation & Smart Agriculture Plot in Palghar",
+        src: "/images/agriculture/solar-drip-farmer.jpg",
+        alt: "Farmer beside solar panel arrays and drip irrigation lines across cultivated groundnut rows",
+        caption: "Solar Powered Drip Irrigation Systems on a Tribal Farm",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/drip-irrigation-couple.jpg",
+        alt: "Farming couple standing in thriving green crop rows watered by black drip irrigation pipes",
+        caption: "Water-Efficient Drip Irrigation Supporting Family Farms",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/drip-irrigation-header.jpg",
+        alt: "Farmer standing beside main drip irrigation pipe and lateral rows near a rural reservoir",
+        caption: "Drip Header & Reservoir-Fed Crop Irrigation",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/drip-irrigation-field.jpg",
+        alt: "Long rows of green crops irrigated by drip pipes overlooking a reservoir and hills",
+        caption: "Drip Laterals Expanding Dry-Season Crop Coverage",
+        objectFit: "cover",
       },
       {
         src: "/images/programs/farm-pond.png",
@@ -109,11 +133,61 @@ export const FIVE_PILLARS: PillarDetail[] = [
         src: "/images/programs/farmers-meet.jpg",
         alt: "Farmers attending Pragati Shetkari Shibir training workshop",
         caption: "Pragati Shetkari Shibir — Farmers' Training & Recognition",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/organic-harvest-farmers.jpg",
+        alt: "Four tribal farmers holding freshly harvested groundnuts and green maize cobs",
+        caption: "Organic Harvest — Groundnuts & Maize Cultivated Without Chemical Inputs",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/intercrop-maize-groundnut.jpg",
+        alt: "Farming couple standing among mixed maize and groundnut crop rows",
+        caption: "Climate-Resilient Intercropping (Maize & Groundnut)",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/groundnut-couple.jpg",
+        alt: "Elder tribal farming couple standing in lush green groundnut crop rows",
+        caption: "Healthy Soil & Thriving Groundnut Crop",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/agriculture/farmers-intercrop-plot.jpg",
+        alt: "Farmers standing amid intercropped pulses and young maize stalks",
+        caption: "Mixed Legume & Cereal Cultivation in Rural Palghar",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/woman-farmer-field.jpg",
+        alt: "Senior woman farmer in traditional attire standing inside her planted plot",
+        caption: "Empowering Women Farmers with Sustainable Practices",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/organic-pulses-pods.jpg",
+        alt: "Close-up of naturally grown pulse crop showing blossoms and developing pods",
+        caption: "Natural Pulse Crop & Healthy Soil Microbiome",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/jambhulmatha-crop-rows.jpg",
+        alt: "Lush green cultivated rows in Jambhulmatha / Ruipada hills",
+        caption: "Seasonal Green Field in Jambhulmatha / Ruipada",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/programs/smart-agri.jpg",
+        alt: "Solar powered irrigation supporting healthy green crops in a tribal village",
+        caption: "Solar Irrigation & Smart Agriculture Plot in Palghar",
+        objectFit: "cover",
       },
       {
         src: "/images/programs/agri-field.jpg",
         alt: "Aerial view of terraced cultivated fields supported by nearby stream conservation",
-        caption: "Cultivated agricultural plots backed by water security",
+        caption: "Terraced Agricultural Plots Backed by Water Security",
+        objectFit: "cover",
       },
     ],
     placeholders: [
