@@ -36,7 +36,7 @@ export function Navbar() {
   const mobileOpen = mobileOpenForPath === pathname;
   const activeDropdownLabel =
     openDropdown?.path === pathname ? openDropdown.label : null;
-  const pillarsOpen = activeDropdownLabel === "Our 5 Pillars";
+  const pillarsOpen = activeDropdownLabel === "5 Pillars";
   const isPillarsActive = pathname.startsWith("/pillars");
 
   const activePreviewPillar =
@@ -233,10 +233,10 @@ export function Navbar() {
             >
               {navBeforePillars.map(renderDesktopNavItem)}
 
-              {/* Our 5 Pillars Mega-Menu Trigger — Positioned in Main Top Navbar */}
+              {/* 5 Pillars Mega-Menu Trigger — Positioned in Main Top Navbar */}
               <div
                 onMouseEnter={() =>
-                  setOpenDropdown({ label: "Our 5 Pillars", path: pathname })
+                  setOpenDropdown({ label: "5 Pillars", path: pathname })
                 }
               >
                 <button
@@ -247,7 +247,7 @@ export function Navbar() {
                     setOpenDropdown(
                       pillarsOpen
                         ? null
-                        : { label: "Our 5 Pillars", path: pathname }
+                        : { label: "5 Pillars", path: pathname }
                     )
                   }
                   className={`inline-flex items-center gap-1 px-3 xl:px-4 text-sm font-semibold whitespace-nowrap transition-colors ${
@@ -258,7 +258,7 @@ export function Navbar() {
                       : "py-2 border-b-2 text-ink border-transparent hover:text-[#d99b18]"
                   }`}
                 >
-                  <span>Our 5 Pillars</span>
+                  <span>5 Pillars</span>
                   <ChevronDown
                     className={`w-3.5 h-3.5 transition-transform duration-200 ${
                       pillarsOpen ? "rotate-180 text-[#d99b18]" : ""
@@ -301,7 +301,7 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* Desktop "Our 5 Pillars" Mega-Menu Panel (Modeled after reference "Our Programs" screenshot) */}
+        {/* Desktop "5 Pillars" Mega-Menu Panel (Modeled after reference "Our Programs" screenshot) */}
         {pillarsOpen && (
           <div className="hidden lg:block absolute left-0 right-0 top-full z-50">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -469,28 +469,28 @@ export function Navbar() {
               );
             })}
 
-            {/* Mobile Accordion for "Our 5 Pillars" (Levels 1 -> 2 -> 3) */}
+            {/* Mobile Accordion for "5 Pillars" (Levels 1 -> 2 -> 3) */}
             <div className="py-1">
               <button
                 type="button"
                 onClick={() =>
                   setMobileExpanded(
-                    mobileExpanded === "Our 5 Pillars" ? null : "Our 5 Pillars"
+                    mobileExpanded === "5 Pillars" ? null : "5 Pillars"
                   )
                 }
-                aria-expanded={mobileExpanded === "Our 5 Pillars"}
+                aria-expanded={mobileExpanded === "5 Pillars"}
                 className="w-full flex items-center justify-between px-2 py-3 text-left text-sm font-semibold text-[#102a43]"
               >
-                <span>Our 5 Pillars</span>
+                <span>5 Pillars</span>
                 <ChevronDown
                   className={`w-4 h-4 text-[#d99b18] transition-transform ${
-                    mobileExpanded === "Our 5 Pillars" ? "rotate-180" : ""
+                    mobileExpanded === "5 Pillars" ? "rotate-180" : ""
                   }`}
                   aria-hidden="true"
                 />
               </button>
 
-              {mobileExpanded === "Our 5 Pillars" && (
+              {mobileExpanded === "5 Pillars" && (
                 <div className="pl-3 pb-3 space-y-1.5">
                   <Link
                     href="/pillars"

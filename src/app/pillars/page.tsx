@@ -9,7 +9,7 @@ import { PillarIcon } from "@/components/PillarIcon";
 import { FIVE_PILLARS } from "@/data/pillars";
 
 export const metadata: Metadata = {
-  title: "Our 5 Pillars",
+  title: "5 Pillars",
   description:
     "Explore Pragati Pratishthan's five pillars of grassroots empowerment across Palghar District: Agriculture, Water, Education, Skill Development, and Art & Culture.",
 };
@@ -19,9 +19,9 @@ export default function PillarsOverviewPage() {
     <>
       <PageHeader
         eyebrow="Our Core Programmes"
-        title="Our 5 Pillars"
+        title="5 Pillars"
         description="Explore Pragati Pratishthan's integrated grassroots programmes across Agriculture, Water, Education, Skill Development, and Art & Culture—click any pillar or numbered initiative below to inspect full programme details."
-        breadcrumbLabel="Our 5 Pillars"
+        breadcrumbLabel="5 Pillars"
         image="/images/programs/smart-agri.jpg"
         imageAlt="Sustainable agricultural and rural community initiatives in Palghar"
       />

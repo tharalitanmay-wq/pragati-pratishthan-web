@@ -23,7 +23,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const pillar = FIVE_PILLARS.find((p) => p.slug === slug);
   if (!pillar) {
-    return { title: "Our 5 Pillars" };
+    return { title: "5 Pillars" };
   }
 
   return {
@@ -70,7 +70,7 @@ export default async function PillarDetailPage({ params }: PillarPageProps) {
                   href="/pillars"
                   className="hover:text-[#102a43] transition-colors"
                 >
-                  Our 5 Pillars
+                  5 Pillars
                 </Link>
                 <ChevronRight
                   className="w-3.5 h-3.5 opacity-60"
@@ -183,7 +183,7 @@ export default async function PillarDetailPage({ params }: PillarPageProps) {
                 className="inline-flex items-center gap-2 text-sm font-semibold text-[#102a43] hover:text-[#8f6203] transition-colors"
               >
                 <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-                <span>Back to Our 5 Pillars</span>
+                <span>Back to 5 Pillars</span>
               </Link>
             )}
 
