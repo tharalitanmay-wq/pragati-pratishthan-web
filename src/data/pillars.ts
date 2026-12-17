@@ -1,0 +1,404 @@
+export type PillarIconName =
+  | "sprout"
+  | "droplets"
+  | "graduation-cap"
+  | "wrench"
+  | "music";
+
+export interface PillarInitiative {
+  number: number;
+  title: string;
+  description: string;
+}
+
+export interface PillarPhoto {
+  src: string;
+  alt: string;
+  caption: string;
+  objectFit?: "cover" | "contain";
+}
+
+export interface PillarPlaceholder {
+  title: string;
+  note: string;
+}
+
+export interface PillarDetail {
+  id: string;
+  slug: string;
+  numberLabel: string;
+  title: string;
+  subtitle: string;
+  icon: PillarIconName;
+  featuredTitle?: string;
+  overviewParagraphs: string[];
+  initiativesHeading: string;
+  initiatives: PillarInitiative[];
+  impactHighlight?: {
+    label: string;
+    text: string;
+  };
+  coverImage: string;
+  coverImageAlt: string;
+  coverObjectPosition?: string;
+  photos: PillarPhoto[];
+  placeholders?: PillarPlaceholder[];
+}
+
+export const FIVE_PILLARS: PillarDetail[] = [
+  {
+    id: "pillar-agriculture",
+    slug: "agriculture",
+    numberLabel: "Pillar 1",
+    title: "Agriculture",
+    subtitle: "Sustainable Agricultural Development",
+    icon: "sprout",
+    overviewParagraphs: [
+      "Pragati Pratishthan promotes sustainable agriculture and water conservation to strengthen the livelihoods of tribal farming communities. Through improved irrigation facilities, farm water security, farmer training and organic farming practices, we empower farmers to increase productivity, adopt climate-resilient techniques and reduce seasonal migration.",
+    ],
+    initiativesHeading: "Key Agricultural Initiatives:",
+    initiatives: [
+      {
+        number: 1,
+        title: "Solar Powered Drip Irrigation Systems:",
+        description:
+          "Promoting water-efficient irrigation for improved crop growth and productivity.",
+      },
+      {
+        number: 2,
+        title: "Farm Ponds:",
+        description:
+          "Creating on-farm water storage facilities to support year-round agriculture.",
+      },
+      {
+        number: 3,
+        title: "Farmers' Training:",
+        description:
+          "Providing guidance on modern, sustainable and improved agricultural practices.",
+      },
+      {
+        number: 4,
+        title: "Organic Farming:",
+        description:
+          "Encouraging natural farming methods, organic inputs and soil health management.",
+      },
+      {
+        number: 5,
+        title: "Tree Plantation Drive:",
+        description:
+          "500+ fruit saplings distributed every year to promote sustainable farming.",
+      },
+    ],
+    coverImage: "/images/programs/smart-agri.jpg",
+    coverImageAlt:
+      "Farmer standing beside healthy crops irrigated with solar power in Palghar District",
+    photos: [
+      {
+        src: "/images/programs/smart-agri.jpg",
+        alt: "Solar powered irrigation supporting healthy green crops in a tribal village",
+        caption: "Solar Powered Irrigation & Smart Agriculture Plot in Palghar",
+      },
+      {
+        src: "/images/programs/farm-pond.png",
+        alt: "Lined farm ponds built in villages of Jawhar and Mokhada for agricultural water storage",
+        caption: "Farm ponds in villages of Jawhar and Mokhada",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/programs/farmers-meet.jpg",
+        alt: "Farmers attending Pragati Shetkari Shibir training workshop",
+        caption: "Pragati Shetkari Shibir — Farmers' Training & Recognition",
+      },
+      {
+        src: "/images/programs/agri-field.jpg",
+        alt: "Aerial view of terraced cultivated fields supported by nearby stream conservation",
+        caption: "Cultivated agricultural plots backed by water security",
+      },
+    ],
+    placeholders: [
+      {
+        title: "Tree Plantation Drive (500+ Fruit Saplings / Year)",
+        note: "Original seasonal sapling distribution field photographs to be added.",
+      },
+    ],
+  },
+  {
+    id: "pillar-water",
+    slug: "water",
+    numberLabel: "Pillar 2",
+    title: "Water",
+    subtitle: "Sustainable Water Management",
+    icon: "droplets",
+    overviewParagraphs: [
+      "Pragati Pratishthan works towards providing safe and reliable water access to tribal communities through drinking water projects and water conservation structures. These initiatives reduce the daily burden of fetching water, improve groundwater availability and support sustainable irrigation for farmers.",
+    ],
+    initiativesHeading: "Key Water Initiatives:",
+    initiatives: [
+      {
+        number: 1,
+        title: "Tap Water Scheme:",
+        description:
+          "Pragati Pratishthan's Drinking Water Projects have brought safe and reliable water access to over 150 interior tribal villages, saving more than 30,000 women from long and exhausting journeys to fetch water. This initiative has improved quality of life, reduced their daily burden and enabled women to focus more on their families, education and livelihoods.",
+      },
+      {
+        number: 2,
+        title: "Cement Check Dams:",
+        description:
+          "Developing water conservation structures to improve groundwater recharge and irrigation.",
+      },
+      {
+        number: 3,
+        title: "Subsurface Bunds:",
+        description:
+          "Underground water conservation structures that help recharge groundwater, improve well water availability and ensure sustainable irrigation for farmers.",
+      },
+    ],
+    coverImage: "/images/programs/tap-water.jpg",
+    coverImageAlt:
+      "Community piped tap water scheme inaugurated with tribal women in Palghar",
+    photos: [
+      {
+        src: "/images/programs/tap-water.jpg",
+        alt: "Community tap water post providing safe drinking water to women in a tribal village",
+        caption: "Community Tap Water Scheme serving interior tribal villages",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/programs/dam.jpg",
+        alt: "Cement check dam storing water and recharging nearby village well",
+        caption: "Cement Check Dam & Groundwater Recharge Well",
+      },
+      {
+        src: "/images/programs/subsurface-dam.jpg",
+        alt: "Construction of an underground subsurface bund adjacent to a village well",
+        caption: "Subsurface Bund construction to replenish village well water",
+      },
+      {
+        src: "/images/programs/water-woman.jpg",
+        alt: "Tribal woman carrying water vessels prior to household tap water access",
+        caption:
+          "Saving over 30,000 women from strenuous daily water walks",
+        objectFit: "contain",
+      },
+    ],
+  },
+  {
+    id: "pillar-education",
+    slug: "education",
+    numberLabel: "Pillar 3",
+    title: "Education",
+    subtitle: "Learning and Inclusion",
+    icon: "graduation-cap",
+    overviewParagraphs: [
+      "Pragati Pratishthan's Education Initiatives have not only illuminated minds but also provided hope, with over 700 tribal students passing through our hostel in Mokhada since 1986, and more than 400 tribal hearing-impaired students benefiting from our residential school and rehabilitation centre, shaping futures and fostering inclusivity.",
+    ],
+    initiativesHeading: "Key Education Initiatives:",
+    initiatives: [
+      {
+        number: 1,
+        title:
+          "Nilesh L. Murdeshwar Hearing Impaired School & Tribal Hostel at Mokhada:",
+        description:
+          "Providing residential education and rehabilitation support to tribal hearing-impaired students. More than 400 students have benefited from the residential school and rehabilitation centre, while over 700 tribal students have passed through the hostel since 1986.",
+      },
+      {
+        number: 2,
+        title: "Adult Literacy Programme:",
+        description:
+          "Pragati Pratishthan is empowering tribal adults, especially women, through its Adult Literacy Programme in Dahanu and Talasari talukas. The programme focuses on developing basic reading, writing and numeracy skills, promoting confidence, independence and awareness in everyday life.",
+      },
+      {
+        number: 3,
+        title: "Gyankul:",
+        description:
+          "Gyankul is a Panchakosha-based school initiative of Pragati Pratishthan which was started in 2026, that focuses on the holistic development of children through five dimensions of growth – physical, vital energy, mental, intellectual and spiritual development. Through experiential learning, creative activities and value-based education, Gyankul nurtures confident, curious and well-rounded individuals.",
+      },
+    ],
+    coverImage: "/images/programs/hero-school.jpg",
+    coverImageAlt:
+      "Students and faculty at Nilesh L. Murdeshwar Hearing Impaired School in Jawhar",
+    coverObjectPosition: "object-[center_30%]",
+    photos: [
+      {
+        src: "/images/programs/hero-school.jpg",
+        alt: "Students and teachers gathered together at the Hearing Impaired School in Jawhar",
+        caption: "Nilesh L. Murdeshwar Hearing Impaired School, Jawhar",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/programs/edu-classroom.jpg",
+        alt: "Teacher engaging with hearing-impaired tribal students in an inclusive classroom",
+        caption: "Interactive Sign Language & Classroom Instruction",
+      },
+      {
+        src: "/images/programs/speech-therapy.jpg",
+        alt: "Specialist conducting one-on-one audiological and speech therapy with a young student",
+        caption: "One-on-One Speech Therapy & Hearing Rehabilitation",
+      },
+      {
+        src: "/images/programs/hero-agri.jpg",
+        alt: "Residential tribal students lined up for nutritious hostel meals",
+        caption: "Residential Tribal Hostel Care & Daily Nutrition",
+      },
+      {
+        src: "/images/programs/community-group.jpg",
+        alt: "Residential students gathered in the courtyard around the campus banyan tree",
+        caption: "Campus Courtyard & Student Life",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/programs/children-2.jpg",
+        alt: "Young student wearing auditory training headphones during individual learning session",
+        caption: "Auditory Training & Confident Participation",
+      },
+    ],
+    placeholders: [
+      {
+        title: "Gyankul (Est. 2026) & Adult Literacy Field Photographs",
+        note: "Field photographs for Gyankul Panchakosha activities and Dahanu–Talasari adult literacy centres will be added soon.",
+      },
+    ],
+  },
+  {
+    id: "pillar-skill-development",
+    slug: "skill-development",
+    numberLabel: "Pillar 4",
+    title: "Skill Development",
+    subtitle: "Building Livelihood Opportunities",
+    icon: "wrench",
+    overviewParagraphs: [
+      "Pragati Pratishthan's Employment Initiatives have not only unleashed the potential of tribal youth but also paved the path to prosperity, with our Skill Development Center in Jawhar offering expert training in Stitching, Computer, Bakery, and Fabrication to over 500 young tribals, equipping them with the skills needed for promising career opportunities and a brighter future.",
+    ],
+    initiativesHeading: "Key Skill Development Initiatives:",
+    initiatives: [
+      {
+        number: 1,
+        title: "Tailoring & Stitching:",
+        description:
+          "Encouraging self-employment and small-scale enterprises by developing practical stitching and tailoring skills.",
+      },
+      {
+        number: 2,
+        title: "Computer Literacy:",
+        description:
+          "Building digital skills and improving employment opportunities through computer training.",
+      },
+      {
+        number: 3,
+        title: "Bakery Training:",
+        description:
+          "Developing entrepreneurship through homemade food products and practical bakery skills.",
+      },
+      {
+        number: 4,
+        title: "Fabrication & Technical Skills:",
+        description:
+          "Preparing tribal youth for skilled employment and income generation through technical training.",
+      },
+    ],
+    impactHighlight: {
+      label: "Our Impact:",
+      text: "Over 500 tribal youth trained, countless aspirations inspired, and new pathways towards sustainable livelihoods.",
+    },
+    coverImage: "/images/programs/tailoring.jpg",
+    coverImageAlt:
+      "Trainer guiding tribal women learning tailoring and stitching in Jawhar",
+    coverObjectPosition: "object-[center_20%]",
+    photos: [
+      {
+        src: "/images/programs/tailoring.jpg",
+        alt: "Instructor supervising tailoring trainees at sewing machines in Jawhar",
+        caption: "Tailoring & Stitching Training at Jawhar Center",
+      },
+      {
+        src: "/images/programs/computer-training.jpg",
+        alt: "Tribal youth practicing digital skills on desktop computers with an instructor",
+        caption: "Computer Literacy Batch at Pragati Pratishthan, Jawhar",
+      },
+      {
+        src: "/images/programs/bakery.jpg",
+        alt: "Millet-based Ragi Laddu, Ragi Dosa Mix, and Ragi Flour produced under food enterprise training",
+        caption: "Bakery & Local Millet Food Products (Ragi Range)",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/programs/edu-activities.jpg",
+        alt: "Students practicing garment stitching and vocational garment work at sewing machines",
+        caption: "Hands-On Garment Craft & Vocational Readiness",
+      },
+    ],
+    placeholders: [
+      {
+        title: "Fabrication & Technical Skills Workshop",
+        note: "Original workshop training photographs for Fabrication & Technical Skills to be added.",
+      },
+    ],
+  },
+  {
+    id: "pillar-art-culture",
+    slug: "art-culture",
+    numberLabel: "Pillar 5",
+    title: "Art & Culture",
+    subtitle: "Preserving Tribal Heritage",
+    icon: "music",
+    featuredTitle: "Bhagwan Birsa Kala Sangam – Tribal Pride & Heritage",
+    overviewParagraphs: [
+      "Bhagwan Birsa Kala Sangam is a cultural initiative by Pragati Pratishthan and supported by the Tribal Development Department, Government of Maharashtra, dedicated to preserving, promoting and celebrating the rich tribal art, culture and heritage of Maharashtra.",
+      "It provides a state-level platform for tribal artists to showcase their traditional dance forms, music, singing, painting and indigenous art, encouraging cultural preservation, recognition and livelihood opportunities while keeping tribal traditions alive for future generations.",
+    ],
+    initiativesHeading: "Key Art & Culture Initiatives:",
+    initiatives: [
+      {
+        number: 1,
+        title: "Traditional Tribal Dance:",
+        description:
+          "Providing a platform for tribal artists to showcase and preserve their traditional dance forms.",
+      },
+      {
+        number: 2,
+        title: "Traditional Music:",
+        description:
+          "Promoting tribal musical traditions and celebrating indigenous cultural expressions.",
+      },
+      {
+        number: 3,
+        title: "Traditional Singing:",
+        description:
+          "Encouraging tribal artists to showcase their traditional singing and musical heritage.",
+      },
+      {
+        number: 4,
+        title: "Tribal Painting:",
+        description:
+          "Promoting traditional tribal painting and artistic expressions.",
+      },
+      {
+        number: 5,
+        title: "Indigenous Art:",
+        description:
+          "Preserving and celebrating indigenous art forms while creating recognition and livelihood opportunities for tribal artists.",
+      },
+    ],
+    coverImage: "/images/programs/tarpa-culture.jpg",
+    coverImageAlt:
+      "Traditional Tarpa wind instrument player and community dance circle",
+    photos: [
+      {
+        src: "/images/programs/tarpa-culture.jpg",
+        alt: "Elder artist playing traditional Tarpa instrument while students dance in a circle",
+        caption: "Traditional Tarpa Music & Community Dance Heritage",
+        objectFit: "contain",
+      },
+    ],
+    placeholders: [
+      {
+        title: "Traditional Singing & Cultural Performances Archive",
+        note: "Stage photographs from Bhagwan Birsa Kala Sangam cultural programmes to be added.",
+      },
+      {
+        title: "Tribal Painting & Warli Indigenous Art",
+        note: "Original photographs of tribal painting workshops and artist showcases to be added.",
+      },
+    ],
+  },
+];
