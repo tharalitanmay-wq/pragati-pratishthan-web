@@ -458,24 +458,28 @@ export const FIVE_PILLARS: PillarDetail[] = [
         title: "Tailoring & Stitching:",
         description:
           "Encouraging self-employment and small-scale enterprises by developing practical stitching and tailoring skills.",
+        photoIndex: 0,
       },
       {
         number: 2,
         title: "Computer Literacy:",
         description:
           "Building digital skills and improving employment opportunities through computer training.",
+        photoIndex: 1,
       },
       {
         number: 3,
         title: "Bakery Training:",
         description:
           "Developing entrepreneurship through homemade food products and practical bakery skills.",
+        photoIndex: 2,
       },
       {
         number: 4,
         title: "Fabrication & Technical Skills:",
         description:
           "Preparing tribal youth for skilled employment and income generation through technical training.",
+        photoIndex: 3,
       },
     ],
     impactHighlight: {
@@ -491,11 +495,73 @@ export const FIVE_PILLARS: PillarDetail[] = [
         src: "/images/programs/tailoring.jpg",
         alt: "Instructor supervising tailoring trainees at sewing machines in Jawhar",
         caption: "Tailoring & Stitching Training at Jawhar Center",
+        objectFit: "cover",
       },
       {
         src: "/images/programs/computer-training.jpg",
         alt: "Tribal youth practicing digital skills on desktop computers with an instructor",
         caption: "Computer Literacy Batch at Pragati Pratishthan, Jawhar",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/products/bakery-kitchen.jpg",
+        alt: "Women entrepreneurs in hygienic hairnets and aprons preparing handmade bakery items in Jawhar kitchen",
+        caption: "Bakery Training & Women-Led Food Production Unit",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/skills/solar-tech-field-practical.jpg",
+        alt: "Trainees assembling metal solar mounting frames and multimeter-testing solar panels outdoors",
+        caption: "Technical & Solar Fabrication Field Practical Training",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/skills/solar-tech-classroom.jpg",
+        alt: "Loparex-sponsored Solar Technician Training classroom session at Pragati Skill Center",
+        caption: "Solar Technician Training Programme at Pragati Skill Center",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/skills/tailoring-workshop-bags.jpg",
+        alt: "Trainees sewing at tables surrounded by finished stitched bags and garments in Jawhar",
+        caption: "Tailoring Workshop — Handcrafted Bags & Apparel Displays",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/skills/tailoring-class-wide.jpg",
+        alt: "COSIA and Pragati Pratishthan skill training tailoring batch seated at sewing stations",
+        caption: "COSIA–Pragati Pratishthan Tailoring Batch in Jawhar",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/skills/tailoring-instructor-orange.jpg",
+        alt: "Trainer demonstrating fabric cutting and garment fitting beside industrial sewing machine",
+        caption: "One-on-One Garment Fitting & Cutting Guidance",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/skills/tailoring-pattern-guidance.jpg",
+        alt: "Tailoring instructor guiding trainee with pattern drafting notebook and measurements",
+        caption: "Pattern Measurement & Stitching Practice",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/skills/computer-lab-class.jpg",
+        alt: "Full computer training batch learning desktop computing at Yeshwant Nagar center, Jawhar",
+        caption: "Desktop Computer Lab Session — Jawhar Skill Center",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/skills/computer-students-row.jpg",
+        alt: "Tribal youth seated at computer terminals under Pragati Pratishthan skill training banner",
+        caption: "Digital Skills & Office Productivity Training",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/skills/computer-batch-window.jpg",
+        alt: "Students practicing exercises together across the computer laboratory workstation row",
+        caption: "Hands-On Digital Literacy Practice",
+        objectFit: "contain",
       },
       {
         src: "/images/programs/bakery.jpg",
@@ -506,13 +572,8 @@ export const FIVE_PILLARS: PillarDetail[] = [
       {
         src: "/images/programs/edu-activities.jpg",
         alt: "Students practicing garment stitching and vocational garment work at sewing machines",
-        caption: "Hands-On Garment Craft & Vocational Readiness",
-      },
-    ],
-    placeholders: [
-      {
-        title: "Fabrication & Technical Skills Workshop",
-        note: "Original workshop training photographs for Fabrication & Technical Skills to be added.",
+        caption: "Vocational Garment Craft Readiness",
+        objectFit: "cover",
       },
     ],
   },
