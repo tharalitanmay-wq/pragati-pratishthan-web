@@ -164,14 +164,57 @@ export function PillarDetailClient({ pillar }: { pillar: PillarDetail }) {
                 {isOpen && (
                   <div
                     id={`initiative-desc-${pillar.slug}-${item.number}`}
-                    className="px-5 pb-5 pt-1 sm:pl-[4.125rem] border-t border-[#f0e5c8]/60 bg-[#fffdf8]"
+                    className="px-5 pb-5 pt-2 sm:pl-[4.125rem] border-t border-[#f0e5c8]/60 bg-[#fffdf8]"
                   >
-                    <p className="text-sm sm:text-base text-[#334e68] leading-relaxed pt-2">
-                      <strong className="font-bold text-[#102a43]">
-                        {item.title}
-                      </strong>{" "}
-                      {item.description}
-                    </p>
+                    <div
+                      className={`pt-2 ${
+                        item.photoIndex !== undefined &&
+                        pillar.photos[item.photoIndex]
+                          ? "grid grid-cols-1 md:grid-cols-[1fr_240px] gap-5 items-start"
+                          : ""
+                      }`}
+                    >
+                      <p className="text-sm sm:text-base text-[#334e68] leading-relaxed">
+                        <strong className="font-bold text-[#102a43]">
+                          {item.title}
+                        </strong>{" "}
+                        {item.description}
+                      </p>
+
+                      {item.photoIndex !== undefined &&
+                        pillar.photos[item.photoIndex] && (
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setLightboxIndex(item.photoIndex ?? 0)
+                            }
+                            aria-label={`View photograph: ${pillar.photos[item.photoIndex].caption}`}
+                            className="group text-left bg-white border border-[#dce6ec] hover:border-[#e0a526] rounded-sm overflow-hidden transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d99b18]"
+                          >
+                            <div className="relative aspect-[3/2] w-full bg-[#f5f8fa] overflow-hidden">
+                              <Image
+                                src={pillar.photos[item.photoIndex].src}
+                                alt={pillar.photos[item.photoIndex].alt}
+                                fill
+                                sizes="240px"
+                                className={`${
+                                  pillar.photos[item.photoIndex].objectFit ===
+                                  "contain"
+                                    ? "object-contain p-1"
+                                    : "object-cover object-[center_20%]"
+                                } transition-transform duration-300 group-hover:scale-[1.03]`}
+                              />
+                              <span className="absolute right-2 bottom-2 inline-flex items-center gap-1 rounded-sm bg-[#102a43]/85 text-white text-[10px] font-medium px-2 py-0.5 opacity-0 group-hover:opacity-100 transition-opacity">
+                                <ZoomIn className="w-3 h-3" aria-hidden="true" />
+                                <span>Preview</span>
+                              </span>
+                            </div>
+                            <p className="px-2.5 py-2 text-[11px] font-medium text-[#19394b] leading-snug">
+                              {pillar.photos[item.photoIndex].caption}
+                            </p>
+                          </button>
+                        )}
+                    </div>
                   </div>
                 )}
               </li>
@@ -220,7 +263,7 @@ export function PillarDetailClient({ pillar }: { pillar: PillarDetail }) {
                   className={`${
                     photo.objectFit === "contain"
                       ? "object-contain p-1.5"
-                      : "object-cover object-center"
+                      : "object-cover object-[center_20%]"
                   } transition-transform duration-300 group-hover:scale-[1.03]`}
                 />
                 <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-sm bg-[#102a43]/85 text-white text-[11px] font-medium px-2 py-1 opacity-0 group-hover:opacity-100 transition-opacity">

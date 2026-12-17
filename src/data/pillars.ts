@@ -9,6 +9,7 @@ export interface PillarInitiative {
   number: number;
   title: string;
   description: string;
+  photoIndex?: number;
 }
 
 export interface PillarPhoto {
@@ -353,18 +354,21 @@ export const FIVE_PILLARS: PillarDetail[] = [
         title: "Traditional Tribal Dance:",
         description:
           "Providing a platform for tribal artists to showcase and preserve their traditional dance forms.",
+        photoIndex: 0,
       },
       {
         number: 2,
         title: "Traditional Music:",
         description:
           "Promoting tribal musical traditions and celebrating indigenous cultural expressions.",
+        photoIndex: 1,
       },
       {
         number: 3,
         title: "Traditional Singing:",
         description:
           "Encouraging tribal artists to showcase their traditional singing and musical heritage.",
+        photoIndex: 2,
       },
       {
         number: 4,
@@ -377,24 +381,40 @@ export const FIVE_PILLARS: PillarDetail[] = [
         title: "Indigenous Art:",
         description:
           "Preserving and celebrating indigenous art forms while creating recognition and livelihood opportunities for tribal artists.",
+        photoIndex: 3,
       },
     ],
-    coverImage: "/images/programs/tarpa-culture.jpg",
+    coverImage: "/images/culture/kala-sangam-stage.jpg",
     coverImageAlt:
-      "Traditional Tarpa wind instrument player and community dance circle",
+      "Bhagwan Birsa Kala Sangam cultural troupe with peacock-feather headgear, masks, body art, and Tarpa music",
+    coverObjectPosition: "object-[center_20%]",
     photos: [
+      {
+        src: "/images/culture/kala-sangam-stage.jpg",
+        alt: "Bhagwan Birsa Kala Sangam cultural stage ensemble displaying peacock-feather headgear, traditional masks, bow instruments, and Tarpa elder",
+        caption: "Traditional Tribal Dance & Bhagwan Birsa Kala Sangam Stage Showcase",
+        objectFit: "cover",
+      },
       {
         src: "/images/programs/tarpa-culture.jpg",
         alt: "Elder artist playing traditional Tarpa instrument while students dance in a circle",
-        caption: "Traditional Tarpa Music & Community Dance Heritage",
+        caption: "Traditional Music — Tarpa Wind Instrument & Folk Circle",
         objectFit: "contain",
+      },
+      {
+        src: "/images/culture/kala-sangam-singing.jpg",
+        alt: "Tribal women dressed in traditional red and orange sarees singing folk songs on stage at Bhagwan Birsa Kala Sangam",
+        caption: "Traditional Singing — Women Folk Singers at Bhagwan Birsa Kala Sangam",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/culture/kala-sangam-dancers.jpg",
+        alt: "Tribal folk artists adorned in traditional white body painting, beaded ornaments, headgear, and dried gourd instruments",
+        caption: "Indigenous Art — Traditional Body Painting, Regalia & Gourd Instruments",
+        objectFit: "cover",
       },
     ],
     placeholders: [
-      {
-        title: "Traditional Singing & Cultural Performances Archive",
-        note: "Stage photographs from Bhagwan Birsa Kala Sangam cultural programmes to be added.",
-      },
       {
         title: "Tribal Painting & Warli Indigenous Art",
         note: "Original photographs of tribal painting workshops and artist showcases to be added.",
