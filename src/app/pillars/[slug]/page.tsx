@@ -48,7 +48,7 @@ export default async function PillarDetailPage({ params }: PillarPageProps) {
   return (
     <>
       {/* Level 2 Pillar Hero / Breadcrumb Band */}
-      <section className="bg-warm border-b border-[#d7e5ea]">
+      <section className="bg-white border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7">
@@ -81,10 +81,8 @@ export default async function PillarDetailPage({ params }: PillarPageProps) {
                 </span>
               </nav>
 
-              <div className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-widest text-[#8f6203] mb-2.5">
-                <span className="inline-flex items-center justify-center w-7 h-7 rounded-sm border border-[#f0d89e] bg-[#fdf6e4] text-[#b87e0e]">
-                  <PillarIcon name={pillar.icon} className="w-4 h-4" />
-                </span>
+              <div className="inline-flex items-center gap-2 text-xs font-semibold text-[#8f6203] mb-2">
+                <PillarIcon name={pillar.icon} className="w-4 h-4 text-[#d99b18]" />
                 <span>
                   {pillar.numberLabel} &middot; {pillar.subtitle}
                 </span>
@@ -108,7 +106,7 @@ export default async function PillarDetailPage({ params }: PillarPageProps) {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative aspect-[16/10] w-full rounded-md overflow-hidden border border-[#dce6ec] bg-white shadow-xs">
+              <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-line bg-warm/40">
                 <Image
                   src={pillar.coverImage}
                   alt={pillar.coverImageAlt}
@@ -126,7 +124,7 @@ export default async function PillarDetailPage({ params }: PillarPageProps) {
       </section>
 
       {/* Level 1 -> Level 2 Switcher Bar */}
-      <div className="bg-white border-b border-[#e4edf2]">
+      <div className="bg-[#f4f8fa] border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center gap-2 overflow-x-auto">
           <Link
             href="/pillars"

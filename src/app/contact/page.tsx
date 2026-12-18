@@ -23,13 +23,13 @@ export default function ContactPage() {
         imageAlt="Pragati Pratishthan campus in Jawhar"
       />
 
-      <section className="py-16 sm:py-20">
+      <section className="py-16 sm:py-20 bg-[#f4f8fa] border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Visible Contact Information */}
           <Reveal className="lg:col-span-5 space-y-8">
             <div className="space-y-5">
               <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
+                <p className="text-xs font-semibold text-[#8f6203]">
                   Direct Channels
                 </p>
                 <h2 className="mt-1 font-serif-display font-bold text-2xl text-ink">
@@ -103,7 +103,7 @@ export default function ContactPage() {
             </div>
 
             {/* Campus Map Embed */}
-            <div className="bg-white border border-line rounded-md overflow-hidden">
+            <div className="bg-white border border-line rounded-xs overflow-hidden">
               <div className="aspect-[16/11] w-full bg-warm">
                 <iframe
                   src={SITE_INFO.offices.campus.mapEmbedUrl}
@@ -132,7 +132,7 @@ export default function ContactPage() {
 
           {/* Right Form */}
           <Reveal
-            className="lg:col-span-7 bg-white border border-line rounded-md p-6 sm:p-9"
+            className="lg:col-span-7 bg-white border border-line rounded-xs p-6 sm:p-10"
             delay={0.08}
           >
             <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink mb-2">

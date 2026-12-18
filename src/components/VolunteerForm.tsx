@@ -1,10 +1,25 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { useSearchParams } from "next/navigation";
 import { Building2, CheckCircle2, Users } from "lucide-react";
 
 export function VolunteerForm() {
-  const [track, setTrack] = useState<"volunteer" | "csr">("volunteer");
+  const searchParams = useSearchParams();
+  const trackParam = searchParams.get("track");
+  const defaultTrack: "volunteer" | "csr" =
+    trackParam === "csr" ? "csr" : "volunteer";
+  const [trackState, setTrackState] = useState<{
+    query: string | null;
+    value: "volunteer" | "csr";
+  }>({ query: trackParam, value: defaultTrack });
+
+  const track =
+    trackState.query === trackParam ? trackState.value : defaultTrack;
+
+  const setTrack = (value: "volunteer" | "csr") => {
+    setTrackState({ query: trackParam, value });
+  };
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");

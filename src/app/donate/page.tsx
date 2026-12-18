@@ -22,18 +22,18 @@ export default function DonatePage() {
         imageAlt="Students at Pragati Pratishthan Hearing Impaired School"
       />
 
-      <section className="py-14 sm:py-20">
+      <section className="py-14 sm:py-20 bg-[#f4f8fa] border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Campaign Story & Student Photo */}
           <Reveal className="lg:col-span-4 space-y-6">
-            <figure className="bg-white border border-line rounded-md overflow-hidden">
+            <figure className="bg-white border border-line rounded-xs overflow-hidden">
               <div className="relative aspect-[3/4] w-full">
                 <Image
                   src="/images/programs/student-portrait.jpg"
                   alt="Student at Pragati Pratishthan Hearing Impaired School in school uniform"
                   fill
                   sizes="(max-width: 1024px) 100vw, 33vw"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
               <figcaption className="p-6 space-y-2.5 border-t border-line">
@@ -49,7 +49,7 @@ export default function DonatePage() {
               </figcaption>
             </figure>
 
-            <div className="border-l-2 border-espresso pl-4 py-1 text-xs text-muted space-y-1.5 leading-relaxed">
+            <div className="border-t-2 border-espresso pt-4 text-xs text-muted space-y-1.5 leading-relaxed">
               <p className="font-bold text-ink text-sm">
                 Receipt &amp; Bank Transfer Support
               </p>

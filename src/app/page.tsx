@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { HeroSection } from "@/components/HeroSection";
 import { ImpactTimeline } from "@/components/ImpactTimeline";
+import { VolunteerSection } from "@/components/VolunteerSection";
 import { VolunteerBanner } from "@/components/VolunteerBanner";
 import { Reveal } from "@/components/Reveal";
 import {
@@ -185,7 +186,7 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="lg:col-span-6 space-y-4">
-                <p className="text-xs font-semibold uppercase tracking-wider text-clay-dark">
+                <p className="text-xs font-semibold text-[#8f6203]">
                   {leadProgram.category}
                 </p>
                 <h3 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink leading-snug">
@@ -228,7 +229,7 @@ export default function HomePage() {
                       </div>
                     </div>
 
-                    <p className="text-xs font-semibold uppercase tracking-wider text-clay-dark mb-1.5">
+                    <p className="text-xs font-semibold text-[#8f6203] mb-1.5">
                       {program.category}
                     </p>
                     <h3 className="font-serif-display font-bold text-xl text-ink leading-snug group-hover:text-espresso transition-colors">
@@ -359,7 +360,7 @@ export default function HomePage() {
                 CSR &amp; FCRA Partners
               </h2>
               <Link
-                href="/join-us#csr-partnership"
+                href="/join-us?track=csr#csr-partnership"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-espresso hover:text-espresso-dark underline underline-offset-4 decoration-stone hover:decoration-espresso transition-colors"
               >
                 <span>Partner with us for CSR</span>
@@ -477,7 +478,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 10. Grounded CTA Band */}
+      {/* 10. Dedicated Volunteer Section */}
+      <VolunteerSection />
+
+      {/* 11. Grounded CTA Band */}
       <VolunteerBanner />
     </>
   );

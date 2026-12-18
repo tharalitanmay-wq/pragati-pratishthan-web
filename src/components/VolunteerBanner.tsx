@@ -9,19 +9,16 @@ interface VolunteerBannerProps {
 
 export function VolunteerBanner({
   title = "Help Build Self-Reliant Tribal Communities",
-  subtitle = "Whether you support a student's education, partner through CSR, or volunteer your skills in Palghar, your involvement creates lasting change.",
+  subtitle = "Whether you sponsor a student's academic year, partner through CSR, or volunteer on the ground in Palghar, your support strengthens grassroots work.",
 }: VolunteerBannerProps) {
   return (
     <section className="bg-espresso text-white border-t border-espresso-dark">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
-        <Reveal className="max-w-2xl border-l-2 border-peach pl-5">
-          <p className="text-xs font-bold uppercase tracking-widest text-[#7ce5f1] mb-2">
-            Take Action With Us
-          </p>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+        <Reveal className="max-w-2xl">
           <h2 className="font-serif-display font-bold text-2xl sm:text-3xl leading-snug">
             {title}
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-warm leading-relaxed">
+          <p className="mt-2.5 text-sm sm:text-base text-warm/95 leading-relaxed">
             {subtitle}
           </p>
         </Reveal>
@@ -32,13 +29,13 @@ export function VolunteerBanner({
         >
           <Link
             href="/donate"
-            className="inline-flex items-center justify-center bg-warm text-espresso-deep hover:bg-white font-bold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
+            className="inline-flex items-center justify-center bg-white text-espresso-deep hover:bg-warm font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
           >
             Donate Now
           </Link>
           <Link
-            href="/join-us"
-            className="inline-flex items-center gap-2 border border-peach/60 hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
+            href="/join-us#volunteer-registration"
+            className="inline-flex items-center gap-2 border border-white/45 hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
           >
             <span>Become a Volunteer</span>
             <ArrowRight className="w-4 h-4" aria-hidden="true" />

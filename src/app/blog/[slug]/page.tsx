@@ -55,8 +55,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </Link>
 
             <div className="space-y-3">
-              <p className="text-xs font-bold uppercase tracking-wider text-clay-dark">
-                {post.category} &bull; {post.publishedAt} &bull; {post.readTime}
+              <p className="text-xs font-medium text-[#8f6203]">
+                {post.category} &middot; {post.publishedAt} &middot; {post.readTime}
               </p>
 
               <h1 className="font-serif-display font-bold text-3xl sm:text-4xl text-ink leading-tight">
@@ -67,14 +67,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </Reveal>
 
           <Reveal delay={0.08}>
-            <div className="relative aspect-[16/9] w-full rounded-md overflow-hidden border border-line my-8">
+            <div className="relative aspect-[16/9] w-full rounded-xs overflow-hidden border border-line my-8">
               <Image
                 src={post.image}
                 alt={post.imageAlt}
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, 768px"
-                className="object-cover"
+                className="object-cover object-[center_20%]"
               />
             </div>
           </Reveal>
@@ -99,7 +99,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               </div>
               <Link
                 href="/donate"
-                className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-6 py-3 rounded-md shrink-0 transition-colors"
+                className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-6 py-3 rounded shrink-0 transition-colors"
               >
                 Support This Cause
               </Link>

@@ -27,17 +27,17 @@ export default function PillarsOverviewPage() {
       />
 
       {/* Level 1 -> Level 2 & Level 3 Directory */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#d7e5ea]">
+      <section className="py-16 sm:py-20 bg-[#f4f8fa] border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl mb-10">
-              <p className="text-xs font-bold uppercase tracking-widest text-[#8f6203]">
-                Level 1 &middot; Five Focus Areas
+              <p className="text-xs font-semibold text-[#8f6203]">
+                Five Focus Areas
               </p>
-              <h2 className="mt-2 font-serif-display font-bold text-2xl sm:text-3xl text-[#102a43]">
+              <h2 className="mt-1.5 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
                 Explore All Five Pillars
               </h2>
-              <p className="mt-2 text-sm sm:text-base text-[#4a6270]">
+              <p className="mt-2 text-sm sm:text-base text-muted">
                 Select any pillar to open its dedicated section, or click a numbered initiative directly to view its full description and field photographs.
               </p>
             </div>
@@ -46,13 +46,13 @@ export default function PillarsOverviewPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
             {FIVE_PILLARS.map((pillar, idx) => (
               <Reveal key={pillar.id} delay={(idx % 3) * 0.06} className="h-full">
-                <article className="h-full flex flex-col justify-between bg-white border border-[#dce6ec] border-b-4 border-b-[#e0a526] rounded-md overflow-hidden shadow-xs hover:border-[#e0a526] transition-colors">
+                <article className="h-full flex flex-col justify-between bg-white border border-line rounded-xs overflow-hidden hover:border-[#e0a526] transition-colors">
                   <div>
                     <Link
                       href={`/pillars/${pillar.slug}`}
                       className="group block"
                     >
-                      <div className="relative aspect-[16/10] w-full bg-[#f4f8fa] overflow-hidden border-b border-[#e4edf2]">
+                      <div className="relative aspect-[16/10] w-full bg-warm/40 overflow-hidden border-b border-line">
                         <Image
                           src={pillar.coverImage}
                           alt={pillar.coverImageAlt}
@@ -65,14 +65,15 @@ export default function PillarsOverviewPage() {
                       </div>
 
                       <div className="p-5 pb-3 flex items-start gap-3">
-                        <span className="mt-0.5 inline-flex items-center justify-center w-9 h-9 rounded-sm border border-[#f0d89e] bg-[#fdf6e4] text-[#b87e0e] shrink-0">
-                          <PillarIcon name={pillar.icon} className="w-4 h-4" />
-                        </span>
+                        <PillarIcon
+                          name={pillar.icon}
+                          className="w-5 h-5 mt-1 text-[#d99b18] shrink-0"
+                        />
                         <div>
-                          <span className="block text-[11px] font-bold uppercase tracking-wider text-[#8f6203]">
+                          <span className="block text-xs font-semibold text-[#8f6203]">
                             {idx + 1}. {pillar.subtitle}
                           </span>
-                          <h3 className="font-serif-display font-bold text-xl text-[#102a43] group-hover:text-[#0b1f33]">
+                          <h3 className="font-serif-display font-bold text-xl text-ink group-hover:text-espresso transition-colors">
                             {pillar.title}
                           </h3>
                         </div>

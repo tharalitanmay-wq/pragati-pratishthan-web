@@ -17,7 +17,7 @@ export default function TheChallengePage() {
   return (
     <>
       <PageHeader
-        eyebrow="The Problems"
+        eyebrow="The Ground Realities"
         title="The Challenges We Work to Overcome"
         description="Pragati Pratishthan addresses interconnected barriers facing tribal families—from non-monsoon water scarcity and erratic farming to educational access for hearing-impaired children."
         breadcrumbLabel="The Challenge"
@@ -25,39 +25,22 @@ export default function TheChallengePage() {
         imageAlt="Rural water and livelihood realities in Palghar District"
       />
 
-      <div className="divide-y divide-line">
-        {CHALLENGES_LIST.map((item, idx) => {
-          const reversed = idx % 2 === 1;
-          return (
-            <section
-              key={item.id}
-              className={`py-14 sm:py-18 ${
-                idx % 2 === 0 ? "bg-white" : "bg-canvas"
-              }`}
-            >
-              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-                <Reveal
-                  className={`lg:col-span-5 ${reversed ? "lg:order-2" : ""}`}
-                >
-                  <div className="relative aspect-[4/3] w-full rounded-md overflow-hidden border border-line">
-                    <Image
-                      src={item.image}
-                      alt={item.imageAlt}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 42vw"
-                      className="object-cover"
-                    />
-                  </div>
+      <section className="py-14 sm:py-20 bg-[#f4f8fa]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 divide-y divide-line border-t border-b border-line bg-white">
+          {CHALLENGES_LIST.map((item, idx) => {
+            const isVerticalSubject = item.image.includes("water-woman.jpg");
+            return (
+              <article
+                key={item.id}
+                className="p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+              >
+                <Reveal className="lg:col-span-1 self-start">
+                  <span className="font-serif-display font-bold text-2xl sm:text-3xl text-[#8f6203] tabular-nums">
+                    0{idx + 1}
+                  </span>
                 </Reveal>
-                <Reveal
-                  className={`lg:col-span-7 space-y-4 ${
-                    reversed ? "lg:order-1" : ""
-                  }`}
-                  delay={0.08}
-                >
-                  <p className="text-xs font-bold uppercase tracking-widest text-clay-dark tabular-nums">
-                    Challenge 0{idx + 1}
-                  </p>
+
+                <Reveal className="lg:col-span-6 space-y-3.5" delay={0.05}>
                   <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink">
                     {item.title}
                   </h2>
@@ -67,18 +50,34 @@ export default function TheChallengePage() {
                   <div className="pt-1">
                     <Link
                       href="/our-approach"
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-espresso hover:text-espresso-dark transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-espresso hover:text-espresso-dark underline underline-offset-4 decoration-stone hover:decoration-espresso transition-colors"
                     >
-                      <span>See How We Address This</span>
+                      <span>See how we address this</span>
                       <ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </Link>
                   </div>
                 </Reveal>
-              </div>
-            </section>
-          );
-        })}
-      </div>
+
+                <Reveal className="lg:col-span-5" delay={0.08}>
+                  <div className="relative aspect-[4/3] w-full rounded-xs overflow-hidden border border-line bg-warm/45">
+                    <Image
+                      src={item.image}
+                      alt={item.imageAlt}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 40vw"
+                      className={
+                        isVerticalSubject
+                          ? "object-contain p-1.5"
+                          : "object-cover object-[center_20%]"
+                      }
+                    />
+                  </div>
+                </Reveal>
+              </article>
+            );
+          })}
+        </div>
+      </section>
 
       <VolunteerBanner />
     </>

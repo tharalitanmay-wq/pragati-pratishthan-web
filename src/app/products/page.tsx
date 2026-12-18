@@ -78,17 +78,17 @@ export default function OurProductsPage() {
       />
 
       {/* Product Collections */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#d7e5ea]">
+      <section className="py-16 sm:py-20 bg-[#f4f8fa] border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl mb-12">
-              <p className="text-xs font-bold uppercase tracking-widest text-[#8f6203]">
+              <p className="text-xs font-semibold text-[#8f6203]">
                 Crafted in Jawhar &amp; Palghar
               </p>
-              <h2 className="mt-2 font-serif-display font-bold text-3xl text-[#102a43]">
+              <h2 className="mt-1.5 font-serif-display font-bold text-3xl text-ink">
                 Community-Made Products &amp; Gifting
               </h2>
-              <p className="mt-3 text-base text-[#334e68] leading-relaxed">
+              <p className="mt-3 text-base text-muted leading-relaxed">
                 From nutritious Raagi millet foods to tailored cloth items and
                 Warli-inspired gifting, each initiative converts local resources
                 and training into sustainable rural livelihoods.
@@ -99,9 +99,9 @@ export default function OurProductsPage() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10">
             {PRODUCT_COLLECTIONS.map((product, idx) => (
               <Reveal key={product.id} delay={idx * 0.08} className="h-full">
-                <article className="h-full flex flex-col justify-between bg-white border border-[#dce6ec] border-b-4 border-b-[#e0a526] rounded-md overflow-hidden shadow-xs">
+                <article className="h-full flex flex-col justify-between bg-white border border-line rounded-xs overflow-hidden">
                   <div>
-                    <div className="relative aspect-[4/3] w-full bg-[#f5f8fa] border-b border-[#e4edf2] overflow-hidden">
+                    <div className="relative aspect-[4/3] w-full bg-warm/40 border-b border-line overflow-hidden">
                       <Image
                         src={product.image}
                         alt={product.imageAlt}
@@ -112,10 +112,10 @@ export default function OurProductsPage() {
                     </div>
 
                     <div className="p-6">
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#8f6203]">
+                      <p className="text-xs font-semibold text-[#8f6203]">
                         {product.category}
                       </p>
-                      <h3 className="mt-1.5 font-serif-display font-bold text-2xl text-[#102a43]">
+                      <h3 className="mt-1.5 font-serif-display font-bold text-2xl text-ink">
                         {product.title}
                       </h3>
                       <p className="mt-3 text-sm sm:text-base text-[#334e68] leading-relaxed">
@@ -154,10 +154,10 @@ export default function OurProductsPage() {
           {/* Handmade Bakery & Food Showcase Gallery */}
           <Reveal className="mt-16 pt-12 border-t border-[#e4edf2]">
             <div className="max-w-2xl mb-7">
-              <p className="text-xs font-bold uppercase tracking-widest text-[#8f6203]">
+              <p className="text-xs font-semibold text-[#8f6203]">
                 Fresh from Our Jawhar Kitchen
               </p>
-              <h2 className="mt-1.5 font-serif-display font-bold text-2xl sm:text-3xl text-[#102a43]">
+              <h2 className="mt-1.5 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
                 Millet Bakery &amp; Nutrition Showcase
               </h2>
               <p className="mt-2 text-sm text-[#4a6270]">
@@ -169,12 +169,12 @@ export default function OurProductsPage() {
 
           {/* Direct Order & CSR Gifting Enquiry Box */}
           <Reveal className="mt-14">
-            <div className="bg-[#fafcfd] border border-[#dce6ec] rounded-md p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div className="bg-white border border-line rounded-xs p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
               <div className="max-w-2xl">
-                <p className="text-xs font-bold uppercase tracking-widest text-[#8f6203]">
+                <p className="text-xs font-semibold text-[#8f6203]">
                   Individual &amp; Corporate Orders
                 </p>
-                <h2 className="mt-1.5 font-serif-display font-bold text-2xl sm:text-3xl text-[#102a43]">
+                <h2 className="mt-1.5 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
                   Interested in Ordering or CSR Festive Gifting?
                 </h2>
                 <p className="mt-2.5 text-sm sm:text-base text-[#334e68] leading-relaxed">

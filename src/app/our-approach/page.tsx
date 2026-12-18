@@ -16,7 +16,7 @@ export default function OurApproachPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Our Solution"
+        eyebrow="Our Methodology"
         title="Leveraging Local Resources for Lasting Livelihoods"
         description="By identifying local strengths and community priorities, we co-create practical interventions that restore water security, raise farm incomes, and build local skills."
         breadcrumbLabel="Our Approach"
@@ -25,20 +25,20 @@ export default function OurApproachPage() {
       />
 
       {/* 3-Step Methodology Framework */}
-      <section className="py-14 sm:py-16 bg-white border-b border-line">
+      <section className="py-14 sm:py-18 bg-[#f4f8fa] border-b border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl mb-10">
-              <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
+              <p className="text-xs font-semibold text-[#8f6203] mb-1.5">
                 How Change Happens
               </p>
-              <h2 className="mt-2 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
+              <h2 className="font-serif-display font-bold text-2xl sm:text-3xl text-ink">
                 Our Community-First Model
               </h2>
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-line">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-line bg-white border border-line rounded-xs p-6 sm:p-9">
             {[
               {
                 step: "01",
@@ -63,7 +63,7 @@ export default function OurApproachPage() {
                   i > 0 ? "md:pl-8" : ""
                 }`}
               >
-                <span className="font-serif-display font-bold text-2xl text-espresso tabular-nums">
+                <span className="font-serif-display font-bold text-2xl text-[#8f6203] tabular-nums">
                   {card.step}
                 </span>
                 <h3 className="mt-2 font-serif-display font-bold text-xl text-ink">
@@ -79,18 +79,18 @@ export default function OurApproachPage() {
       </section>
 
       {/* Detailed Approach Programs */}
-      <section className="py-16 sm:py-20 bg-canvas">
+      <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-14">
           {APPROACH_SECTIONS.map((section, idx) => (
             <Reveal key={section.title} delay={(idx % 2) * 0.08}>
               <article className="flex flex-col">
-                <div className="relative aspect-[16/10] w-full rounded-md overflow-hidden border border-line mb-5">
+                <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-line mb-5 bg-warm/40">
                   <Image
                     src={section.image}
                     alt={section.imageAlt}
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover"
+                    className="object-cover object-[center_20%]"
                   />
                 </div>
                 <h2 className="font-serif-display font-bold text-2xl text-ink">
@@ -106,7 +106,7 @@ export default function OurApproachPage() {
                       key={tag}
                       className="inline-flex items-center gap-1.5 text-xs font-semibold text-espresso"
                     >
-                      <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                      <Check className="w-3.5 h-3.5 text-[#d99b18]" aria-hidden="true" />
                       <span>{tag}</span>
                     </li>
                   ))}
