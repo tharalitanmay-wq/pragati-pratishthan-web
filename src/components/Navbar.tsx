@@ -295,7 +295,7 @@ export function Navbar() {
             <div className="flex items-center gap-2 shrink-0">
               <Link
                 href="/donate"
-                className="inline-flex items-center justify-center min-h-10 sm:min-h-10 bg-espresso hover:bg-espresso-dark text-white font-semibold text-xs sm:text-sm px-3.5 sm:px-5 py-2 sm:py-2.5 rounded transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-espresso"
+                className="inline-flex items-center justify-center h-8 sm:h-auto sm:min-h-10 bg-espresso hover:bg-espresso-dark text-white font-semibold text-xs sm:text-sm px-3 sm:px-5 sm:py-2.5 rounded transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-espresso"
               >
                 Donate
               </Link>

@@ -19,8 +19,8 @@ export default function ContactPage() {
         title="Contact Pragati Pratishthan"
         description="Have questions about donations, receipts, school visits, volunteering, or CSR collaborations? Reach out to our offices in Jawhar and Thane."
         breadcrumbLabel="Contact"
-        image="/images/programs/school-campus.jpg"
-        imageAlt="Pragati Pratishthan campus in Jawhar"
+        image="/images/programs/farmers-meet.jpg"
+        imageAlt="Community members and Pragati Pratishthan coordinators meeting in Jawhar"
       />
 
       <section className="py-16 sm:py-20 bg-[#f4f8fa] border-b border-line">
