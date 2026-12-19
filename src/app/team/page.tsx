@@ -32,7 +32,7 @@ function TeamMemberCard({
               alt={`${member.name} — ${member.role}`}
               fill
               sizes="(max-width: 640px) 46vw, (max-width: 1024px) 30vw, 23vw"
-              className="object-contain object-center p-1"
+              className="object-contain object-center p-2"
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center bg-warm/55">
