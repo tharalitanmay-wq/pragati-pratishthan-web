@@ -21,8 +21,8 @@ export default function BlogIndexPage() {
         title="Stories from the Grassroots"
         description="Read how community-led initiatives in inclusive education, water security, and skill development are transforming lives across Palghar."
         breadcrumbLabel="Stories & Blog"
-        image="/images/programs/edu-activities.jpg"
-        imageAlt="Students and community activities at Pragati Pratishthan"
+        image="/images/education/morning-assembly.jpg"
+        imageAlt="Students gathered at morning assembly on the Pragati Pratishthan campus"
       />
 
       <section className="py-16 sm:py-20 bg-[#f4f8fa] border-b border-line">

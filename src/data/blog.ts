@@ -19,8 +19,8 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Inclusive Education",
     publishedAt: "January 22, 2024",
     readTime: "3 min read",
-    image: "/images/programs/edu-activities.jpg",
-    imageAlt: "Students participating in learning activities at the Hearing Impaired School",
+    image: "/images/programs/speech-therapy.jpg",
+    imageAlt: "Hearing-impaired student practicing speech and auditory skills with an educator at Pragati Pratishthan",
     excerpt:
       "Since 1985, our residential school and rehabilitation centre in Jawhar have empowered over 400 hearing-impaired tribal students through sign language, speech therapy, and life skills.",
     paragraphs: [
