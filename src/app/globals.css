@@ -35,16 +35,18 @@
   --font-devanagari: var(--font-devanagari), sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
+html,
 body {
   background-color: var(--surface-canvas);
   color: var(--ink-primary);
   font-family: var(--font-sans);
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 .font-serif-display {

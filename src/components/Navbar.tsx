@@ -149,7 +149,7 @@ export function Navbar() {
       {/* Top Contact Bar */}
       <div className="bg-espresso-dark text-warm text-xs border-b border-espresso-deep/25">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-5 truncate">
+          <div className="flex items-center gap-4 truncate min-w-0">
             <a
               href={`mailto:${SITE_INFO.email}`}
               className="inline-flex items-center gap-1.5 hover:text-white transition-colors truncate"
@@ -172,10 +172,17 @@ export function Navbar() {
             </a>
           </div>
           <div className="flex items-center gap-4 shrink-0">
+            <a
+              href={SITE_INFO.phoneHref}
+              className="sm:hidden inline-flex items-center gap-1 text-warm/90 hover:text-white font-medium"
+            >
+              <Phone className="w-3 h-3 shrink-0 text-peach" aria-hidden="true" />
+              <span>{SITE_INFO.phoneDisplay}</span>
+            </a>
             <span className="hidden md:inline text-warm/80">
               Jawhar &amp; Mokhada, Palghar District
             </span>
-            <div className="flex items-center gap-3 text-warm/85">
+            <div className="hidden sm:flex items-center gap-3 text-warm/85">
               {SITE_INFO.socials.map((s) => (
                 <a
                   key={s.name}
@@ -201,13 +208,13 @@ export function Navbar() {
         }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="h-[74px] sm:h-[78px] flex items-center justify-between gap-4">
+          <div className="h-[68px] sm:h-[78px] flex items-center justify-between gap-2.5 sm:gap-4">
             {/* Brand Logo */}
             <Link
               href="/"
-              className="flex items-center gap-3 group shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-espresso rounded-sm"
+              className="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-espresso rounded-sm"
             >
-              <div className="w-11 h-12 sm:w-12 sm:h-13 relative bg-white border border-line p-1 shrink-0 flex items-center justify-center rounded-sm">
+              <div className="w-10 h-11 sm:w-12 sm:h-13 relative bg-white border border-line p-1 shrink-0 flex items-center justify-center rounded-sm">
                 <Image
                   src="/images/brand/logo.png"
                   alt="Pragati Pratishthan Emblem"
@@ -217,11 +224,11 @@ export function Navbar() {
                   priority
                 />
               </div>
-              <div className="leading-tight">
-                <span className="block font-serif-display font-bold text-base sm:text-lg text-ink group-hover:text-espresso transition-colors">
+              <div className="leading-tight min-w-0">
+                <span className="block font-serif-display font-bold text-sm sm:text-lg text-ink group-hover:text-espresso transition-colors truncate">
                   {SITE_INFO.name}
                 </span>
-                <span className="block text-[11px] sm:text-xs font-medium text-muted tracking-wide">
+                <span className="block text-[10px] sm:text-xs font-medium text-muted tracking-wide truncate">
                   {SITE_INFO.tagline}
                 </span>
               </div>
@@ -285,10 +292,10 @@ export function Navbar() {
             </nav>
 
             {/* Desktop Donate CTA & Mobile Toggle */}
-            <div className="flex items-center gap-2.5">
+            <div className="flex items-center gap-2 shrink-0">
               <Link
                 href="/donate"
-                className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-espresso"
+                className="inline-flex items-center justify-center min-h-10 sm:min-h-10 bg-espresso hover:bg-espresso-dark text-white font-semibold text-xs sm:text-sm px-3.5 sm:px-5 py-2 sm:py-2.5 rounded transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-espresso"
               >
                 Donate
               </Link>
@@ -302,7 +309,7 @@ export function Navbar() {
                 aria-label={
                   mobileOpen ? "Close navigation menu" : "Open navigation menu"
                 }
-                className="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-line bg-white text-ink hover:bg-warm transition-colors"
+                className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-line bg-white text-ink hover:bg-warm transition-colors"
               >
                 {mobileOpen ? (
                   <X className="w-5 h-5" aria-hidden="true" />
@@ -610,21 +617,50 @@ export function Navbar() {
               </Link>
             ))}
 
-            <div className="pt-4 mt-2 flex flex-col gap-2 text-xs text-muted px-2">
+            <div className="pt-4 mt-2 flex flex-col gap-3 text-xs text-muted px-2">
+              <div className="flex flex-col sm:flex-row gap-2">
+                <Link
+                  href="/donate"
+                  onClick={closeMenus}
+                  className="inline-flex items-center justify-center min-h-11 bg-espresso text-white font-semibold text-sm px-5 py-2.5 rounded"
+                >
+                  Donate Now
+                </Link>
+                <Link
+                  href="/join-us#volunteer-registration"
+                  onClick={closeMenus}
+                  className="inline-flex items-center justify-center min-h-11 border border-line text-ink font-semibold text-sm px-5 py-2.5 rounded hover:bg-warm"
+                >
+                  Become a Volunteer
+                </Link>
+              </div>
               <a
                 href={SITE_INFO.phoneHref}
-                className="inline-flex items-center gap-2 font-medium text-ink"
+                className="inline-flex items-center gap-2 font-medium text-ink py-1"
               >
                 <Phone className="w-3.5 h-3.5 text-espresso" />
                 {SITE_INFO.phoneDisplay}
               </a>
               <a
                 href={`mailto:${SITE_INFO.email}`}
-                className="inline-flex items-center gap-2 font-medium text-ink"
+                className="inline-flex items-center gap-2 font-medium text-ink py-1"
               >
                 <Mail className="w-3.5 h-3.5 text-espresso" />
                 {SITE_INFO.email}
               </a>
+              <div className="flex flex-wrap gap-4 pt-1">
+                {SITE_INFO.socials.map((s) => (
+                  <a
+                    key={s.name}
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-semibold text-espresso hover:underline py-1"
+                  >
+                    {s.name}
+                  </a>
+                ))}
+              </div>
             </div>
           </nav>
         </div>

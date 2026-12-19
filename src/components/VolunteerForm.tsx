@@ -147,7 +147,7 @@ export function VolunteerForm() {
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Full name"
-              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+              className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -165,7 +165,7 @@ export function VolunteerForm() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+              className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -183,7 +183,7 @@ export function VolunteerForm() {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="+91 98XXXXXXXX"
-              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+              className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -201,7 +201,7 @@ export function VolunteerForm() {
                 required
                 value={dateOfBirth}
                 onChange={(e) => setDateOfBirth(e.target.value)}
-                className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+                className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
               />
             </div>
           ) : (
@@ -220,7 +220,7 @@ export function VolunteerForm() {
                 value={organization}
                 onChange={(e) => setOrganization(e.target.value)}
                 placeholder="Company or Institution name"
-                className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+                className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
               />
             </div>
           )}
@@ -241,7 +241,7 @@ export function VolunteerForm() {
               value={address}
               onChange={(e) => setAddress(e.target.value)}
               placeholder="City, State"
-              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+              className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
           <div>
@@ -263,7 +263,7 @@ export function VolunteerForm() {
                   ? "Student, Educator, Engineer, etc."
                   : "Education, Water, Solar, Skill Training"
               }
-              className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+              className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
             />
           </div>
         </div>
@@ -285,14 +285,14 @@ export function VolunteerForm() {
                 ? "Share how you'd like to contribute (teaching, workshops, field support, etc.)"
                 : "Share your CSR/partnership goals and timeline"
             }
-            className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+            className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
           />
         </div>
 
         <button
           type="submit"
           disabled={submitting}
-          className="inline-flex items-center bg-espresso hover:bg-espresso-dark disabled:opacity-60 text-white font-semibold text-sm sm:text-base px-7 py-3 rounded-md transition-colors cursor-pointer"
+          className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 bg-espresso hover:bg-espresso-dark disabled:opacity-60 text-white font-semibold text-sm sm:text-base px-7 py-3 rounded transition-colors cursor-pointer"
         >
           {submitting
             ? "Submitting..."

@@ -113,7 +113,7 @@ export default function ContactPage() {
                   className="w-full h-full border-0"
                 />
               </div>
-              <div className="px-4 py-3 border-t border-line flex items-center justify-between gap-2 text-xs">
+              <div className="px-4 py-3 border-t border-line flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
                 <span className="text-muted font-medium">
                   {SITE_INFO.offices.campus.address}
                 </span>

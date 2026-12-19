@@ -24,18 +24,18 @@ export function VolunteerBanner({
         </Reveal>
 
         <Reveal
-          className="flex flex-wrap items-center gap-3.5 shrink-0"
+          className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5 w-full lg:w-auto shrink-0"
           delay={0.08}
         >
           <Link
             href="/donate"
-            className="inline-flex items-center justify-center bg-white text-espresso-deep hover:bg-warm font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 bg-white text-espresso-deep hover:bg-warm font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
           >
             Donate Now
           </Link>
           <Link
             href="/join-us#volunteer-registration"
-            className="inline-flex items-center gap-2 border border-white/45 hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 gap-2 border border-white/45 hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
           >
             <span>Become a Volunteer</span>
             <ArrowRight className="w-4 h-4" aria-hidden="true" />

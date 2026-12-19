@@ -16,10 +16,10 @@ export function ImpactTimeline() {
 
   return (
     <div>
-      {/* Understated Underline Tabs */}
-      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-line pb-3 mb-2">
+      {/* Understated Filter Tabs */}
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-line pb-3 mb-2">
         <div
-          className="flex flex-wrap items-center gap-6"
+          className="flex flex-wrap items-center gap-x-5 gap-y-2"
           role="group"
           aria-label="Filter milestones"
         >
@@ -34,7 +34,7 @@ export function ImpactTimeline() {
               key={tab.id}
               type="button"
               onClick={() => setFilter(tab.id)}
-              className={`pb-3 -mb-[13px] text-xs sm:text-sm font-semibold border-b-2 transition-colors cursor-pointer ${
+              className={`py-1.5 text-xs sm:text-sm font-semibold border-b-2 transition-colors cursor-pointer ${
                 filter === tab.id
                   ? "border-espresso text-espresso"
                   : "border-transparent text-muted hover:text-ink"

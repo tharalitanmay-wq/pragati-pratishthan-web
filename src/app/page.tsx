@@ -26,21 +26,21 @@ export default function HomePage() {
       {/* 2. Continuous Horizontal Impact Marquee */}
       <section
         aria-label="Key impact highlights"
-        className="bg-warm border-b border-line overflow-hidden py-8 sm:py-9"
+        className="bg-warm border-b border-line overflow-x-clip overflow-hidden py-7 sm:py-9 max-w-full"
       >
         <div className="animate-stats-marquee">
           <div className="flex shrink-0 motion-reduce:grid motion-reduce:w-full motion-reduce:max-w-7xl motion-reduce:mx-auto motion-reduce:px-4 motion-reduce:sm:px-6 motion-reduce:lg:px-8 motion-reduce:grid-cols-1 motion-reduce:sm:grid-cols-2 motion-reduce:lg:grid-cols-4 motion-reduce:gap-8">
             {marqueeStats.map((stat, idx) => (
               <div
                 key={`track-a-${idx}-${stat.label}`}
-                className={`w-[270px] sm:w-[310px] lg:w-[340px] shrink-0 px-7 sm:px-9 border-r border-stone/45 motion-reduce:w-auto motion-reduce:px-0 motion-reduce:border-r-0 ${
+                className={`w-[235px] sm:w-[310px] lg:w-[340px] shrink-0 px-5 sm:px-9 border-r border-stone/45 motion-reduce:w-auto motion-reduce:px-0 motion-reduce:border-r-0 ${
                   idx >= HEADLINE_STATS.length ? "motion-reduce:hidden" : ""
                 }`}
               >
-                <p className="font-serif-display font-bold text-3xl sm:text-4xl text-espresso tabular-nums whitespace-nowrap">
+                <p className="font-serif-display font-bold text-2xl sm:text-4xl text-espresso tabular-nums whitespace-nowrap">
                   {stat.value}
                 </p>
-                <p className="mt-1.5 font-semibold text-sm sm:text-base text-ink">
+                <p className="mt-1 font-semibold text-sm sm:text-base text-ink">
                   {stat.label}
                 </p>
                 <p className="mt-1 text-xs sm:text-sm text-muted leading-snug">
@@ -57,12 +57,12 @@ export default function HomePage() {
             {marqueeStats.map((stat, idx) => (
               <div
                 key={`track-b-${idx}-${stat.label}`}
-                className="w-[270px] sm:w-[310px] lg:w-[340px] shrink-0 px-7 sm:px-9 border-r border-stone/45"
+                className="w-[235px] sm:w-[310px] lg:w-[340px] shrink-0 px-5 sm:px-9 border-r border-stone/45"
               >
-                <p className="font-serif-display font-bold text-3xl sm:text-4xl text-espresso tabular-nums whitespace-nowrap">
+                <p className="font-serif-display font-bold text-2xl sm:text-4xl text-espresso tabular-nums whitespace-nowrap">
                   {stat.value}
                 </p>
-                <p className="mt-1.5 font-semibold text-sm sm:text-base text-ink">
+                <p className="mt-1 font-semibold text-sm sm:text-base text-ink">
                   {stat.label}
                 </p>
                 <p className="mt-1 text-xs sm:text-sm text-muted leading-snug">
@@ -75,7 +75,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. Hearing Impaired School Appeal */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-12 sm:py-20 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
             <Reveal className="lg:col-span-6">
@@ -126,10 +126,10 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="flex flex-wrap items-center gap-6 pt-3">
+              <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-4 sm:gap-6 pt-3">
                 <Link
                   href="/donate"
-                  className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded-md transition-colors"
+                  className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
                 >
                   Donate to Support Students
                 </Link>
@@ -294,7 +294,7 @@ export default function HomePage() {
                 <div className="pt-2">
                   <Link
                     href="/our-story"
-                    className="inline-flex items-center gap-2 bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-6 py-3 rounded-md transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 gap-2 bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-6 py-3 rounded transition-colors"
                   >
                     <span>Read Our Full Story</span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />

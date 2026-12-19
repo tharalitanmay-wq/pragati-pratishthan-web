@@ -26,38 +26,38 @@ export function VolunteerSection() {
     <section
       id="volunteer"
       aria-labelledby="volunteer-section-heading"
-      className="py-16 sm:py-24 bg-[#f4f8fa] border-t border-line"
+      className="py-14 sm:py-20 lg:py-24 bg-[#f4f8fa] border-t border-line"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
           {/* Left: Genuine Groundwork Photography Pair */}
-          <Reveal className="lg:col-span-6 space-y-4">
-            <div className="grid grid-cols-12 gap-3 sm:gap-4 items-end">
-              <div className="col-span-8">
+          <Reveal className="lg:col-span-6 space-y-3 sm:space-y-4">
+            <div className="grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-4 items-end">
+              <div className="sm:col-span-8">
                 <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xs border border-line bg-white">
                   <Image
                     src="/images/education/campus-tree-planting-group.jpg"
                     alt="Volunteers and educators guiding residential school students planting saplings on the Jawhar campus"
                     fill
-                    sizes="(max-width: 1024px) 66vw, 34vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 66vw, 34vw"
                     className="object-cover object-[center_20%]"
                   />
                 </div>
               </div>
-              <div className="col-span-4">
-                <div className="relative aspect-[3/4] w-full overflow-hidden rounded-xs border border-line bg-white">
+              <div className="sm:col-span-4">
+                <div className="relative aspect-[4/3] sm:aspect-[3/4] w-full overflow-hidden rounded-xs border border-line bg-white">
                   <Image
                     src="/images/skills/tailoring-pattern-guidance.jpg"
                     alt="Trainer and woman trainee working together on pattern measurements in Jawhar"
                     fill
-                    sizes="(max-width: 1024px) 33vw, 17vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 33vw, 17vw"
                     className="object-cover object-top"
                   />
                 </div>
               </div>
             </div>
 
-            <div className="relative aspect-[21/9] w-full overflow-hidden rounded-xs border border-line bg-white">
+            <div className="relative aspect-[16/9] sm:aspect-[21/9] w-full overflow-hidden rounded-xs border border-line bg-white">
               <Image
                 src="/images/programs/farmers-meet.jpg"
                 alt="Farmers and field staff interacting during Pragati Shetkari Shibir training workshop"
@@ -113,10 +113,10 @@ export function VolunteerSection() {
               ))}
             </div>
 
-            <div className="pt-2 flex flex-wrap items-center gap-6">
+            <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-4 sm:gap-6">
               <Link
                 href="/join-us#volunteer-registration"
-                className="inline-flex items-center gap-2 bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 gap-2 bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm sm:text-base px-6 py-3 rounded transition-colors"
               >
                 <span>Become a Volunteer</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />

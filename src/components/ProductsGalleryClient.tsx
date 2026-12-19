@@ -124,15 +124,15 @@ export function ProductsGalleryClient() {
           aria-modal="true"
           aria-label={`Product preview: ${PRODUCT_SHOWCASE_PHOTOS[lightboxIndex].caption}`}
           onClick={() => setLightboxIndex(null)}
-          className="fixed inset-0 z-50 bg-[#0b1f33]/90 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6"
+          className="fixed inset-0 z-50 bg-[#0b1f33]/90 backdrop-blur-xs flex items-center justify-center p-2 sm:p-6"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-4xl bg-white rounded-md overflow-hidden shadow-2xl border border-[#dce6ec]"
+            className="relative w-full max-w-4xl bg-white rounded-xs overflow-hidden shadow-2xl border border-[#dce6ec]"
           >
-            <div className="px-4 sm:px-6 py-3.5 border-b border-[#e4edf2] flex items-center justify-between gap-4 bg-white">
+            <div className="px-4 sm:px-6 py-3 border-b border-[#e4edf2] flex items-center justify-between gap-3 bg-white">
               <div className="min-w-0">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-[#8f6203]">
+                <p className="text-[11px] font-semibold text-[#8f6203]">
                   Our Products &middot; Jawhar Food Enterprise
                 </p>
                 <p className="text-sm sm:text-base font-bold text-[#102a43] truncate">
@@ -143,13 +143,13 @@ export function ProductsGalleryClient() {
                 type="button"
                 onClick={() => setLightboxIndex(null)}
                 aria-label="Close product preview"
-                className="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-[#d7e5ea] text-[#102a43] hover:bg-[#f4f8fa] transition-colors shrink-0"
+                className="inline-flex items-center justify-center w-11 h-11 rounded-xs border border-[#d7e5ea] text-[#102a43] hover:bg-[#f4f8fa] transition-colors shrink-0"
               >
                 <X className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>
 
-            <div className="relative h-[56vh] sm:h-[65vh] w-full bg-[#0f253a]">
+            <div className="relative h-[52vh] sm:h-[65vh] w-full bg-[#0f253a]">
               <Image
                 src={PRODUCT_SHOWCASE_PHOTOS[lightboxIndex].src}
                 alt={PRODUCT_SHOWCASE_PHOTOS[lightboxIndex].alt}
@@ -175,7 +175,7 @@ export function ProductsGalleryClient() {
                           PRODUCT_SHOWCASE_PHOTOS.length
                     )
                   }
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm border border-[#d7e5ea] hover:border-[#e0a526] text-xs font-semibold text-[#102a43] transition-colors"
+                  className="inline-flex items-center gap-1.5 min-h-10 px-3.5 py-2 rounded-xs border border-[#d7e5ea] hover:border-[#e0a526] text-xs font-semibold text-[#102a43] transition-colors"
                 >
                   <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Previous</span>
@@ -189,7 +189,7 @@ export function ProductsGalleryClient() {
                         : (prev + 1) % PRODUCT_SHOWCASE_PHOTOS.length
                     )
                   }
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm border border-[#d7e5ea] hover:border-[#e0a526] text-xs font-semibold text-[#102a43] transition-colors"
+                  className="inline-flex items-center gap-1.5 min-h-10 px-3.5 py-2 rounded-xs border border-[#d7e5ea] hover:border-[#e0a526] text-xs font-semibold text-[#102a43] transition-colors"
                 >
                   <span>Next</span>
                   <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />

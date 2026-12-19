@@ -58,22 +58,22 @@ export default function OurStoryPage() {
             </p>
           </Reveal>
 
-          <Reveal className="lg:col-span-6 grid grid-cols-2 gap-4" delay={0.08}>
-            <div className="relative h-64 sm:h-80 rounded-xs overflow-hidden border border-line">
+          <Reveal className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4" delay={0.08}>
+            <div className="relative h-56 sm:h-76 rounded-xs overflow-hidden border border-line">
               <Image
                 src="/images/programs/children-2.jpg"
                 alt="Students learning and engaging at Pragati Pratishthan"
                 fill
-                sizes="(max-width: 1024px) 50vw, 25vw"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 className="object-cover"
               />
             </div>
-            <div className="relative h-64 sm:h-80 rounded-xs overflow-hidden border border-line mt-6">
+            <div className="relative h-56 sm:h-76 rounded-xs overflow-hidden border border-line sm:mt-6">
               <Image
                 src="/images/programs/tailoring.jpg"
                 alt="Women's vocational tailoring training in Jawhar"
                 fill
-                sizes="(max-width: 1024px) 50vw, 25vw"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 className="object-cover"
               />
             </div>

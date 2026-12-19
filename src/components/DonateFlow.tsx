@@ -92,9 +92,9 @@ export function DonateFlow() {
   return (
     <div className="space-y-10">
       {/* Sponsorship Opportunities Schedule */}
-      <div className="bg-white border border-line rounded-md p-6 sm:p-8">
+      <div className="bg-white border border-line rounded-xs p-5 sm:p-8">
         <div className="mb-6">
-          <p className="text-xs font-bold uppercase tracking-widest text-clay-dark">
+          <p className="text-xs font-semibold text-[#8f6203]">
             Support Opportunities
           </p>
           <h2 className="mt-1 font-serif-display font-bold text-2xl sm:text-3xl text-ink">
@@ -163,12 +163,12 @@ export function DonateFlow() {
       </div>
 
       {/* 2-Step Donor Form + UPI Payment */}
-      <div className="bg-white border border-line rounded-md p-6 sm:p-8">
+      <div className="bg-white border border-line rounded-xs p-5 sm:p-8">
         {/* Stepper Header */}
-        <div className="flex items-center gap-4 pb-5 mb-6 border-b border-line">
+        <div className="flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4 pb-5 mb-6 border-b border-line">
           <div className="flex items-center gap-2">
             <span
-              className={`w-6 h-6 rounded-sm text-xs font-bold flex items-center justify-center ${
+              className={`w-6 h-6 rounded-sm text-xs font-bold flex items-center justify-center shrink-0 ${
                 step === 1
                   ? "bg-espresso text-white"
                   : "bg-warm text-espresso border border-line"
@@ -184,10 +184,10 @@ export function DonateFlow() {
               Donor Details
             </span>
           </div>
-          <div className="h-px flex-1 bg-line" />
+          <div className="hidden sm:block h-px flex-1 bg-line" />
           <div className="flex items-center gap-2">
             <span
-              className={`w-6 h-6 rounded-sm text-xs font-bold flex items-center justify-center ${
+              className={`w-6 h-6 rounded-sm text-xs font-bold flex items-center justify-center shrink-0 ${
                 step === 2
                   ? "bg-espresso text-white"
                   : "bg-warm text-muted border border-line"
@@ -236,7 +236,7 @@ export function DonateFlow() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Enter your full name"
-                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+                  className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -254,7 +254,7 @@ export function DonateFlow() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="you@example.com"
-                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+                  className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -272,7 +272,7 @@ export function DonateFlow() {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+91 98XXXXXXXX"
-                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+                  className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -293,7 +293,7 @@ export function DonateFlow() {
                   value={amount}
                   onChange={(e) => setAmount(e.target.value)}
                   placeholder="10000"
-                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink tabular-nums focus:border-espresso focus:bg-white focus:outline-none"
+                  className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink tabular-nums focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
             </div>
@@ -313,7 +313,7 @@ export function DonateFlow() {
                   value={address}
                   onChange={(e) => setAddress(e.target.value)}
                   placeholder="City, State, PIN Code"
-                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
+                  className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
               <div>
@@ -330,7 +330,7 @@ export function DonateFlow() {
                   onChange={(e) => setPan(e.target.value.toUpperCase())}
                   placeholder="ABCDE1234F"
                   maxLength={10}
-                  className="w-full rounded-md border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink uppercase focus:border-espresso focus:bg-white focus:outline-none"
+                  className="w-full rounded border border-line bg-canvas px-3.5 py-2.5 min-h-11 text-base sm:text-sm text-ink uppercase focus:border-espresso focus:bg-white focus:outline-none"
                 />
               </div>
             </div>
@@ -350,7 +350,7 @@ export function DonateFlow() {
               <button
                 type="submit"
                 disabled={submitting}
-                className="inline-flex items-center justify-center bg-espresso hover:bg-espresso-dark disabled:opacity-60 text-white font-semibold text-sm sm:text-base px-7 py-3 rounded-md transition-colors cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 bg-espresso hover:bg-espresso-dark disabled:opacity-60 text-white font-semibold text-sm sm:text-base px-7 py-3 rounded transition-colors cursor-pointer"
               >
                 {submitting ? "Proceeding..." : "Proceed to Payment"}
               </button>
@@ -421,7 +421,7 @@ export function DonateFlow() {
                   <button
                     type="button"
                     onClick={handleCopyUpi}
-                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-white border border-line text-xs font-bold text-ink hover:bg-espresso hover:text-white hover:border-espresso transition-colors cursor-pointer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center min-h-10 gap-1.5 px-4 py-2 rounded bg-white border border-line text-xs font-bold text-ink hover:bg-espresso hover:text-white hover:border-espresso transition-colors cursor-pointer"
                   >
                     {copiedUpi ? (
                       <>
@@ -437,16 +437,16 @@ export function DonateFlow() {
                   </button>
                 </div>
 
-                <div className="flex flex-wrap gap-3">
+                <div className="flex flex-col sm:flex-row flex-wrap gap-3">
                   <a
                     href={upiDeepLink}
-                    className="inline-flex items-center bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 bg-espresso hover:bg-espresso-dark text-white font-semibold text-sm px-5 py-2.5 rounded transition-colors"
                   >
                     Open UPI App on Mobile
                   </a>
                   <a
                     href={SITE_INFO.phoneHref}
-                    className="inline-flex items-center gap-2 border border-line bg-canvas hover:bg-warm text-espresso font-semibold text-sm px-5 py-2.5 rounded-md transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center min-h-11 gap-2 border border-line bg-canvas hover:bg-warm text-espresso font-semibold text-sm px-5 py-2.5 rounded transition-colors"
                   >
                     <Phone className="w-4 h-4" />
                     <span>Bank Details &amp; Receipt: {SITE_INFO.phoneDisplay}</span>

@@ -136,7 +136,7 @@ export function PillarDetailClient({ pillar }: { pillar: PillarDetail }) {
                   aria-expanded={isOpen}
                   aria-controls={`initiative-desc-${pillar.slug}-${item.number}`}
                   onClick={() => toggleInitiative(item.number)}
-                  className="w-full px-5 py-4 flex items-center justify-between gap-4 text-left rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d99b18]"
+                  className="w-full px-4 py-3.5 sm:px-5 sm:py-4 min-h-12 flex items-center justify-between gap-3 sm:gap-4 text-left rounded-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d99b18]"
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
                     <span
@@ -164,7 +164,7 @@ export function PillarDetailClient({ pillar }: { pillar: PillarDetail }) {
                 {isOpen && (
                   <div
                     id={`initiative-desc-${pillar.slug}-${item.number}`}
-                    className="px-5 pb-5 pt-2 sm:pl-[4.125rem] border-t border-[#f0e5c8]/60 bg-[#fffdf8]"
+                    className="px-4 pb-4 pt-2 sm:px-5 sm:pb-5 sm:pl-[4.125rem] border-t border-[#f0e5c8]/60 bg-[#fffdf8]"
                   >
                     <div
                       className={`pt-2 ${
@@ -304,15 +304,15 @@ export function PillarDetailClient({ pillar }: { pillar: PillarDetail }) {
           aria-modal="true"
           aria-label={`Photograph preview: ${pillar.photos[lightboxIndex].caption}`}
           onClick={() => setLightboxIndex(null)}
-          className="fixed inset-0 z-50 bg-[#0b1f33]/90 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6"
+          className="fixed inset-0 z-50 bg-[#0b1f33]/90 backdrop-blur-xs flex items-center justify-center p-2 sm:p-6"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-4xl bg-white rounded-md overflow-hidden shadow-2xl border border-[#dce6ec]"
+            className="relative w-full max-w-4xl bg-white rounded-xs overflow-hidden shadow-2xl border border-[#dce6ec]"
           >
-            <div className="px-4 sm:px-6 py-3.5 border-b border-[#e4edf2] flex items-center justify-between gap-4 bg-white">
+            <div className="px-4 sm:px-6 py-3 border-b border-[#e4edf2] flex items-center justify-between gap-3 bg-white">
               <div className="min-w-0">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-[#8f6203]">
+                <p className="text-[11px] font-semibold text-[#8f6203]">
                   {pillar.numberLabel} &middot; {pillar.title}
                 </p>
                 <p className="text-sm sm:text-base font-bold text-[#102a43] truncate">
@@ -323,13 +323,13 @@ export function PillarDetailClient({ pillar }: { pillar: PillarDetail }) {
                 type="button"
                 onClick={() => setLightboxIndex(null)}
                 aria-label="Close photograph preview"
-                className="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-[#d7e5ea] text-[#102a43] hover:bg-[#f4f8fa] transition-colors shrink-0"
+                className="inline-flex items-center justify-center w-11 h-11 rounded-xs border border-[#d7e5ea] text-[#102a43] hover:bg-[#f4f8fa] transition-colors shrink-0"
               >
                 <X className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>
 
-            <div className="relative h-[56vh] sm:h-[65vh] w-full bg-[#0f253a]">
+            <div className="relative h-[52vh] sm:h-[65vh] w-full bg-[#0f253a]">
               <Image
                 src={pillar.photos[lightboxIndex].src}
                 alt={pillar.photos[lightboxIndex].alt}
@@ -356,7 +356,7 @@ export function PillarDetailClient({ pillar }: { pillar: PillarDetail }) {
                             pillar.photos.length
                       )
                     }
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm border border-[#d7e5ea] hover:border-[#e0a526] text-xs font-semibold text-[#102a43] transition-colors"
+                    className="inline-flex items-center gap-1.5 min-h-10 px-3.5 py-2 rounded-xs border border-[#d7e5ea] hover:border-[#e0a526] text-xs font-semibold text-[#102a43] transition-colors"
                   >
                     <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Previous</span>
@@ -368,7 +368,7 @@ export function PillarDetailClient({ pillar }: { pillar: PillarDetail }) {
                         prev === null ? null : (prev + 1) % pillar.photos.length
                       )
                     }
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-sm border border-[#d7e5ea] hover:border-[#e0a526] text-xs font-semibold text-[#102a43] transition-colors"
+                    className="inline-flex items-center gap-1.5 min-h-10 px-3.5 py-2 rounded-xs border border-[#d7e5ea] hover:border-[#e0a526] text-xs font-semibold text-[#102a43] transition-colors"
                   >
                     <span>Next</span>
                     <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
