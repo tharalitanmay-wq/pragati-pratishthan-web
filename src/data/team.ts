@@ -9,6 +9,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     name: "Purshottam Shankarrao Agwan",
     role: "President",
+    image: "/images/team/purshottam-agwan.jpg",
     initials: "PA",
   },
   {
