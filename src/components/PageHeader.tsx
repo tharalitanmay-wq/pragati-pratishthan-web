@@ -10,6 +10,7 @@ interface PageHeaderProps {
   breadcrumbLabel: string;
   image?: string;
   imageAlt?: string;
+  imageFit?: "cover" | "contain";
 }
 
 export function PageHeader({
@@ -19,6 +20,7 @@ export function PageHeader({
   breadcrumbLabel,
   image,
   imageAlt = "Pragati Pratishthan community initiative",
+  imageFit = "cover",
 }: PageHeaderProps) {
   return (
     <section className="bg-white border-b border-line">
@@ -52,14 +54,18 @@ export function PageHeader({
 
           {image && (
             <Reveal className="lg:col-span-5" delay={0.08}>
-              <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-line bg-warm/40">
+              <div className="relative aspect-[16/10] w-full rounded-xs overflow-hidden border border-line bg-[#f4f8fa]">
                 <Image
                   src={image}
                   alt={imageAlt}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover object-[center_22%]"
+                  className={
+                    imageFit === "contain"
+                      ? "object-contain object-center p-1"
+                      : "object-cover object-[center_22%]"
+                  }
                 />
               </div>
             </Reveal>
