@@ -28,7 +28,9 @@ export default function TheChallengePage() {
       <section className="py-14 sm:py-20 bg-[#f4f8fa]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 divide-y divide-line border-t border-b border-line bg-white">
           {CHALLENGES_LIST.map((item, idx) => {
-            const isVerticalSubject = item.image.includes("water-woman.jpg");
+            const needsContain =
+              item.image.includes("water-woman.jpg") ||
+              item.image.includes("rural-health-camp.jpg");
             return (
               <article
                 key={item.id}
@@ -66,7 +68,7 @@ export default function TheChallengePage() {
                       fill
                       sizes="(max-width: 1024px) 100vw, 40vw"
                       className={
-                        isVerticalSubject
+                        needsContain
                           ? "object-contain p-1.5"
                           : "object-cover object-[center_20%]"
                       }

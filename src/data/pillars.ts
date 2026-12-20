@@ -85,13 +85,14 @@ export const FIVE_PILLARS: PillarDetail[] = [
         title: "Organic Farming:",
         description:
           "Encouraging natural farming methods, organic inputs and soil health management.",
-        photoIndex: 6,
+        photoIndex: 7,
       },
       {
         number: 5,
         title: "Tree Plantation Drive:",
         description:
           "500+ fruit saplings distributed every year to promote sustainable farming.",
+        photoIndex: 19,
       },
     ],
     coverImage: "/images/agriculture/solar-drip-farmer.jpg",
@@ -124,10 +125,10 @@ export const FIVE_PILLARS: PillarDetail[] = [
         objectFit: "cover",
       },
       {
-        src: "/images/programs/farm-pond.png",
-        alt: "Lined farm ponds built in villages of Jawhar and Mokhada for agricultural water storage",
-        caption: "Farm ponds in villages of Jawhar and Mokhada",
-        objectFit: "contain",
+        src: "/images/agriculture/farm-pond-farmers.jpg",
+        alt: "Pragati Pratishthan team and tribal farmers standing beside a water-filled lined farm pond",
+        caption: "Lined Farm Pond Supporting Year-Round Agricultural Water Security",
+        objectFit: "cover",
       },
       {
         src: "/images/programs/farmers-meet.jpg",
@@ -136,10 +137,22 @@ export const FIVE_PILLARS: PillarDetail[] = [
         objectFit: "cover",
       },
       {
+        src: "/images/agriculture/shetkari-kutumb-melava-2026.jpg",
+        alt: "Farmers and Pragati Pratishthan field team gathered at Shetkari Kutumb Melava 2026",
+        caption: "Shetkari Kutumb Melava 2026 — Farmers & Field Team Gathering",
+        objectFit: "contain",
+      },
+      {
         src: "/images/agriculture/organic-harvest-farmers.jpg",
         alt: "Four tribal farmers holding freshly harvested groundnuts and green maize cobs",
         caption: "Organic Harvest — Groundnuts & Maize Cultivated Without Chemical Inputs",
         objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/women-groundnut-harvest.jpg",
+        alt: "Two tribal women farmers smiling while holding freshly harvested groundnut plants in a drip-irrigated field",
+        caption: "Women Farmers Harvesting Groundnuts in Drip-Irrigated Plots",
+        objectFit: "contain",
       },
       {
         src: "/images/agriculture/intercrop-maize-groundnut.jpg",
@@ -172,6 +185,18 @@ export const FIVE_PILLARS: PillarDetail[] = [
         objectFit: "cover",
       },
       {
+        src: "/images/agriculture/sunflower-field.jpg",
+        alt: "Blooming yellow sunflowers cultivated across a tribal farm plot in Palghar",
+        caption: "Sunflower Oilseed Cultivation & Crop Diversification",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/agriculture/sunflower-bloom-closeup.jpg",
+        alt: "Close-up of a fresh opening sunflower bud surrounded by mature sunflower blooms",
+        caption: "Healthy Sunflower Bud in Community Farm Plot",
+        objectFit: "contain",
+      },
+      {
         src: "/images/agriculture/jambhulmatha-crop-rows.jpg",
         alt: "Lush green cultivated rows in Jambhulmatha / Ruipada hills",
         caption: "Seasonal Green Field in Jambhulmatha / Ruipada",
@@ -189,11 +214,11 @@ export const FIVE_PILLARS: PillarDetail[] = [
         caption: "Terraced Agricultural Plots Backed by Water Security",
         objectFit: "cover",
       },
-    ],
-    placeholders: [
       {
-        title: "Tree Plantation Drive (500+ Fruit Saplings / Year)",
-        note: "Original seasonal sapling distribution field photographs to be added.",
+        src: "/images/agriculture/nursery-saplings-stall.jpg",
+        alt: "Farmer nursery stall displaying guava, lemon, tulsi, mogra, and hibiscus saplings at Farmers Melava 2026",
+        caption: "Fruit & Medicinal Saplings Nursery — Farmers' Melava 2026",
+        objectFit: "contain",
       },
     ],
   },

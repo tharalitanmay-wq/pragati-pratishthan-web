@@ -309,8 +309,8 @@ export const CHALLENGES_LIST = [
   {
     id: "human-resources",
     title: "Human Resources",
-    image: "/images/programs/community-group.jpg",
-    imageAlt: "Community workers and volunteers collaborating on field projects",
+    image: "/images/programs/rural-health-camp.jpg",
+    imageAlt: "Visiting doctors and volunteers conducting a rural medical checkup camp outside a village school",
     body: "Recruiting and retaining dedicated educators, healthcare providers, and agricultural specialists in remote tribal areas remains an ongoing challenge due to geographical isolation. Building local capacity and collaborating with committed volunteers and institutions helps bridge this workforce gap.",
   },
 ];
