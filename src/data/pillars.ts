@@ -215,6 +215,48 @@ export const FIVE_PILLARS: PillarDetail[] = [
         objectFit: "cover",
       },
       {
+        src: "/images/agriculture/tree-plantation-field-planting.jpg",
+        alt: "Pragati Pratishthan team and tribal farmers planting fruit saplings outdoors under Amrut Vriksha Mahotsav",
+        caption: "Amrut Vriksha Mahotsav — Fruit Sapling Planting on Tribal Farmland",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/tree-plantation-handover-farmer.jpg",
+        alt: "Pragati Pratishthan worker handing over a mango fruit sapling to a tribal farmer",
+        caption: "Fruit Sapling Distribution to Tribal Farmers in Jawhar",
+        objectFit: "contain",
+      },
+      {
+        src: "/images/agriculture/tree-plantation-family-distribution.jpg",
+        alt: "Pragati team volunteers handing over mango saplings to tribal farming families",
+        caption: "Tree Plantation Drive — Empowering Farming Families with Fruit Saplings",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/tree-plantation-students-farmers.jpg",
+        alt: "Tribal farmers, school students in uniform, and Pragati Pratishthan staff holding fruit saplings",
+        caption: "Community & School Participation in Annual Fruit Tree Plantation",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/tree-plantation-team-ceremony.jpg",
+        alt: "Pragati Pratishthan staff and visiting partners inaugurating the sapling distribution drive",
+        caption: "Partnering for Green Livelihoods — Jawhar Tree Plantation Drive",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/tree-plantation-farmers-group.jpg",
+        alt: "Village farmers and Pragati Pratishthan workers assembled with distributed fruit saplings",
+        caption: "Farmers & Field Team Together at Sapling Distribution Camp",
+        objectFit: "cover",
+      },
+      {
+        src: "/images/agriculture/tree-plantation-village-session.jpg",
+        alt: "Villagers and youth seated together for the plantation awareness session before sapling distribution",
+        caption: "Village Awareness Session — Amrut Vriksha Mahotsav",
+        objectFit: "contain",
+      },
+      {
         src: "/images/agriculture/nursery-saplings-stall.jpg",
         alt: "Farmer nursery stall displaying guava, lemon, tulsi, mogra, and hibiscus saplings at Farmers Melava 2026",
         caption: "Fruit & Medicinal Saplings Nursery — Farmers' Melava 2026",
