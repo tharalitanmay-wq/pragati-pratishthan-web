@@ -25,7 +25,7 @@ function TeamMemberCard({
   return (
     <Reveal delay={(index % 4) * 0.06}>
       <article className="flex flex-col">
-        <div className="relative aspect-[3/4] w-full rounded-xs bg-white border border-line overflow-hidden mb-3">
+        <div className="relative aspect-square w-full rounded-xs bg-white border border-line overflow-hidden mb-3">
           {member.image ? (
             <Image
               src={member.image}
