@@ -180,7 +180,7 @@ export function Navbar() {
               <span>{SITE_INFO.phoneDisplay}</span>
             </a>
             <span className="hidden md:inline text-warm/80">
-              Jawhar &amp; Mokhada, Palghar District
+              13 Districts of Maharashtra
             </span>
             <div className="hidden sm:flex items-center gap-3 text-warm/85">
               {SITE_INFO.socials.map((s) => (
